@@ -1,0 +1,3601 @@
+iteration,order,implementation,metric,unit,value
+1,1,rofi,first_present_ms,ms,192.851851
+1,1,rofi,catalog_present_ms,ms,309.521851
+1,1,rofi,focus_ms,ms,168.495058
+1,1,rofi,interactive_ms,ms,359.517851
+1,1,rofi,first_input_ms,ms,46.75946
+1,1,rofi,search_ms,ms,30.2830605
+1,1,rofi,clear_ms,ms,27.987889000000003
+1,1,rofi,key_transport_ms,ms,0.432687
+1,1,rofi,idle_rss_kib,KiB,32772
+1,1,rofi,idle_pss_kib,KiB,10228
+1,1,rofi,search_rss_kib,KiB,32772
+1,1,rofi,search_pss_kib,KiB,10228
+1,1,rofi,peak_rss_kib,KiB,32772
+1,1,rofi,startup_cpu_ms,ms CPU,177.148063
+1,1,rofi,startup_cpu_pct,% of one core,90.64443283232416
+1,1,rofi,idle_cpu_pct,% of one core,0.15048863822377556
+1,1,rofi,search_cpu_pct,% of one core,24.608957840165704
+1,1,rofi,search_cpu_ms,ms CPU,130.04185
+1,1,rofi,launch_ms,ms,17.957166
+1,1,rofi,launch_client_ms,ms,17.393094
+1,2,rofi-rs,first_present_ms,ms,385.992477
+1,2,rofi-rs,catalog_present_ms,ms,385.992477
+1,2,rofi-rs,focus_ms,ms,360.099738
+1,2,rofi-rs,interactive_ms,ms,419.327477
+1,2,rofi-rs,first_input_ms,ms,31.039538
+1,2,rofi-rs,search_ms,ms,47.1072775
+1,2,rofi-rs,clear_ms,ms,43.613819500000005
+1,2,rofi-rs,key_transport_ms,ms,0.507617
+1,2,rofi-rs,idle_rss_kib,KiB,51812
+1,2,rofi-rs,idle_pss_kib,KiB,18994
+1,2,rofi-rs,search_rss_kib,KiB,51836
+1,2,rofi-rs,search_pss_kib,KiB,19018
+1,2,rofi-rs,peak_rss_kib,KiB,51836
+1,2,rofi-rs,startup_cpu_ms,ms CPU,456.960943
+1,2,rofi-rs,startup_cpu_pct,% of one core,117.79517728886447
+1,2,rofi-rs,idle_cpu_pct,% of one core,0.713937867824085
+1,2,rofi-rs,search_cpu_pct,% of one core,10.130983331652793
+1,2,rofi-rs,search_cpu_ms,ms CPU,80.778638
+1,2,rofi-rs,launch_ms,ms,20.002423
+1,2,rofi-rs,launch_client_ms,ms,19.324959
+1,3,native,first_present_ms,ms,210.694111
+1,3,native,catalog_present_ms,ms,210.694111
+1,3,native,focus_ms,ms,194.141505
+1,3,native,interactive_ms,ms,244.019111
+1,3,native,first_input_ms,ms,30.73445
+1,3,native,search_ms,ms,30.048973
+1,3,native,clear_ms,ms,27.8437875
+1,3,native,key_transport_ms,ms,0.448012
+1,3,native,idle_rss_kib,KiB,30176
+1,3,native,idle_pss_kib,KiB,8815
+1,3,native,search_rss_kib,KiB,30176
+1,3,native,search_pss_kib,KiB,8815
+1,3,native,peak_rss_kib,KiB,30176
+1,3,native,startup_cpu_ms,ms CPU,164.853856
+1,3,native,startup_cpu_pct,% of one core,77.43407850777965
+1,3,native,idle_cpu_pct,% of one core,0.034612870926662404
+1,3,native,search_cpu_pct,% of one core,8.527574074241588
+1,3,native,search_cpu_ms,ms CPU,45.287828
+1,3,native,launch_ms,ms,18.375415
+1,3,native,launch_client_ms,ms,17.849079
+2,1,rofi-rs,first_present_ms,ms,357.74694
+2,1,rofi-rs,catalog_present_ms,ms,357.74694
+2,1,rofi-rs,focus_ms,ms,329.069814
+2,1,rofi-rs,interactive_ms,ms,391.08694
+2,1,rofi-rs,first_input_ms,ms,30.567628
+2,1,rofi-rs,search_ms,ms,46.706512000000004
+2,1,rofi-rs,clear_ms,ms,43.346106500000005
+2,1,rofi-rs,key_transport_ms,ms,0.4583185
+2,1,rofi-rs,idle_rss_kib,KiB,51564
+2,1,rofi-rs,idle_pss_kib,KiB,18933
+2,1,rofi-rs,search_rss_kib,KiB,51584
+2,1,rofi-rs,search_pss_kib,KiB,18953
+2,1,rofi-rs,peak_rss_kib,KiB,51584
+2,1,rofi-rs,startup_cpu_ms,ms CPU,385.470811
+2,1,rofi-rs,startup_cpu_pct,% of one core,107.06607618416207
+2,1,rofi-rs,idle_cpu_pct,% of one core,0.6848158740553517
+2,1,rofi-rs,search_cpu_pct,% of one core,10.348928978280393
+2,1,rofi-rs,search_cpu_ms,ms CPU,82.548505
+2,1,rofi-rs,launch_ms,ms,21.150221
+2,1,rofi-rs,launch_client_ms,ms,20.646806
+2,2,native,first_present_ms,ms,209.951087
+2,2,native,catalog_present_ms,ms,209.951087
+2,2,native,focus_ms,ms,193.159581
+2,2,native,interactive_ms,ms,243.277087
+2,2,native,first_input_ms,ms,30.869914
+2,2,native,search_ms,ms,30.335306000000003
+2,2,native,clear_ms,ms,28.2515365
+2,2,native,key_transport_ms,ms,0.431346
+2,2,native,idle_rss_kib,KiB,30452
+2,2,native,idle_pss_kib,KiB,8953
+2,2,native,search_rss_kib,KiB,30452
+2,2,native,search_pss_kib,KiB,8953
+2,2,native,peak_rss_kib,KiB,30452
+2,2,native,startup_cpu_ms,ms CPU,161.940506
+2,2,native,startup_cpu_pct,% of one core,76.36298435626114
+2,2,native,idle_cpu_pct,% of one core,0.029346466679859382
+2,2,native,search_cpu_pct,% of one core,7.859908387921998
+2,2,native,search_cpu_ms,ms CPU,41.732001
+2,2,native,launch_ms,ms,14.473153
+2,2,native,launch_client_ms,ms,13.934401
+2,3,rofi,first_present_ms,ms,184.649659
+2,3,rofi,catalog_present_ms,ms,317.976659
+2,3,rofi,focus_ms,ms,171.414517
+2,3,rofi,interactive_ms,ms,367.978659
+2,3,rofi,first_input_ms,ms,47.05558
+2,3,rofi,search_ms,ms,30.391965
+2,3,rofi,clear_ms,ms,28.0864045
+2,3,rofi,key_transport_ms,ms,0.455122
+2,3,rofi,idle_rss_kib,KiB,32692
+2,3,rofi,idle_pss_kib,KiB,10232
+2,3,rofi,search_rss_kib,KiB,32692
+2,3,rofi,search_pss_kib,KiB,10232
+2,3,rofi,peak_rss_kib,KiB,32692
+2,3,rofi,startup_cpu_ms,ms CPU,176.89879
+2,3,rofi,startup_cpu_pct,% of one core,94.23102530800573
+2,3,rofi,idle_cpu_pct,% of one core,0.15467508874148456
+2,3,rofi,search_cpu_pct,% of one core,23.475528399767683
+2,3,rofi,search_cpu_ms,ms CPU,139.378514
+2,3,rofi,launch_ms,ms,14.949569
+2,3,rofi,launch_client_ms,ms,14.400759
+3,1,native,first_present_ms,ms,220.069343
+3,1,native,catalog_present_ms,ms,220.069343
+3,1,native,focus_ms,ms,198.137644
+3,1,native,interactive_ms,ms,253.399343
+3,1,native,first_input_ms,ms,30.612585
+3,1,native,search_ms,ms,30.346891999999997
+3,1,native,clear_ms,ms,28.264746
+3,1,native,key_transport_ms,ms,0.46069
+3,1,native,idle_rss_kib,KiB,30176
+3,1,native,idle_pss_kib,KiB,8886
+3,1,native,search_rss_kib,KiB,30176
+3,1,native,search_pss_kib,KiB,8886
+3,1,native,peak_rss_kib,KiB,30176
+3,1,native,startup_cpu_ms,ms CPU,166.028484
+3,1,native,startup_cpu_pct,% of one core,74.63239993373959
+3,1,native,idle_cpu_pct,% of one core,0.03333623854073465
+3,1,native,search_cpu_pct,% of one core,8.015041690989742
+3,1,native,search_cpu_ms,ms CPU,42.589765
+3,1,native,launch_ms,ms,15.416794
+3,1,native,launch_client_ms,ms,14.895352
+3,2,rofi,first_present_ms,ms,193.192605
+3,2,rofi,catalog_present_ms,ms,326.519605
+3,2,rofi,focus_ms,ms,177.501448
+3,2,rofi,interactive_ms,ms,376.524605
+3,2,rofi,first_input_ms,ms,47.182612
+3,2,rofi,search_ms,ms,30.3495215
+3,2,rofi,clear_ms,ms,44.039711
+3,2,rofi,key_transport_ms,ms,0.507852
+3,2,rofi,idle_rss_kib,KiB,32752
+3,2,rofi,idle_pss_kib,KiB,10234
+3,2,rofi,search_rss_kib,KiB,32752
+3,2,rofi,search_pss_kib,KiB,10234
+3,2,rofi,peak_rss_kib,KiB,32752
+3,2,rofi,startup_cpu_ms,ms CPU,182.116308
+3,2,rofi,startup_cpu_pct,% of one core,92.63793982148563
+3,2,rofi,idle_cpu_pct,% of one core,0.1507853580300653
+3,2,rofi,search_cpu_pct,% of one core,22.236234160371076
+3,2,rofi,search_cpu_ms,ms CPU,143.516986
+3,2,rofi,launch_ms,ms,14.803003
+3,2,rofi,launch_client_ms,ms,14.208099
+3,3,rofi-rs,first_present_ms,ms,339.498661
+3,3,rofi-rs,catalog_present_ms,ms,339.498661
+3,3,rofi-rs,focus_ms,ms,308.775803
+3,3,rofi-rs,interactive_ms,ms,372.835661
+3,3,rofi-rs,first_input_ms,ms,30.85178
+3,3,rofi-rs,search_ms,ms,46.985600000000005
+3,3,rofi-rs,clear_ms,ms,44.0035755
+3,3,rofi-rs,key_transport_ms,ms,0.4314045
+3,3,rofi-rs,idle_rss_kib,KiB,51764
+3,3,rofi-rs,idle_pss_kib,KiB,18916
+3,3,rofi-rs,search_rss_kib,KiB,51788
+3,3,rofi-rs,search_pss_kib,KiB,18940
+3,3,rofi-rs,peak_rss_kib,KiB,51788
+3,3,rofi-rs,startup_cpu_ms,ms CPU,369.669182
+3,3,rofi-rs,startup_cpu_pct,% of one core,108.2141872014326
+3,3,rofi-rs,idle_cpu_pct,% of one core,0.7450881609762827
+3,3,rofi-rs,search_cpu_pct,% of one core,9.769588822357056
+3,3,rofi-rs,search_cpu_ms,ms CPU,77.74784
+3,3,rofi-rs,launch_ms,ms,17.200556
+3,3,rofi-rs,launch_client_ms,ms,16.740595
+4,1,rofi,first_present_ms,ms,180.365358
+4,1,rofi,catalog_present_ms,ms,297.030358
+4,1,rofi,focus_ms,ms,164.562323
+4,1,rofi,interactive_ms,ms,347.030358
+4,1,rofi,first_input_ms,ms,47.528853
+4,1,rofi,search_ms,ms,30.426688
+4,1,rofi,clear_ms,ms,28.082957
+4,1,rofi,key_transport_ms,ms,0.4708555
+4,1,rofi,idle_rss_kib,KiB,32544
+4,1,rofi,idle_pss_kib,KiB,10216
+4,1,rofi,search_rss_kib,KiB,32544
+4,1,rofi,search_pss_kib,KiB,10216
+4,1,rofi,peak_rss_kib,KiB,32544
+4,1,rofi,startup_cpu_ms,ms CPU,170.677094
+4,1,rofi,startup_cpu_pct,% of one core,93.43004277425868
+4,1,rofi,idle_cpu_pct,% of one core,0.1602497699088829
+4,1,rofi,search_cpu_pct,% of one core,24.716194558763434
+4,1,rofi,search_cpu_ms,ms CPU,131.013829
+4,1,rofi,launch_ms,ms,14.942642
+4,1,rofi,launch_client_ms,ms,14.447703
+4,2,native,first_present_ms,ms,207.532095
+4,2,native,catalog_present_ms,ms,207.532095
+4,2,native,focus_ms,ms,195.752591
+4,2,native,interactive_ms,ms,240.868095
+4,2,native,first_input_ms,ms,30.19997
+4,2,native,search_ms,ms,30.3601485
+4,2,native,clear_ms,ms,28.4567935
+4,2,native,key_transport_ms,ms,0.4393555
+4,2,native,idle_rss_kib,KiB,30256
+4,2,native,idle_pss_kib,KiB,8851
+4,2,native,search_rss_kib,KiB,30256
+4,2,native,search_pss_kib,KiB,8851
+4,2,native,peak_rss_kib,KiB,30256
+4,2,native,startup_cpu_ms,ms CPU,162.126874
+4,2,native,startup_cpu_pct,% of one core,77.09901490544387
+4,2,native,idle_cpu_pct,% of one core,0.03660577303270689
+4,2,native,search_cpu_pct,% of one core,7.516191491052717
+4,2,native,search_cpu_ms,ms CPU,39.881039
+4,2,native,launch_ms,ms,14.397883
+4,2,native,launch_client_ms,ms,13.874324
+4,3,rofi-rs,first_present_ms,ms,374.282743
+4,3,rofi-rs,catalog_present_ms,ms,374.282743
+4,3,rofi-rs,focus_ms,ms,346.193097
+4,3,rofi-rs,interactive_ms,ms,407.614743
+4,3,rofi-rs,first_input_ms,ms,30.912014
+4,3,rofi-rs,search_ms,ms,46.624663999999996
+4,3,rofi-rs,clear_ms,ms,43.321841000000006
+4,3,rofi-rs,key_transport_ms,ms,0.537866
+4,3,rofi-rs,idle_rss_kib,KiB,51412
+4,3,rofi-rs,idle_pss_kib,KiB,18827
+4,3,rofi-rs,search_rss_kib,KiB,51436
+4,3,rofi-rs,search_pss_kib,KiB,18851
+4,3,rofi-rs,peak_rss_kib,KiB,51436
+4,3,rofi-rs,startup_cpu_ms,ms CPU,403.337672
+4,3,rofi-rs,startup_cpu_pct,% of one core,107.16346604985527
+4,3,rofi-rs,idle_cpu_pct,% of one core,0.7277157203268408
+4,3,rofi-rs,search_cpu_pct,% of one core,10.259815153056389
+4,3,rofi-rs,search_cpu_ms,ms CPU,81.843352
+4,3,rofi-rs,launch_ms,ms,19.549125
+4,3,rofi-rs,launch_client_ms,ms,19.032956
+5,1,native,first_present_ms,ms,224.422082
+5,1,native,catalog_present_ms,ms,224.422082
+5,1,native,focus_ms,ms,197.065192
+5,1,native,interactive_ms,ms,257.749082
+5,1,native,first_input_ms,ms,30.694063
+5,1,native,search_ms,ms,30.049935
+5,1,native,clear_ms,ms,27.9550755
+5,1,native,key_transport_ms,ms,0.495304
+5,1,native,idle_rss_kib,KiB,30188
+5,1,native,idle_pss_kib,KiB,8822
+5,1,native,search_rss_kib,KiB,30188
+5,1,native,search_pss_kib,KiB,8822
+5,1,native,peak_rss_kib,KiB,30188
+5,1,native,startup_cpu_ms,ms CPU,164.136817
+5,1,native,startup_cpu_pct,% of one core,72.41548419904214
+5,1,native,idle_cpu_pct,% of one core,0.03288636243577211
+5,1,native,search_cpu_pct,% of one core,8.939333066886231
+5,1,native,search_cpu_ms,ms CPU,47.524644
+5,1,native,launch_ms,ms,18.033325
+5,1,native,launch_client_ms,ms,17.520241
+5,2,rofi-rs,first_present_ms,ms,356.573233
+5,2,rofi-rs,catalog_present_ms,ms,356.573233
+5,2,rofi-rs,focus_ms,ms,336.585227
+5,2,rofi-rs,interactive_ms,ms,406.579233
+5,2,rofi-rs,first_input_ms,ms,47.330722
+5,2,rofi-rs,search_ms,ms,46.9226735
+5,2,rofi-rs,clear_ms,ms,43.885945
+5,2,rofi-rs,key_transport_ms,ms,0.533023
+5,2,rofi-rs,idle_rss_kib,KiB,51428
+5,2,rofi-rs,idle_pss_kib,KiB,18831
+5,2,rofi-rs,search_rss_kib,KiB,51452
+5,2,rofi-rs,search_pss_kib,KiB,18855
+5,2,rofi-rs,peak_rss_kib,KiB,51452
+5,2,rofi-rs,startup_cpu_ms,ms CPU,403.87437
+5,2,rofi-rs,startup_cpu_pct,% of one core,112.55566309482319
+5,2,rofi-rs,idle_cpu_pct,% of one core,0.7630866673976894
+5,2,rofi-rs,search_cpu_pct,% of one core,10.336065571177905
+5,2,rofi-rs,search_cpu_ms,ms CPU,82.349784
+5,2,rofi-rs,launch_ms,ms,19.338186
+5,2,rofi-rs,launch_client_ms,ms,18.853751
+5,3,rofi,first_present_ms,ms,194.460028
+5,3,rofi,catalog_present_ms,ms,311.135028
+5,3,rofi,focus_ms,ms,170.223661
+5,3,rofi,interactive_ms,ms,361.129028
+5,3,rofi,first_input_ms,ms,47.257713
+5,3,rofi,search_ms,ms,30.608991000000003
+5,3,rofi,clear_ms,ms,28.387439
+5,3,rofi,key_transport_ms,ms,0.4540355
+5,3,rofi,idle_rss_kib,KiB,32872
+5,3,rofi,idle_pss_kib,KiB,10205
+5,3,rofi,search_rss_kib,KiB,32872
+5,3,rofi,search_pss_kib,KiB,10205
+5,3,rofi,peak_rss_kib,KiB,32872
+5,3,rofi,startup_cpu_ms,ms CPU,180.197158
+5,3,rofi,startup_cpu_pct,% of one core,91.27174539943766
+5,3,rofi,idle_cpu_pct,% of one core,0.15255889354701632
+5,3,rofi,search_cpu_pct,% of one core,23.794600546343922
+5,3,rofi,search_cpu_ms,ms CPU,129.843704
+5,3,rofi,launch_ms,ms,15.804465
+5,3,rofi,launch_client_ms,ms,15.371819
+6,1,rofi-rs,first_present_ms,ms,358.808127
+6,1,rofi-rs,catalog_present_ms,ms,358.808127
+6,1,rofi-rs,focus_ms,ms,330.964826
+6,1,rofi-rs,interactive_ms,ms,392.138127
+6,1,rofi-rs,first_input_ms,ms,30.474118
+6,1,rofi-rs,search_ms,ms,48.786576499999995
+6,1,rofi-rs,clear_ms,ms,47.339158499999996
+6,1,rofi-rs,key_transport_ms,ms,0.205132
+6,1,rofi-rs,idle_rss_kib,KiB,51300
+6,1,rofi-rs,idle_pss_kib,KiB,18791
+6,1,rofi-rs,search_rss_kib,KiB,51324
+6,1,rofi-rs,search_pss_kib,KiB,18815
+6,1,rofi-rs,peak_rss_kib,KiB,51324
+6,1,rofi-rs,startup_cpu_ms,ms CPU,401.37262
+6,1,rofi-rs,startup_cpu_pct,% of one core,111.1431530194831
+6,1,rofi-rs,idle_cpu_pct,% of one core,0.8023409858295059
+6,1,rofi-rs,search_cpu_pct,% of one core,5.711290640673942
+6,1,rofi-rs,search_cpu_ms,ms CPU,45.360399
+6,1,rofi-rs,launch_ms,ms,8.113307
+6,1,rofi-rs,launch_client_ms,ms,7.8969
+6,2,rofi,first_present_ms,ms,96.700882
+6,2,rofi,catalog_present_ms,ms,180.031882
+6,2,rofi,focus_ms,ms,66.280464
+6,2,rofi,interactive_ms,ms,213.359882
+6,2,rofi,first_input_ms,ms,32.235099
+6,2,rofi,search_ms,ms,30.971468
+6,2,rofi,clear_ms,ms,29.0899785
+6,2,rofi,key_transport_ms,ms,0.3959475
+6,2,rofi,idle_rss_kib,KiB,32864
+6,2,rofi,idle_pss_kib,KiB,10258
+6,2,rofi,search_rss_kib,KiB,32864
+6,2,rofi,search_pss_kib,KiB,10258
+6,2,rofi,peak_rss_kib,KiB,32884
+6,2,rofi,startup_cpu_ms,ms CPU,74.323552
+6,2,rofi,startup_cpu_pct,% of one core,76.14708742191992
+6,2,rofi,idle_cpu_pct,% of one core,0.8481191584679871
+6,2,rofi,search_cpu_pct,% of one core,18.21877867117827
+6,2,rofi,search_cpu_ms,ms CPU,100.117352
+6,2,rofi,launch_ms,ms,12.304518
+6,2,rofi,launch_client_ms,ms,11.805369
+6,3,native,first_present_ms,ms,192.1433
+6,3,native,catalog_present_ms,ms,192.1433
+6,3,native,focus_ms,ms,163.098602
+6,3,native,interactive_ms,ms,225.4823
+6,3,native,first_input_ms,ms,30.78109
+6,3,native,search_ms,ms,30.6356905
+6,3,native,clear_ms,ms,28.7274575
+6,3,native,key_transport_ms,ms,0.450402
+6,3,native,idle_rss_kib,KiB,30532
+6,3,native,idle_pss_kib,KiB,8958
+6,3,native,search_rss_kib,KiB,30532
+6,3,native,search_pss_kib,KiB,8958
+6,3,native,peak_rss_kib,KiB,30532
+6,3,native,startup_cpu_ms,ms CPU,137.945147
+6,3,native,startup_cpu_pct,% of one core,70.99217047950921
+6,3,native,idle_cpu_pct,% of one core,0.024801470734766514
+6,3,native,search_cpu_pct,% of one core,7.143017960574206
+6,3,native,search_cpu_ms,ms CPU,37.941516
+6,3,native,launch_ms,ms,14.420724
+6,3,native,launch_client_ms,ms,13.967833
+7,1,rofi,first_present_ms,ms,189.872661
+7,1,rofi,catalog_present_ms,ms,306.536661
+7,1,rofi,focus_ms,ms,163.085945
+7,1,rofi,interactive_ms,ms,356.541661
+7,1,rofi,first_input_ms,ms,47.17184
+7,1,rofi,search_ms,ms,30.453615499999998
+7,1,rofi,clear_ms,ms,27.999456000000002
+7,1,rofi,key_transport_ms,ms,0.492144
+7,1,rofi,idle_rss_kib,KiB,32784
+7,1,rofi,idle_pss_kib,KiB,10247
+7,1,rofi,search_rss_kib,KiB,32784
+7,1,rofi,search_pss_kib,KiB,10247
+7,1,rofi,peak_rss_kib,KiB,32784
+7,1,rofi,startup_cpu_ms,ms CPU,172.10455
+7,1,rofi,startup_cpu_pct,% of one core,89.59716254485323
+7,1,rofi,idle_cpu_pct,% of one core,0.14184511932209687
+7,1,rofi,search_cpu_pct,% of one core,24.08689569683861
+7,1,rofi,search_cpu_ms,ms CPU,127.412694
+7,1,rofi,launch_ms,ms,14.482121
+7,1,rofi,launch_client_ms,ms,13.893271
+7,2,rofi-rs,first_present_ms,ms,351.656217
+7,2,rofi-rs,catalog_present_ms,ms,351.656217
+7,2,rofi-rs,focus_ms,ms,323.951438
+7,2,rofi-rs,interactive_ms,ms,384.992217
+7,2,rofi-rs,first_input_ms,ms,30.673368
+7,2,rofi-rs,search_ms,ms,47.108939500000005
+7,2,rofi-rs,clear_ms,ms,43.9151575
+7,2,rofi-rs,key_transport_ms,ms,0.4660725
+7,2,rofi-rs,idle_rss_kib,KiB,51760
+7,2,rofi-rs,idle_pss_kib,KiB,18862
+7,2,rofi-rs,search_rss_kib,KiB,51784
+7,2,rofi-rs,search_pss_kib,KiB,18886
+7,2,rofi-rs,peak_rss_kib,KiB,51784
+7,2,rofi-rs,startup_cpu_ms,ms CPU,381.338545
+7,2,rofi-rs,startup_cpu_pct,% of one core,107.74092847601034
+7,2,rofi-rs,idle_cpu_pct,% of one core,0.721150640863271
+7,2,rofi-rs,search_cpu_pct,% of one core,9.577311259799972
+7,2,rofi-rs,search_cpu_ms,ms CPU,76.311475
+7,2,rofi-rs,launch_ms,ms,23.495668
+7,2,rofi-rs,launch_client_ms,ms,22.834448
+7,3,native,first_present_ms,ms,223.798397
+7,3,native,catalog_present_ms,ms,223.798397
+7,3,native,focus_ms,ms,197.370868
+7,3,native,interactive_ms,ms,257.132397
+7,3,native,first_input_ms,ms,30.608875
+7,3,native,search_ms,ms,30.2651885
+7,3,native,clear_ms,ms,28.55088
+7,3,native,key_transport_ms,ms,0.4400945
+7,3,native,idle_rss_kib,KiB,30088
+7,3,native,idle_pss_kib,KiB,8801
+7,3,native,search_rss_kib,KiB,30088
+7,3,native,search_pss_kib,KiB,8810
+7,3,native,peak_rss_kib,KiB,30088
+7,3,native,startup_cpu_ms,ms CPU,166.333157
+7,3,native,startup_cpu_pct,% of one core,73.57465154584186
+7,3,native,idle_cpu_pct,% of one core,0.03208824358721122
+7,3,native,search_cpu_pct,% of one core,7.990995366370162
+7,3,native,search_cpu_ms,ms CPU,42.443008
+7,3,native,launch_ms,ms,13.865247
+7,3,native,launch_client_ms,ms,13.448322
+8,1,rofi-rs,first_present_ms,ms,330.631523
+8,1,rofi-rs,catalog_present_ms,ms,330.631523
+8,1,rofi-rs,focus_ms,ms,311.486764
+8,1,rofi-rs,interactive_ms,ms,380.634523
+8,1,rofi-rs,first_input_ms,ms,47.505907
+8,1,rofi-rs,search_ms,ms,46.5867395
+8,1,rofi-rs,clear_ms,ms,43.15202
+8,1,rofi-rs,key_transport_ms,ms,0.5326705
+8,1,rofi-rs,idle_rss_kib,KiB,51532
+8,1,rofi-rs,idle_pss_kib,KiB,18810
+8,1,rofi-rs,search_rss_kib,KiB,51552
+8,1,rofi-rs,search_pss_kib,KiB,18830
+8,1,rofi-rs,peak_rss_kib,KiB,51552
+8,1,rofi-rs,startup_cpu_ms,ms CPU,373.206484
+8,1,rofi-rs,startup_cpu_pct,% of one core,112.18198376678548
+8,1,rofi-rs,idle_cpu_pct,% of one core,0.7302911757031478
+8,1,rofi-rs,search_cpu_pct,% of one core,10.144195809860458
+8,1,rofi-rs,search_cpu_ms,ms CPU,80.840946
+8,1,rofi-rs,launch_ms,ms,18.608441
+8,1,rofi-rs,launch_client_ms,ms,18.085743
+8,2,native,first_present_ms,ms,209.291497
+8,2,native,catalog_present_ms,ms,209.291497
+8,2,native,focus_ms,ms,191.985062
+8,2,native,interactive_ms,ms,242.623497
+8,2,native,first_input_ms,ms,30.760756
+8,2,native,search_ms,ms,30.160781999999998
+8,2,native,clear_ms,ms,27.9285365
+8,2,native,key_transport_ms,ms,0.4718085
+8,2,native,idle_rss_kib,KiB,30152
+8,2,native,idle_pss_kib,KiB,8812
+8,2,native,search_rss_kib,KiB,30152
+8,2,native,search_pss_kib,KiB,8812
+8,2,native,peak_rss_kib,KiB,30204
+8,2,native,startup_cpu_ms,ms CPU,160.599415
+8,2,native,startup_cpu_pct,% of one core,75.95293902812573
+8,2,native,idle_cpu_pct,% of one core,0.03366774141720384
+8,2,native,search_cpu_pct,% of one core,8.46991477043623
+8,2,native,search_cpu_ms,ms CPU,44.991706
+8,2,native,launch_ms,ms,14.343537
+8,2,native,launch_client_ms,ms,13.874972
+8,3,rofi,first_present_ms,ms,189.080147
+8,3,rofi,catalog_present_ms,ms,305.730147
+8,3,rofi,focus_ms,ms,170.483992
+8,3,rofi,interactive_ms,ms,355.733147
+8,3,rofi,first_input_ms,ms,47.162854
+8,3,rofi,search_ms,ms,30.403877
+8,3,rofi,clear_ms,ms,28.161716
+8,3,rofi,key_transport_ms,ms,0.5190035
+8,3,rofi,idle_rss_kib,KiB,32816
+8,3,rofi,idle_pss_kib,KiB,10263
+8,3,rofi,search_rss_kib,KiB,32816
+8,3,rofi,search_pss_kib,KiB,10263
+8,3,rofi,peak_rss_kib,KiB,32816
+8,3,rofi,startup_cpu_ms,ms CPU,179.077714
+8,3,rofi,startup_cpu_pct,% of one core,93.23548986855236
+8,3,rofi,idle_cpu_pct,% of one core,0.17776525169055482
+8,3,rofi,search_cpu_pct,% of one core,22.951966023635542
+8,3,rofi,search_cpu_ms,ms CPU,136.419359
+8,3,rofi,launch_ms,ms,17.558259
+8,3,rofi,launch_client_ms,ms,16.918947
+9,1,native,first_present_ms,ms,218.782055
+9,1,native,catalog_present_ms,ms,218.782055
+9,1,native,focus_ms,ms,201.782498
+9,1,native,interactive_ms,ms,252.111055
+9,1,native,first_input_ms,ms,30.361
+9,1,native,search_ms,ms,30.324776
+9,1,native,clear_ms,ms,28.272814
+9,1,native,key_transport_ms,ms,0.4392775
+9,1,native,idle_rss_kib,KiB,30136
+9,1,native,idle_pss_kib,KiB,8728
+9,1,native,search_rss_kib,KiB,30136
+9,1,native,search_pss_kib,KiB,8728
+9,1,native,peak_rss_kib,KiB,30136
+9,1,native,startup_cpu_ms,ms CPU,165.023775
+9,1,native,startup_cpu_pct,% of one core,74.55530339765576
+9,1,native,idle_cpu_pct,% of one core,0.026664687123710413
+9,1,native,search_cpu_pct,% of one core,7.87568448641344
+9,1,native,search_cpu_ms,ms CPU,41.812114
+9,1,native,launch_ms,ms,14.92165
+9,1,native,launch_client_ms,ms,14.405304
+9,2,rofi,first_present_ms,ms,192.957202
+9,2,rofi,catalog_present_ms,ms,309.606202
+9,2,rofi,focus_ms,ms,164.340495
+9,2,rofi,interactive_ms,ms,359.602202
+9,2,rofi,first_input_ms,ms,46.988523
+9,2,rofi,search_ms,ms,30.515721499999998
+9,2,rofi,clear_ms,ms,28.3682035
+9,2,rofi,key_transport_ms,ms,0.456416
+9,2,rofi,idle_rss_kib,KiB,32960
+9,2,rofi,idle_pss_kib,KiB,10273
+9,2,rofi,search_rss_kib,KiB,32960
+9,2,rofi,search_pss_kib,KiB,10273
+9,2,rofi,peak_rss_kib,KiB,32960
+9,2,rofi,startup_cpu_ms,ms CPU,174.763477
+9,2,rofi,startup_cpu_pct,% of one core,89.27041253209879
+9,2,rofi,idle_cpu_pct,% of one core,0.14638232415891814
+9,2,rofi,search_cpu_pct,% of one core,24.190910960977465
+9,2,rofi,search_cpu_ms,ms CPU,131.944423
+9,2,rofi,launch_ms,ms,14.461965
+9,2,rofi,launch_client_ms,ms,13.966453
+9,3,rofi-rs,first_present_ms,ms,351.455115
+9,3,rofi-rs,catalog_present_ms,ms,351.455115
+9,3,rofi-rs,focus_ms,ms,324.823156
+9,3,rofi-rs,interactive_ms,ms,384.791115
+9,3,rofi-rs,first_input_ms,ms,30.598012
+9,3,rofi-rs,search_ms,ms,46.666887
+9,3,rofi-rs,clear_ms,ms,43.2539165
+9,3,rofi-rs,key_transport_ms,ms,0.5019225
+9,3,rofi-rs,idle_rss_kib,KiB,51196
+9,3,rofi-rs,idle_pss_kib,KiB,18728
+9,3,rofi-rs,search_rss_kib,KiB,51216
+9,3,rofi-rs,search_pss_kib,KiB,18748
+9,3,rofi-rs,peak_rss_kib,KiB,51216
+9,3,rofi-rs,startup_cpu_ms,ms CPU,390.369076
+9,3,rofi-rs,startup_cpu_pct,% of one core,110.3483660396343
+9,3,rofi-rs,idle_cpu_pct,% of one core,0.6813760184601416
+9,3,rofi-rs,search_cpu_pct,% of one core,10.455755869805131
+9,3,rofi-rs,search_cpu_ms,ms CPU,81.673137
+9,3,rofi-rs,launch_ms,ms,18.73675
+9,3,rofi-rs,launch_client_ms,ms,18.146111
+10,1,rofi,first_present_ms,ms,190.709141
+10,1,rofi,catalog_present_ms,ms,307.371141
+10,1,rofi,focus_ms,ms,175.071966
+10,1,rofi,interactive_ms,ms,357.368141
+10,1,rofi,first_input_ms,ms,47.469072
+10,1,rofi,search_ms,ms,30.381667
+10,1,rofi,clear_ms,ms,28.009150499999997
+10,1,rofi,key_transport_ms,ms,0.446455
+10,1,rofi,idle_rss_kib,KiB,32852
+10,1,rofi,idle_pss_kib,KiB,10256
+10,1,rofi,search_rss_kib,KiB,32852
+10,1,rofi,search_pss_kib,KiB,10256
+10,1,rofi,peak_rss_kib,KiB,32852
+10,1,rofi,startup_cpu_ms,ms CPU,181.584767
+10,1,rofi,startup_cpu_pct,% of one core,94.05597681682042
+10,1,rofi,idle_cpu_pct,% of one core,0.1528842466122781
+10,1,rofi,search_cpu_pct,% of one core,24.360104204729147
+10,1,rofi,search_cpu_ms,ms CPU,128.957287
+10,1,rofi,launch_ms,ms,17.987826
+10,1,rofi,launch_client_ms,ms,17.372565
+10,2,native,first_present_ms,ms,221.220941
+10,2,native,catalog_present_ms,ms,221.220941
+10,2,native,focus_ms,ms,201.983286
+10,2,native,interactive_ms,ms,254.554941
+10,2,native,first_input_ms,ms,30.389629
+10,2,native,search_ms,ms,30.4171915
+10,2,native,clear_ms,ms,28.434385
+10,2,native,key_transport_ms,ms,0.5279715
+10,2,native,idle_rss_kib,KiB,30108
+10,2,native,idle_pss_kib,KiB,8795
+10,2,native,search_rss_kib,KiB,30108
+10,2,native,search_pss_kib,KiB,8795
+10,2,native,peak_rss_kib,KiB,30108
+10,2,native,startup_cpu_ms,ms CPU,169.873425
+10,2,native,startup_cpu_pct,% of one core,75.92294089946611
+10,2,native,idle_cpu_pct,% of one core,0.030004382339406516
+10,2,native,search_cpu_pct,% of one core,7.724758384723483
+10,2,native,search_cpu_ms,ms CPU,41.042138
+10,2,native,launch_ms,ms,13.997354
+10,2,native,launch_client_ms,ms,13.424119
+10,3,rofi-rs,first_present_ms,ms,360.310067
+10,3,rofi-rs,catalog_present_ms,ms,360.310067
+10,3,rofi-rs,focus_ms,ms,331.452197
+10,3,rofi-rs,interactive_ms,ms,393.640067
+10,3,rofi-rs,first_input_ms,ms,30.739529
+10,3,rofi-rs,search_ms,ms,46.8819695
+10,3,rofi-rs,clear_ms,ms,43.422912499999995
+10,3,rofi-rs,key_transport_ms,ms,0.4999555
+10,3,rofi-rs,idle_rss_kib,KiB,51808
+10,3,rofi-rs,idle_pss_kib,KiB,18913
+10,3,rofi-rs,search_rss_kib,KiB,51832
+10,3,rofi-rs,search_pss_kib,KiB,18938
+10,3,rofi-rs,peak_rss_kib,KiB,51832
+10,3,rofi-rs,startup_cpu_ms,ms CPU,386.795312
+10,3,rofi-rs,startup_cpu_pct,% of one core,106.71308363177033
+10,3,rofi-rs,idle_cpu_pct,% of one core,0.7482805911349518
+10,3,rofi-rs,search_cpu_pct,% of one core,10.451386068062515
+10,3,rofi-rs,search_cpu_ms,ms CPU,83.320549
+10,3,rofi-rs,launch_ms,ms,19.482663
+10,3,rofi-rs,launch_client_ms,ms,18.830171
+11,1,native,first_present_ms,ms,214.702557
+11,1,native,catalog_present_ms,ms,214.702557
+11,1,native,focus_ms,ms,190.522684
+11,1,native,interactive_ms,ms,248.028557
+11,1,native,first_input_ms,ms,30.824817
+11,1,native,search_ms,ms,30.405701
+11,1,native,clear_ms,ms,28.462255
+11,1,native,key_transport_ms,ms,0.5026565
+11,1,native,idle_rss_kib,KiB,30400
+11,1,native,idle_pss_kib,KiB,8899
+11,1,native,search_rss_kib,KiB,30400
+11,1,native,search_pss_kib,KiB,8899
+11,1,native,peak_rss_kib,KiB,30412
+11,1,native,startup_cpu_ms,ms CPU,153.469338
+11,1,native,startup_cpu_pct,% of one core,70.7908857183304
+11,1,native,idle_cpu_pct,% of one core,0.033606121827975524
+11,1,native,search_cpu_pct,% of one core,7.758155919156915
+11,1,native,search_cpu_ms,ms CPU,41.219978
+11,1,native,launch_ms,ms,14.24502
+11,1,native,launch_client_ms,ms,13.738918
+11,2,rofi-rs,first_present_ms,ms,342.536328
+11,2,rofi-rs,catalog_present_ms,ms,342.536328
+11,2,rofi-rs,focus_ms,ms,311.204599
+11,2,rofi-rs,interactive_ms,ms,375.859328
+11,2,rofi-rs,first_input_ms,ms,30.599318
+11,2,rofi-rs,search_ms,ms,46.6242145
+11,2,rofi-rs,clear_ms,ms,43.4267035
+11,2,rofi-rs,key_transport_ms,ms,0.4963085
+11,2,rofi-rs,idle_rss_kib,KiB,51564
+11,2,rofi-rs,idle_pss_kib,KiB,18816
+11,2,rofi-rs,search_rss_kib,KiB,51588
+11,2,rofi-rs,search_pss_kib,KiB,18840
+11,2,rofi-rs,peak_rss_kib,KiB,51588
+11,2,rofi-rs,startup_cpu_ms,ms CPU,374.050618
+11,2,rofi-rs,startup_cpu_pct,% of one core,108.45016892872624
+11,2,rofi-rs,idle_cpu_pct,% of one core,0.7977946291946862
+11,2,rofi-rs,search_cpu_pct,% of one core,10.226846712561487
+11,2,rofi-rs,search_cpu_ms,ms CPU,81.480504
+11,2,rofi-rs,launch_ms,ms,20.585166
+11,2,rofi-rs,launch_client_ms,ms,19.990743
+11,3,rofi,first_present_ms,ms,193.797469
+11,3,rofi,catalog_present_ms,ms,310.459469
+11,3,rofi,focus_ms,ms,172.773424
+11,3,rofi,interactive_ms,ms,360.450469
+11,3,rofi,first_input_ms,ms,46.81859
+11,3,rofi,search_ms,ms,30.258738
+11,3,rofi,clear_ms,ms,44.123654
+11,3,rofi,key_transport_ms,ms,0.48233
+11,3,rofi,idle_rss_kib,KiB,32856
+11,3,rofi,idle_pss_kib,KiB,10256
+11,3,rofi,search_rss_kib,KiB,32856
+11,3,rofi,search_pss_kib,KiB,10256
+11,3,rofi,peak_rss_kib,KiB,32856
+11,3,rofi,startup_cpu_ms,ms CPU,181.121584
+11,3,rofi,startup_cpu_pct,% of one core,92.23867389447184
+11,3,rofi,idle_cpu_pct,% of one core,0.13282933488179258
+11,3,rofi,search_cpu_pct,% of one core,22.92632908376484
+11,3,rofi,search_cpu_ms,ms CPU,147.687904
+11,3,rofi,launch_ms,ms,13.962522
+11,3,rofi,launch_client_ms,ms,13.393239
+12,1,rofi-rs,first_present_ms,ms,341.387332
+12,1,rofi-rs,catalog_present_ms,ms,341.387332
+12,1,rofi-rs,focus_ms,ms,312.932196
+12,1,rofi-rs,interactive_ms,ms,374.719332
+12,1,rofi-rs,first_input_ms,ms,30.843812
+12,1,rofi-rs,search_ms,ms,47.314823000000004
+12,1,rofi-rs,clear_ms,ms,44.2061185
+12,1,rofi-rs,key_transport_ms,ms,0.494676
+12,1,rofi-rs,idle_rss_kib,KiB,51392
+12,1,rofi-rs,idle_pss_kib,KiB,18838
+12,1,rofi-rs,search_rss_kib,KiB,51412
+12,1,rofi-rs,search_pss_kib,KiB,18858
+12,1,rofi-rs,peak_rss_kib,KiB,51416
+12,1,rofi-rs,startup_cpu_ms,ms CPU,369.918691
+12,1,rofi-rs,startup_cpu_pct,% of one core,107.69485269360796
+12,1,rofi-rs,idle_cpu_pct,% of one core,0.7902181686157594
+12,1,rofi-rs,search_cpu_pct,% of one core,11.304359027921771
+12,1,rofi-rs,search_cpu_ms,ms CPU,90.112926
+12,1,rofi-rs,launch_ms,ms,18.499925
+12,1,rofi-rs,launch_client_ms,ms,17.991195
+12,2,rofi,first_present_ms,ms,190.640561
+12,2,rofi,catalog_present_ms,ms,323.969561
+12,2,rofi,focus_ms,ms,174.738974
+12,2,rofi,interactive_ms,ms,373.963561
+12,2,rofi,first_input_ms,ms,47.175375
+12,2,rofi,search_ms,ms,30.6588655
+12,2,rofi,clear_ms,ms,28.2992695
+12,2,rofi,key_transport_ms,ms,0.4709305
+12,2,rofi,idle_rss_kib,KiB,32680
+12,2,rofi,idle_pss_kib,KiB,10178
+12,2,rofi,search_rss_kib,KiB,32680
+12,2,rofi,search_pss_kib,KiB,10178
+12,2,rofi,peak_rss_kib,KiB,32680
+12,2,rofi,startup_cpu_ms,ms CPU,188.424517
+12,2,rofi,startup_cpu_pct,% of one core,95.70011342695511
+12,2,rofi,idle_cpu_pct,% of one core,0.125916637503839
+12,2,rofi,search_cpu_pct,% of one core,24.59188711379249
+12,2,rofi,search_cpu_ms,ms CPU,130.252804
+12,2,rofi,launch_ms,ms,16.084735
+12,2,rofi,launch_client_ms,ms,15.4608
+12,3,native,first_present_ms,ms,218.694433
+12,3,native,catalog_present_ms,ms,218.694433
+12,3,native,focus_ms,ms,196.466581
+12,3,native,interactive_ms,ms,252.024433
+12,3,native,first_input_ms,ms,29.697756
+12,3,native,search_ms,ms,32.1394385
+12,3,native,clear_ms,ms,31.179853
+12,3,native,key_transport_ms,ms,0.276536
+12,3,native,idle_rss_kib,KiB,30432
+12,3,native,idle_pss_kib,KiB,8943
+12,3,native,search_rss_kib,KiB,30432
+12,3,native,search_pss_kib,KiB,8943
+12,3,native,peak_rss_kib,KiB,30432
+12,3,native,startup_cpu_ms,ms CPU,163.751827
+12,3,native,startup_cpu_pct,% of one core,73.78610593252327
+12,3,native,idle_cpu_pct,% of one core,0.013435860112924539
+12,3,native,search_cpu_pct,% of one core,3.557002305533344
+12,3,native,search_cpu_ms,ms CPU,18.846918
+12,3,native,launch_ms,ms,6.664818
+12,3,native,launch_client_ms,ms,6.372786
+13,1,rofi,first_present_ms,ms,108.916692
+13,1,rofi,catalog_present_ms,ms,192.242692
+13,1,rofi,focus_ms,ms,78.917389
+13,1,rofi,interactive_ms,ms,225.571692
+13,1,rofi,first_input_ms,ms,31.962447
+13,1,rofi,search_ms,ms,31.026318
+13,1,rofi,clear_ms,ms,29.345691000000002
+13,1,rofi,key_transport_ms,ms,0.391979
+13,1,rofi,idle_rss_kib,KiB,32840
+13,1,rofi,idle_pss_kib,KiB,10270
+13,1,rofi,search_rss_kib,KiB,32840
+13,1,rofi,search_pss_kib,KiB,10270
+13,1,rofi,peak_rss_kib,KiB,33120
+13,1,rofi,startup_cpu_ms,ms CPU,87.928386
+13,1,rofi,startup_cpu_pct,% of one core,79.92385669928464
+13,1,rofi,idle_cpu_pct,% of one core,1.1442295996914869
+13,1,rofi,search_cpu_pct,% of one core,17.873603567204214
+13,1,rofi,search_cpu_ms,ms CPU,95.095235
+13,1,rofi,launch_ms,ms,12.001221
+13,1,rofi,launch_client_ms,ms,11.448171
+13,2,rofi-rs,first_present_ms,ms,254.266373
+13,2,rofi-rs,catalog_present_ms,ms,254.266373
+13,2,rofi-rs,focus_ms,ms,227.312677
+13,2,rofi-rs,interactive_ms,ms,287.600373
+13,2,rofi-rs,first_input_ms,ms,32.056444
+13,2,rofi-rs,search_ms,ms,47.2006075
+13,2,rofi-rs,clear_ms,ms,44.374504
+13,2,rofi-rs,key_transport_ms,ms,0.4295485
+13,2,rofi-rs,idle_rss_kib,KiB,51348
+13,2,rofi-rs,idle_pss_kib,KiB,18783
+13,2,rofi-rs,search_rss_kib,KiB,51372
+13,2,rofi-rs,search_pss_kib,KiB,18807
+13,2,rofi-rs,peak_rss_kib,KiB,51372
+13,2,rofi-rs,startup_cpu_ms,ms CPU,272.394686
+13,2,rofi-rs,startup_cpu_pct,% of one core,106.73588767692269
+13,2,rofi-rs,idle_cpu_pct,% of one core,0.5967176218493876
+13,2,rofi-rs,search_cpu_pct,% of one core,9.246053248742989
+13,2,rofi-rs,search_cpu_ms,ms CPU,72.182129
+13,2,rofi-rs,launch_ms,ms,16.721522
+13,2,rofi-rs,launch_client_ms,ms,16.206061
+13,3,native,first_present_ms,ms,215.737548
+13,3,native,catalog_present_ms,ms,215.737548
+13,3,native,focus_ms,ms,198.26795
+13,3,native,interactive_ms,ms,249.073548
+13,3,native,first_input_ms,ms,30.658278
+13,3,native,search_ms,ms,30.257690500000002
+13,3,native,clear_ms,ms,28.4524665
+13,3,native,key_transport_ms,ms,0.4369425
+13,3,native,idle_rss_kib,KiB,30176
+13,3,native,idle_pss_kib,KiB,8890
+13,3,native,search_rss_kib,KiB,30176
+13,3,native,search_pss_kib,KiB,8890
+13,3,native,peak_rss_kib,KiB,30176
+13,3,native,startup_cpu_ms,ms CPU,167.458031
+13,3,native,startup_cpu_pct,% of one core,76.80455104742234
+13,3,native,idle_cpu_pct,% of one core,0.031517250438111044
+13,3,native,search_cpu_pct,% of one core,7.554572382248386
+13,3,native,search_cpu_ms,ms CPU,40.150661
+13,3,native,launch_ms,ms,16.439364
+13,3,native,launch_client_ms,ms,15.886554
+14,1,rofi-rs,first_present_ms,ms,329.279084
+14,1,rofi-rs,catalog_present_ms,ms,329.279084
+14,1,rofi-rs,focus_ms,ms,309.085206
+14,1,rofi-rs,interactive_ms,ms,379.285084
+14,1,rofi-rs,first_input_ms,ms,47.619829
+14,1,rofi-rs,search_ms,ms,46.745825499999995
+14,1,rofi-rs,clear_ms,ms,43.6493375
+14,1,rofi-rs,key_transport_ms,ms,0.510662
+14,1,rofi-rs,idle_rss_kib,KiB,51464
+14,1,rofi-rs,idle_pss_kib,KiB,18883
+14,1,rofi-rs,search_rss_kib,KiB,51480
+14,1,rofi-rs,search_pss_kib,KiB,18899
+14,1,rofi-rs,peak_rss_kib,KiB,51508
+14,1,rofi-rs,startup_cpu_ms,ms CPU,368.335999
+14,1,rofi-rs,startup_cpu_pct,% of one core,111.18028523996257
+14,1,rofi-rs,idle_cpu_pct,% of one core,0.7656029046106712
+14,1,rofi-rs,search_cpu_pct,% of one core,9.856860388263177
+14,1,rofi-rs,search_cpu_ms,ms CPU,78.564617
+14,1,rofi-rs,launch_ms,ms,18.969559
+14,1,rofi-rs,launch_client_ms,ms,18.410906
+14,2,native,first_present_ms,ms,225.493459
+14,2,native,catalog_present_ms,ms,225.493459
+14,2,native,focus_ms,ms,205.600629
+14,2,native,interactive_ms,ms,258.825459
+14,2,native,first_input_ms,ms,30.748235
+14,2,native,search_ms,ms,30.0368805
+14,2,native,clear_ms,ms,27.6897895
+14,2,native,key_transport_ms,ms,0.4733285
+14,2,native,idle_rss_kib,KiB,30212
+14,2,native,idle_pss_kib,KiB,8857
+14,2,native,search_rss_kib,KiB,30212
+14,2,native,search_pss_kib,KiB,8857
+14,2,native,peak_rss_kib,KiB,30212
+14,2,native,startup_cpu_ms,ms CPU,174.013515
+14,2,native,startup_cpu_pct,% of one core,76.4403599196827
+14,2,native,idle_cpu_pct,% of one core,0.03606632053319059
+14,2,native,search_cpu_pct,% of one core,8.606352241095077
+14,2,native,search_cpu_ms,ms CPU,45.717037
+14,2,native,launch_ms,ms,17.66409
+14,2,native,launch_client_ms,ms,17.140914
+14,3,rofi,first_present_ms,ms,205.85138
+14,3,rofi,catalog_present_ms,ms,322.50538
+14,3,rofi,focus_ms,ms,183.215869
+14,3,rofi,interactive_ms,ms,372.50038
+14,3,rofi,first_input_ms,ms,46.498253
+14,3,rofi,search_ms,ms,30.0996465
+14,3,rofi,clear_ms,ms,44.167283999999995
+14,3,rofi,key_transport_ms,ms,0.4801095
+14,3,rofi,idle_rss_kib,KiB,32856
+14,3,rofi,idle_pss_kib,KiB,10236
+14,3,rofi,search_rss_kib,KiB,32856
+14,3,rofi,search_pss_kib,KiB,10236
+14,3,rofi,peak_rss_kib,KiB,32856
+14,3,rofi,startup_cpu_ms,ms CPU,192.032544
+14,3,rofi,startup_cpu_pct,% of one core,92.15832676212648
+14,3,rofi,idle_cpu_pct,% of one core,0.16565221681639175
+14,3,rofi,search_cpu_pct,% of one core,21.442357832556837
+14,3,rofi,search_cpu_ms,ms CPU,141.014333
+14,3,rofi,launch_ms,ms,17.023632
+14,3,rofi,launch_client_ms,ms,16.406201
+15,1,native,first_present_ms,ms,225.541678
+15,1,native,catalog_present_ms,ms,225.541678
+15,1,native,focus_ms,ms,205.215534
+15,1,native,interactive_ms,ms,258.872678
+15,1,native,first_input_ms,ms,30.353609
+15,1,native,search_ms,ms,30.4224405
+15,1,native,clear_ms,ms,28.199002
+15,1,native,key_transport_ms,ms,0.466168
+15,1,native,idle_rss_kib,KiB,30372
+15,1,native,idle_pss_kib,KiB,8837
+15,1,native,search_rss_kib,KiB,30372
+15,1,native,search_pss_kib,KiB,8837
+15,1,native,peak_rss_kib,KiB,30372
+15,1,native,startup_cpu_ms,ms CPU,172.45152
+15,1,native,startup_cpu_pct,% of one core,75.60062876898637
+15,1,native,idle_cpu_pct,% of one core,0.030005093981018124
+15,1,native,search_cpu_pct,% of one core,7.617211795997172
+15,1,native,search_cpu_ms,ms CPU,40.437589
+15,1,native,launch_ms,ms,14.550703
+15,1,native,launch_client_ms,ms,14.004586
+15,2,rofi,first_present_ms,ms,193.207714
+15,2,rofi,catalog_present_ms,ms,309.861714
+15,2,rofi,focus_ms,ms,167.515205
+15,2,rofi,interactive_ms,ms,359.858714
+15,2,rofi,first_input_ms,ms,47.413615
+15,2,rofi,search_ms,ms,30.410535
+15,2,rofi,clear_ms,ms,28.1700715
+15,2,rofi,key_transport_ms,ms,0.466537
+15,2,rofi,idle_rss_kib,KiB,32788
+15,2,rofi,idle_pss_kib,KiB,10252
+15,2,rofi,search_rss_kib,KiB,32788
+15,2,rofi,search_pss_kib,KiB,10252
+15,2,rofi,peak_rss_kib,KiB,32812
+15,2,rofi,startup_cpu_ms,ms CPU,175.315132
+15,2,rofi,startup_cpu_pct,% of one core,89.50197618417589
+15,2,rofi,idle_cpu_pct,% of one core,0.16656734773610182
+15,2,rofi,search_cpu_pct,% of one core,23.90556394485695
+15,2,rofi,search_cpu_ms,ms CPU,130.650306
+15,2,rofi,launch_ms,ms,14.63609
+15,2,rofi,launch_client_ms,ms,14.182922
+15,3,rofi-rs,first_present_ms,ms,340.896525
+15,3,rofi-rs,catalog_present_ms,ms,340.896525
+15,3,rofi-rs,focus_ms,ms,319.329778
+15,3,rofi-rs,interactive_ms,ms,390.888525
+15,3,rofi-rs,first_input_ms,ms,47.486523
+15,3,rofi-rs,search_ms,ms,46.890936499999995
+15,3,rofi-rs,clear_ms,ms,44.211935
+15,3,rofi-rs,key_transport_ms,ms,0.5485605
+15,3,rofi-rs,idle_rss_kib,KiB,51236
+15,3,rofi-rs,idle_pss_kib,KiB,18687
+15,3,rofi-rs,search_rss_kib,KiB,51264
+15,3,rofi-rs,search_pss_kib,KiB,18715
+15,3,rofi-rs,peak_rss_kib,KiB,51264
+15,3,rofi-rs,startup_cpu_ms,ms CPU,374.968277
+15,3,rofi-rs,startup_cpu_pct,% of one core,109.31628493669422
+15,3,rofi-rs,idle_cpu_pct,% of one core,0.7378719642415383
+15,3,rofi-rs,search_cpu_pct,% of one core,9.883374163263637
+15,3,rofi-rs,search_cpu_ms,ms CPU,78.722432
+15,3,rofi-rs,launch_ms,ms,17.285831
+15,3,rofi-rs,launch_client_ms,ms,16.703444
+16,1,rofi,first_present_ms,ms,178.100086
+16,1,rofi,catalog_present_ms,ms,294.767086
+16,1,rofi,focus_ms,ms,161.657391
+16,1,rofi,interactive_ms,ms,344.771086
+16,1,rofi,first_input_ms,ms,46.894888
+16,1,rofi,search_ms,ms,29.976151
+16,1,rofi,clear_ms,ms,44.073817500000004
+16,1,rofi,key_transport_ms,ms,0.496421
+16,1,rofi,idle_rss_kib,KiB,32720
+16,1,rofi,idle_pss_kib,KiB,10241
+16,1,rofi,search_rss_kib,KiB,32720
+16,1,rofi,search_pss_kib,KiB,10241
+16,1,rofi,peak_rss_kib,KiB,32720
+16,1,rofi,startup_cpu_ms,ms CPU,168.186226
+16,1,rofi,startup_cpu_pct,% of one core,93.25796696197374
+16,1,rofi,idle_cpu_pct,% of one core,0.13081263682223726
+16,1,rofi,search_cpu_pct,% of one core,22.26209032467888
+16,1,rofi,search_cpu_ms,ms CPU,143.845833
+16,1,rofi,launch_ms,ms,18.37725
+16,1,rofi,launch_client_ms,ms,17.693669
+16,2,native,first_present_ms,ms,221.267241
+16,2,native,catalog_present_ms,ms,221.267241
+16,2,native,focus_ms,ms,197.752513
+16,2,native,interactive_ms,ms,254.602241
+16,2,native,first_input_ms,ms,30.008698
+16,2,native,search_ms,ms,30.101186
+16,2,native,clear_ms,ms,27.60532
+16,2,native,key_transport_ms,ms,0.4809575
+16,2,native,idle_rss_kib,KiB,30220
+16,2,native,idle_pss_kib,KiB,8916
+16,2,native,search_rss_kib,KiB,30220
+16,2,native,search_pss_kib,KiB,8916
+16,2,native,peak_rss_kib,KiB,30220
+16,2,native,startup_cpu_ms,ms CPU,164.289915
+16,2,native,startup_cpu_pct,% of one core,73.2830026475344
+16,2,native,idle_cpu_pct,% of one core,0.03898219436902686
+16,2,native,search_cpu_pct,% of one core,8.537442380339053
+16,2,native,search_cpu_ms,ms CPU,45.308034
+16,2,native,launch_ms,ms,15.889624
+16,2,native,launch_client_ms,ms,15.33697
+16,3,rofi-rs,first_present_ms,ms,373.7682
+16,3,rofi-rs,catalog_present_ms,ms,373.7682
+16,3,rofi-rs,focus_ms,ms,346.578481
+16,3,rofi-rs,interactive_ms,ms,407.1142
+16,3,rofi-rs,first_input_ms,ms,30.781289
+16,3,rofi-rs,search_ms,ms,46.787642000000005
+16,3,rofi-rs,clear_ms,ms,43.284096500000004
+16,3,rofi-rs,key_transport_ms,ms,0.491119
+16,3,rofi-rs,idle_rss_kib,KiB,51544
+16,3,rofi-rs,idle_pss_kib,KiB,18847
+16,3,rofi-rs,search_rss_kib,KiB,51568
+16,3,rofi-rs,search_pss_kib,KiB,18871
+16,3,rofi-rs,peak_rss_kib,KiB,51568
+16,3,rofi-rs,startup_cpu_ms,ms CPU,405.993745
+16,3,rofi-rs,startup_cpu_pct,% of one core,108.00323712502372
+16,3,rofi-rs,idle_cpu_pct,% of one core,0.7433999731914465
+16,3,rofi-rs,search_cpu_pct,% of one core,10.305135366160163
+16,3,rofi-rs,search_cpu_ms,ms CPU,82.161501
+16,3,rofi-rs,launch_ms,ms,20.975107
+16,3,rofi-rs,launch_client_ms,ms,20.363097
+17,1,native,first_present_ms,ms,214.434463
+17,1,native,catalog_present_ms,ms,214.434463
+17,1,native,focus_ms,ms,194.646208
+17,1,native,interactive_ms,ms,247.764463
+17,1,native,first_input_ms,ms,30.29736
+17,1,native,search_ms,ms,30.3251855
+17,1,native,clear_ms,ms,28.3908445
+17,1,native,key_transport_ms,ms,0.41939
+17,1,native,idle_rss_kib,KiB,30164
+17,1,native,idle_pss_kib,KiB,8790
+17,1,native,search_rss_kib,KiB,30164
+17,1,native,search_pss_kib,KiB,8790
+17,1,native,peak_rss_kib,KiB,30164
+17,1,native,startup_cpu_ms,ms CPU,161.701127
+17,1,native,startup_cpu_pct,% of one core,74.50822483741965
+17,1,native,idle_cpu_pct,% of one core,0.03076019521885275
+17,1,native,search_cpu_pct,% of one core,7.776428717134299
+17,1,native,search_cpu_ms,ms CPU,41.231217
+17,1,native,launch_ms,ms,15.936864
+17,1,native,launch_client_ms,ms,15.433059
+17,2,rofi-rs,first_present_ms,ms,340.874948
+17,2,rofi-rs,catalog_present_ms,ms,340.874948
+17,2,rofi-rs,focus_ms,ms,321.022403
+17,2,rofi-rs,interactive_ms,ms,390.876948
+17,2,rofi-rs,first_input_ms,ms,47.175975
+17,2,rofi-rs,search_ms,ms,47.317226500000004
+17,2,rofi-rs,clear_ms,ms,44.1806955
+17,2,rofi-rs,key_transport_ms,ms,0.4946615
+17,2,rofi-rs,idle_rss_kib,KiB,51532
+17,2,rofi-rs,idle_pss_kib,KiB,18889
+17,2,rofi-rs,search_rss_kib,KiB,51556
+17,2,rofi-rs,search_pss_kib,KiB,18913
+17,2,rofi-rs,peak_rss_kib,KiB,51556
+17,2,rofi-rs,startup_cpu_ms,ms CPU,384.177703
+17,2,rofi-rs,startup_cpu_pct,% of one core,111.9162204578615
+17,2,rofi-rs,idle_cpu_pct,% of one core,0.7194411091905321
+17,2,rofi-rs,search_cpu_pct,% of one core,9.44964027690732
+17,2,rofi-rs,search_cpu_ms,ms CPU,75.227495
+17,2,rofi-rs,launch_ms,ms,18.183362
+17,2,rofi-rs,launch_client_ms,ms,17.597385
+17,3,rofi,first_present_ms,ms,215.053309
+17,3,rofi,catalog_present_ms,ms,331.719309
+17,3,rofi,focus_ms,ms,191.204108
+17,3,rofi,interactive_ms,ms,381.715309
+17,3,rofi,first_input_ms,ms,47.400612
+17,3,rofi,search_ms,ms,30.6019425
+17,3,rofi,clear_ms,ms,28.292275
+17,3,rofi,key_transport_ms,ms,0.519709
+17,3,rofi,idle_rss_kib,KiB,32692
+17,3,rofi,idle_pss_kib,KiB,10242
+17,3,rofi,search_rss_kib,KiB,32692
+17,3,rofi,search_pss_kib,KiB,10242
+17,3,rofi,peak_rss_kib,KiB,32692
+17,3,rofi,startup_cpu_ms,ms CPU,200.635568
+17,3,rofi,startup_cpu_pct,% of one core,92.26914551411251
+17,3,rofi,idle_cpu_pct,% of one core,0.14455693735470304
+17,3,rofi,search_cpu_pct,% of one core,24.38138032837011
+17,3,rofi,search_cpu_ms,ms CPU,128.632413
+17,3,rofi,launch_ms,ms,15.963699
+17,3,rofi,launch_client_ms,ms,15.386384
+18,1,rofi-rs,first_present_ms,ms,356.130896
+18,1,rofi-rs,catalog_present_ms,ms,356.130896
+18,1,rofi-rs,focus_ms,ms,331.092277
+18,1,rofi-rs,interactive_ms,ms,389.469896
+18,1,rofi-rs,first_input_ms,ms,30.505851
+18,1,rofi-rs,search_ms,ms,47.349816000000004
+18,1,rofi-rs,clear_ms,ms,43.015637
+18,1,rofi-rs,key_transport_ms,ms,0.47032
+18,1,rofi-rs,idle_rss_kib,KiB,51572
+18,1,rofi-rs,idle_pss_kib,KiB,18867
+18,1,rofi-rs,search_rss_kib,KiB,51592
+18,1,rofi-rs,search_pss_kib,KiB,18887
+18,1,rofi-rs,peak_rss_kib,KiB,51616
+18,1,rofi-rs,startup_cpu_ms,ms CPU,399.928725
+18,1,rofi-rs,startup_cpu_pct,% of one core,111.56956847170362
+18,1,rofi-rs,idle_cpu_pct,% of one core,0.7692768917535953
+18,1,rofi-rs,search_cpu_pct,% of one core,9.577885257601253
+18,1,rofi-rs,search_cpu_ms,ms CPU,76.169324
+18,1,rofi-rs,launch_ms,ms,17.164624
+18,1,rofi-rs,launch_client_ms,ms,16.570143
+18,2,rofi,first_present_ms,ms,199.297725
+18,2,rofi,catalog_present_ms,ms,315.963725
+18,2,rofi,focus_ms,ms,174.315167
+18,2,rofi,interactive_ms,ms,365.961725
+18,2,rofi,first_input_ms,ms,47.247051
+18,2,rofi,search_ms,ms,31.4605085
+18,2,rofi,clear_ms,ms,30.1326965
+18,2,rofi,key_transport_ms,ms,0.29929
+18,2,rofi,idle_rss_kib,KiB,32836
+18,2,rofi,idle_pss_kib,KiB,10236
+18,2,rofi,search_rss_kib,KiB,32836
+18,2,rofi,search_pss_kib,KiB,10236
+18,2,rofi,peak_rss_kib,KiB,32836
+18,2,rofi,startup_cpu_ms,ms CPU,185.636642
+18,2,rofi,startup_cpu_pct,% of one core,91.63942379973977
+18,2,rofi,idle_cpu_pct,% of one core,0.11727718945323563
+18,2,rofi,search_cpu_pct,% of one core,13.914839746002835
+18,2,rofi,search_cpu_ms,ms CPU,73.992822
+18,2,rofi,launch_ms,ms,9.942708
+18,2,rofi,launch_client_ms,ms,9.521023
+18,3,native,first_present_ms,ms,162.490615
+18,3,native,catalog_present_ms,ms,162.490615
+18,3,native,focus_ms,ms,136.53325
+18,3,native,interactive_ms,ms,195.827615
+18,3,native,first_input_ms,ms,31.294144
+18,3,native,search_ms,ms,30.85736
+18,3,native,clear_ms,ms,28.9103235
+18,3,native,key_transport_ms,ms,0.4068275
+18,3,native,idle_rss_kib,KiB,30184
+18,3,native,idle_pss_kib,KiB,8820
+18,3,native,search_rss_kib,KiB,30184
+18,3,native,search_pss_kib,KiB,8820
+18,3,native,peak_rss_kib,KiB,30192
+18,3,native,startup_cpu_ms,ms CPU,112.044175
+18,3,native,startup_cpu_pct,% of one core,68.26038387322377
+18,3,native,idle_cpu_pct,% of one core,0.022233023992992502
+18,3,native,search_cpu_pct,% of one core,6.642326484239636
+18,3,native,search_cpu_ms,ms CPU,35.338604
+18,3,native,launch_ms,ms,12.306354
+18,3,native,launch_client_ms,ms,11.841416
+19,1,rofi,first_present_ms,ms,166.692836
+19,1,rofi,catalog_present_ms,ms,283.357836
+19,1,rofi,focus_ms,ms,147.611127
+19,1,rofi,interactive_ms,ms,333.352836
+19,1,rofi,first_input_ms,ms,47.079597
+19,1,rofi,search_ms,ms,30.569233500000003
+19,1,rofi,clear_ms,ms,28.387273999999998
+19,1,rofi,key_transport_ms,ms,0.4783735
+19,1,rofi,idle_rss_kib,KiB,32784
+19,1,rofi,idle_pss_kib,KiB,10231
+19,1,rofi,search_rss_kib,KiB,32784
+19,1,rofi,search_pss_kib,KiB,10231
+19,1,rofi,peak_rss_kib,KiB,32888
+19,1,rofi,startup_cpu_ms,ms CPU,156.650339
+19,1,rofi,startup_cpu_pct,% of one core,92.48772295293762
+19,1,rofi,idle_cpu_pct,% of one core,0.05914818758641148
+19,1,rofi,search_cpu_pct,% of one core,21.734829015165694
+19,1,rofi,search_cpu_ms,ms CPU,115.607386
+19,1,rofi,launch_ms,ms,15.593399
+19,1,rofi,launch_client_ms,ms,15.158661
+19,2,rofi-rs,first_present_ms,ms,335.444755
+19,2,rofi-rs,catalog_present_ms,ms,335.444755
+19,2,rofi-rs,focus_ms,ms,311.488184
+19,2,rofi-rs,interactive_ms,ms,368.763755
+19,2,rofi-rs,first_input_ms,ms,30.539021
+19,2,rofi-rs,search_ms,ms,47.003698
+19,2,rofi-rs,clear_ms,ms,44.071204
+19,2,rofi-rs,key_transport_ms,ms,0.4597605
+19,2,rofi-rs,idle_rss_kib,KiB,51232
+19,2,rofi-rs,idle_pss_kib,KiB,18689
+19,2,rofi-rs,search_rss_kib,KiB,51256
+19,2,rofi-rs,search_pss_kib,KiB,18713
+19,2,rofi-rs,peak_rss_kib,KiB,51256
+19,2,rofi-rs,startup_cpu_ms,ms CPU,369.943407
+19,2,rofi-rs,startup_cpu_pct,% of one core,109.49996022323448
+19,2,rofi-rs,idle_cpu_pct,% of one core,0.7398141558716856
+19,2,rofi-rs,search_cpu_pct,% of one core,9.07716542469793
+19,2,rofi-rs,search_cpu_ms,ms CPU,72.311492
+19,2,rofi-rs,launch_ms,ms,16.424011
+19,2,rofi-rs,launch_client_ms,ms,15.941519
+19,3,native,first_present_ms,ms,200.344656
+19,3,native,catalog_present_ms,ms,200.344656
+19,3,native,focus_ms,ms,185.487235
+19,3,native,interactive_ms,ms,233.674656
+19,3,native,first_input_ms,ms,30.704496
+19,3,native,search_ms,ms,30.33222
+19,3,native,clear_ms,ms,28.3249685
+19,3,native,key_transport_ms,ms,0.4761725
+19,3,native,idle_rss_kib,KiB,30212
+19,3,native,idle_pss_kib,KiB,8813
+19,3,native,search_rss_kib,KiB,30212
+19,3,native,search_pss_kib,KiB,8813
+19,3,native,peak_rss_kib,KiB,30400
+19,3,native,startup_cpu_ms,ms CPU,155.199675
+19,3,native,startup_cpu_pct,% of one core,76.60870774700071
+19,3,native,idle_cpu_pct,% of one core,0.03137774170088747
+19,3,native,search_cpu_pct,% of one core,7.693352420003514
+19,3,native,search_cpu_ms,ms CPU,40.889341
+19,3,native,launch_ms,ms,16.128571
+19,3,native,launch_client_ms,ms,15.636221
+20,1,rofi-rs,first_present_ms,ms,345.431309
+20,1,rofi-rs,catalog_present_ms,ms,345.431309
+20,1,rofi-rs,focus_ms,ms,314.57552
+20,1,rofi-rs,interactive_ms,ms,378.759309
+20,1,rofi-rs,first_input_ms,ms,30.609021
+20,1,rofi-rs,search_ms,ms,46.747564499999996
+20,1,rofi-rs,clear_ms,ms,43.3026375
+20,1,rofi-rs,key_transport_ms,ms,0.574826
+20,1,rofi-rs,idle_rss_kib,KiB,51480
+20,1,rofi-rs,idle_pss_kib,KiB,18849
+20,1,rofi-rs,search_rss_kib,KiB,51504
+20,1,rofi-rs,search_pss_kib,KiB,18873
+20,1,rofi-rs,peak_rss_kib,KiB,51504
+20,1,rofi-rs,startup_cpu_ms,ms CPU,372.25504
+20,1,rofi-rs,startup_cpu_pct,% of one core,107.08451182234401
+20,1,rofi-rs,idle_cpu_pct,% of one core,0.7031487686101094
+20,1,rofi-rs,search_cpu_pct,% of one core,10.135047034255281
+20,1,rofi-rs,search_cpu_ms,ms CPU,80.794767
+20,1,rofi-rs,launch_ms,ms,19.925077
+20,1,rofi-rs,launch_client_ms,ms,19.339654
+20,2,native,first_present_ms,ms,226.995676
+20,2,native,catalog_present_ms,ms,226.995676
+20,2,native,focus_ms,ms,201.918155
+20,2,native,interactive_ms,ms,260.326676
+20,2,native,first_input_ms,ms,30.733061
+20,2,native,search_ms,ms,30.353749999999998
+20,2,native,clear_ms,ms,28.292688
+20,2,native,key_transport_ms,ms,0.435158
+20,2,native,idle_rss_kib,KiB,30256
+20,2,native,idle_pss_kib,KiB,8842
+20,2,native,search_rss_kib,KiB,30256
+20,2,native,search_pss_kib,KiB,8842
+20,2,native,peak_rss_kib,KiB,30256
+20,2,native,startup_cpu_ms,ms CPU,166.656971
+20,2,native,startup_cpu_pct,% of one core,72.71333796544243
+20,2,native,idle_cpu_pct,% of one core,0.03153830750087464
+20,2,native,search_cpu_pct,% of one core,8.004420965516852
+20,2,native,search_cpu_ms,ms CPU,42.5551
+20,2,native,launch_ms,ms,15.590505
+20,2,native,launch_client_ms,ms,15.156165
+20,3,rofi,first_present_ms,ms,192.914889
+20,3,rofi,catalog_present_ms,ms,309.580889
+20,3,rofi,focus_ms,ms,171.497521
+20,3,rofi,interactive_ms,ms,359.575889
+20,3,rofi,first_input_ms,ms,46.998666
+20,3,rofi,search_ms,ms,30.420808
+20,3,rofi,clear_ms,ms,28.157952
+20,3,rofi,key_transport_ms,ms,0.498357
+20,3,rofi,idle_rss_kib,KiB,32820
+20,3,rofi,idle_pss_kib,KiB,10246
+20,3,rofi,search_rss_kib,KiB,32820
+20,3,rofi,search_pss_kib,KiB,10264
+20,3,rofi,peak_rss_kib,KiB,32820
+20,3,rofi,startup_cpu_ms,ms CPU,180.769349
+20,3,rofi,startup_cpu_pct,% of one core,92.43747888803117
+20,3,rofi,idle_cpu_pct,% of one core,0.17214765740427795
+20,3,rofi,search_cpu_pct,% of one core,24.253425863402505
+20,3,rofi,search_cpu_ms,ms CPU,132.115133
+20,3,rofi,launch_ms,ms,15.489317
+20,3,rofi,launch_client_ms,ms,15.076294
+21,1,native,first_present_ms,ms,209.932549
+21,1,native,catalog_present_ms,ms,209.932549
+21,1,native,focus_ms,ms,193.440535
+21,1,native,interactive_ms,ms,243.263549
+21,1,native,first_input_ms,ms,30.431436
+21,1,native,search_ms,ms,30.334024999999997
+21,1,native,clear_ms,ms,28.36606
+21,1,native,key_transport_ms,ms,0.434484
+21,1,native,idle_rss_kib,KiB,30472
+21,1,native,idle_pss_kib,KiB,8949
+21,1,native,search_rss_kib,KiB,30472
+21,1,native,search_pss_kib,KiB,8949
+21,1,native,peak_rss_kib,KiB,30472
+21,1,native,startup_cpu_ms,ms CPU,162.106436
+21,1,native,startup_cpu_pct,% of one core,76.33590991254813
+21,1,native,idle_cpu_pct,% of one core,0.036370911264673234
+21,1,native,search_cpu_pct,% of one core,7.604140381653423
+21,1,native,search_cpu_ms,ms CPU,40.395318
+21,1,native,launch_ms,ms,14.337689
+21,1,native,launch_client_ms,ms,13.887885
+21,2,rofi,first_present_ms,ms,193.036815
+21,2,rofi,catalog_present_ms,ms,309.689815
+21,2,rofi,focus_ms,ms,165.566247
+21,2,rofi,interactive_ms,ms,359.697815
+21,2,rofi,first_input_ms,ms,47.10261
+21,2,rofi,search_ms,ms,30.323501
+21,2,rofi,clear_ms,ms,28.107221
+21,2,rofi,key_transport_ms,ms,0.467449
+21,2,rofi,idle_rss_kib,KiB,32840
+21,2,rofi,idle_pss_kib,KiB,10242
+21,2,rofi,search_rss_kib,KiB,32840
+21,2,rofi,search_pss_kib,KiB,10242
+21,2,rofi,peak_rss_kib,KiB,32840
+21,2,rofi,startup_cpu_ms,ms CPU,176.149616
+21,2,rofi,startup_cpu_pct,% of one core,90.02451114948462
+21,2,rofi,idle_cpu_pct,% of one core,0.16395913023716796
+21,2,rofi,search_cpu_pct,% of one core,23.571077320599972
+21,2,rofi,search_cpu_ms,ms CPU,128.847569
+21,2,rofi,launch_ms,ms,14.258588
+21,2,rofi,launch_client_ms,ms,13.823371
+21,3,rofi-rs,first_present_ms,ms,340.703835
+21,3,rofi-rs,catalog_present_ms,ms,340.703835
+21,3,rofi-rs,focus_ms,ms,312.30217
+21,3,rofi-rs,interactive_ms,ms,374.038835
+21,3,rofi-rs,first_input_ms,ms,30.780076
+21,3,rofi-rs,search_ms,ms,46.841528499999995
+21,3,rofi-rs,clear_ms,ms,44.151533
+21,3,rofi-rs,key_transport_ms,ms,0.468467
+21,3,rofi-rs,idle_rss_kib,KiB,51652
+21,3,rofi-rs,idle_pss_kib,KiB,18842
+21,3,rofi-rs,search_rss_kib,KiB,51676
+21,3,rofi-rs,search_pss_kib,KiB,18866
+21,3,rofi-rs,peak_rss_kib,KiB,51676
+21,3,rofi-rs,startup_cpu_ms,ms CPU,375.298828
+21,3,rofi-rs,startup_cpu_pct,% of one core,109.45326700415475
+21,3,rofi-rs,idle_cpu_pct,% of one core,0.7730111362045026
+21,3,rofi-rs,search_cpu_pct,% of one core,9.837963049112675
+21,3,rofi-rs,search_cpu_ms,ms CPU,78.377662
+21,3,rofi-rs,launch_ms,ms,23.41726
+21,3,rofi-rs,launch_client_ms,ms,22.68786
+22,1,rofi,first_present_ms,ms,177.868065
+22,1,rofi,catalog_present_ms,ms,294.537065
+22,1,rofi,focus_ms,ms,161.38026
+22,1,rofi,interactive_ms,ms,344.529065
+22,1,rofi,first_input_ms,ms,47.407934
+22,1,rofi,search_ms,ms,30.4429435
+22,1,rofi,clear_ms,ms,28.256774
+22,1,rofi,key_transport_ms,ms,0.435774
+22,1,rofi,idle_rss_kib,KiB,32736
+22,1,rofi,idle_pss_kib,KiB,10196
+22,1,rofi,search_rss_kib,KiB,32736
+22,1,rofi,search_pss_kib,KiB,10196
+22,1,rofi,peak_rss_kib,KiB,32804
+22,1,rofi,startup_cpu_ms,ms CPU,168.583198
+22,1,rofi,startup_cpu_pct,% of one core,93.39997430081254
+22,1,rofi,idle_cpu_pct,% of one core,0.14150134963843058
+22,1,rofi,search_cpu_pct,% of one core,23.9769847292668
+22,1,rofi,search_cpu_ms,ms CPU,127.154679
+22,1,rofi,launch_ms,ms,14.960057
+22,1,rofi,launch_client_ms,ms,14.338163
+22,2,native,first_present_ms,ms,224.391031
+22,2,native,catalog_present_ms,ms,224.391031
+22,2,native,focus_ms,ms,197.479221
+22,2,native,interactive_ms,ms,257.720031
+22,2,native,first_input_ms,ms,30.509006
+22,2,native,search_ms,ms,30.075705999999997
+22,2,native,clear_ms,ms,28.0553035
+22,2,native,key_transport_ms,ms,0.463119
+22,2,native,idle_rss_kib,KiB,30232
+22,2,native,idle_pss_kib,KiB,8825
+22,2,native,search_rss_kib,KiB,30232
+22,2,native,search_pss_kib,KiB,8825
+22,2,native,peak_rss_kib,KiB,30232
+22,2,native,startup_cpu_ms,ms CPU,164.560952
+22,2,native,startup_cpu_pct,% of one core,72.55929573868194
+22,2,native,idle_cpu_pct,% of one core,0.03967925334463811
+22,2,native,search_cpu_pct,% of one core,8.588937854938473
+22,2,native,search_cpu_ms,ms CPU,45.636309
+22,2,native,launch_ms,ms,16.670338
+22,2,native,launch_client_ms,ms,16.112382
+22,3,rofi-rs,first_present_ms,ms,356.547332
+22,3,rofi-rs,catalog_present_ms,ms,356.547332
+22,3,rofi-rs,focus_ms,ms,329.839758
+22,3,rofi-rs,interactive_ms,ms,389.880332
+22,3,rofi-rs,first_input_ms,ms,30.814625
+22,3,rofi-rs,search_ms,ms,46.5705765
+22,3,rofi-rs,clear_ms,ms,43.3342165
+22,3,rofi-rs,key_transport_ms,ms,0.50183
+22,3,rofi-rs,idle_rss_kib,KiB,51192
+22,3,rofi-rs,idle_pss_kib,KiB,18628
+22,3,rofi-rs,search_rss_kib,KiB,51220
+22,3,rofi-rs,search_pss_kib,KiB,18656
+22,3,rofi-rs,peak_rss_kib,KiB,51220
+22,3,rofi-rs,startup_cpu_ms,ms CPU,391.880742
+22,3,rofi-rs,startup_cpu_pct,% of one core,109.26041733430135
+22,3,rofi-rs,idle_cpu_pct,% of one core,0.7526601889688029
+22,3,rofi-rs,search_cpu_pct,% of one core,10.562412181639498
+22,3,rofi-rs,search_cpu_ms,ms CPU,84.147039
+22,3,rofi-rs,launch_ms,ms,20.330119
+22,3,rofi-rs,launch_client_ms,ms,19.803369
+23,1,native,first_present_ms,ms,214.229812
+23,1,native,catalog_present_ms,ms,214.229812
+23,1,native,focus_ms,ms,202.539908
+23,1,native,interactive_ms,ms,247.553812
+23,1,native,first_input_ms,ms,29.934569
+23,1,native,search_ms,ms,30.411953
+23,1,native,clear_ms,ms,28.244260500000003
+23,1,native,key_transport_ms,ms,0.4649355
+23,1,native,idle_rss_kib,KiB,30384
+23,1,native,idle_pss_kib,KiB,8881
+23,1,native,search_rss_kib,KiB,30384
+23,1,native,search_pss_kib,KiB,8881
+23,1,native,peak_rss_kib,KiB,30384
+23,1,native,startup_cpu_ms,ms CPU,167.299058
+23,1,native,startup_cpu_pct,% of one core,77.08578822003093
+23,1,native,idle_cpu_pct,% of one core,0.0387027803535456
+23,1,native,search_cpu_pct,% of one core,8.198345972786457
+23,1,native,search_cpu_ms,ms CPU,43.569943
+23,1,native,launch_ms,ms,17.298376
+23,1,native,launch_client_ms,ms,16.744852
+23,2,rofi-rs,first_present_ms,ms,356.352156
+23,2,rofi-rs,catalog_present_ms,ms,356.352156
+23,2,rofi-rs,focus_ms,ms,327.993261
+23,2,rofi-rs,interactive_ms,ms,389.678156
+23,2,rofi-rs,first_input_ms,ms,30.553212
+23,2,rofi-rs,search_ms,ms,47.3668375
+23,2,rofi-rs,clear_ms,ms,44.253114999999994
+23,2,rofi-rs,key_transport_ms,ms,0.4597525
+23,2,rofi-rs,idle_rss_kib,KiB,51248
+23,2,rofi-rs,idle_pss_kib,KiB,18699
+23,2,rofi-rs,search_rss_kib,KiB,51272
+23,2,rofi-rs,search_pss_kib,KiB,18723
+23,2,rofi-rs,peak_rss_kib,KiB,51272
+23,2,rofi-rs,startup_cpu_ms,ms CPU,393.782289
+23,2,rofi-rs,startup_cpu_pct,% of one core,109.7722981238945
+23,2,rofi-rs,idle_cpu_pct,% of one core,0.7531981545056995
+23,2,rofi-rs,search_cpu_pct,% of one core,9.583994970965392
+23,2,rofi-rs,search_cpu_ms,ms CPU,76.31102
+23,2,rofi-rs,launch_ms,ms,18.603197
+23,2,rofi-rs,launch_client_ms,ms,18.100101
+23,3,rofi,first_present_ms,ms,190.943965
+23,3,rofi,catalog_present_ms,ms,307.611965
+23,3,rofi,focus_ms,ms,165.300611
+23,3,rofi,interactive_ms,ms,357.609965
+23,3,rofi,first_input_ms,ms,47.2953
+23,3,rofi,search_ms,ms,30.59284
+23,3,rofi,clear_ms,ms,28.010891
+23,3,rofi,key_transport_ms,ms,0.49787
+23,3,rofi,idle_rss_kib,KiB,32792
+23,3,rofi,idle_pss_kib,KiB,10250
+23,3,rofi,search_rss_kib,KiB,32792
+23,3,rofi,search_pss_kib,KiB,10250
+23,3,rofi,peak_rss_kib,KiB,32980
+23,3,rofi,startup_cpu_ms,ms CPU,172.53919
+23,3,rofi,startup_cpu_pct,% of one core,89.24461142137561
+23,3,rofi,idle_cpu_pct,% of one core,0.13574787578867561
+23,3,rofi,search_cpu_pct,% of one core,24.878193519079833
+23,3,rofi,search_cpu_ms,ms CPU,131.679624
+23,3,rofi,launch_ms,ms,14.229502
+23,3,rofi,launch_client_ms,ms,13.754343
+24,1,rofi-rs,first_present_ms,ms,355.887581
+24,1,rofi-rs,catalog_present_ms,ms,355.887581
+24,1,rofi-rs,focus_ms,ms,327.754091
+24,1,rofi-rs,interactive_ms,ms,389.212581
+24,1,rofi-rs,first_input_ms,ms,30.33911
+24,1,rofi-rs,search_ms,ms,48.1614815
+24,1,rofi-rs,clear_ms,ms,46.695166
+24,1,rofi-rs,key_transport_ms,ms,0.345362
+24,1,rofi-rs,idle_rss_kib,KiB,51352
+24,1,rofi-rs,idle_pss_kib,KiB,18790
+24,1,rofi-rs,search_rss_kib,KiB,51376
+24,1,rofi-rs,search_pss_kib,KiB,18814
+24,1,rofi-rs,peak_rss_kib,KiB,51376
+24,1,rofi-rs,startup_cpu_ms,ms CPU,386.255477
+24,1,rofi-rs,startup_cpu_pct,% of one core,107.79678408839438
+24,1,rofi-rs,idle_cpu_pct,% of one core,0.7110029891028381
+24,1,rofi-rs,search_cpu_pct,% of one core,6.3656203520075705
+24,1,rofi-rs,search_cpu_ms,ms CPU,50.641251
+24,1,rofi-rs,launch_ms,ms,7.556086
+24,1,rofi-rs,launch_client_ms,ms,7.293505
+24,2,rofi,first_present_ms,ms,100.053783
+24,2,rofi,catalog_present_ms,ms,183.378783
+24,2,rofi,focus_ms,ms,70.966592
+24,2,rofi,interactive_ms,ms,233.383783
+24,2,rofi,first_input_ms,ms,48.224225
+24,2,rofi,search_ms,ms,30.8978065
+24,2,rofi,clear_ms,ms,29.215728
+24,2,rofi,key_transport_ms,ms,0.38012
+24,2,rofi,idle_rss_kib,KiB,32620
+24,2,rofi,idle_pss_kib,KiB,10206
+24,2,rofi,search_rss_kib,KiB,32620
+24,2,rofi,search_pss_kib,KiB,10206
+24,2,rofi,peak_rss_kib,KiB,32620
+24,2,rofi,startup_cpu_ms,ms CPU,78.10528
+24,2,rofi,startup_cpu_pct,% of one core,77.47662613312693
+24,2,rofi,idle_cpu_pct,% of one core,0.05511037433466716
+24,2,rofi,search_cpu_pct,% of one core,18.6193013365182
+24,2,rofi,search_cpu_ms,ms CPU,99.044878
+24,2,rofi,launch_ms,ms,12.60039
+24,2,rofi,launch_client_ms,ms,12.197939
+24,3,native,first_present_ms,ms,178.676752
+24,3,native,catalog_present_ms,ms,178.676752
+24,3,native,focus_ms,ms,155.661343
+24,3,native,interactive_ms,ms,212.005752
+24,3,native,first_input_ms,ms,30.412732
+24,3,native,search_ms,ms,30.5942665
+24,3,native,clear_ms,ms,28.7014225
+24,3,native,key_transport_ms,ms,0.4268355
+24,3,native,idle_rss_kib,KiB,30296
+24,3,native,idle_pss_kib,KiB,8910
+24,3,native,search_rss_kib,KiB,30296
+24,3,native,search_pss_kib,KiB,8910
+24,3,native,peak_rss_kib,KiB,30296
+24,3,native,startup_cpu_ms,ms CPU,128.987583
+24,3,native,startup_cpu_pct,% of one core,71.17564504005935
+24,3,native,idle_cpu_pct,% of one core,0.02064624102655264
+24,3,native,search_cpu_pct,% of one core,7.32469369833388
+24,3,native,search_cpu_ms,ms CPU,38.957091
+24,3,native,launch_ms,ms,14.434923
+24,3,native,launch_client_ms,ms,13.83254
+25,1,rofi,first_present_ms,ms,163.697445
+25,1,rofi,catalog_present_ms,ms,280.354445
+25,1,rofi,focus_ms,ms,149.036394
+25,1,rofi,interactive_ms,ms,330.352445
+25,1,rofi,first_input_ms,ms,47.182553
+25,1,rofi,search_ms,ms,30.429292
+25,1,rofi,clear_ms,ms,28.1156075
+25,1,rofi,key_transport_ms,ms,0.456615
+25,1,rofi,idle_rss_kib,KiB,32852
+25,1,rofi,idle_pss_kib,KiB,10264
+25,1,rofi,search_rss_kib,KiB,32852
+25,1,rofi,search_pss_kib,KiB,10264
+25,1,rofi,peak_rss_kib,KiB,32852
+25,1,rofi,startup_cpu_ms,ms CPU,156.472745
+25,1,rofi,startup_cpu_pct,% of one core,94.21482643557466
+25,1,rofi,idle_cpu_pct,% of one core,0.13849971435301614
+25,1,rofi,search_cpu_pct,% of one core,24.119454246322242
+25,1,rofi,search_cpu_ms,ms CPU,131.507456
+25,1,rofi,launch_ms,ms,14.467431
+25,1,rofi,launch_client_ms,ms,13.910623
+25,2,rofi-rs,first_present_ms,ms,351.628862
+25,2,rofi-rs,catalog_present_ms,ms,351.628862
+25,2,rofi-rs,focus_ms,ms,325.55218
+25,2,rofi-rs,interactive_ms,ms,384.968862
+25,2,rofi-rs,first_input_ms,ms,30.81398
+25,2,rofi-rs,search_ms,ms,47.004908
+25,2,rofi-rs,clear_ms,ms,44.013373
+25,2,rofi-rs,key_transport_ms,ms,0.455598
+25,2,rofi-rs,idle_rss_kib,KiB,51496
+25,2,rofi-rs,idle_pss_kib,KiB,18922
+25,2,rofi-rs,search_rss_kib,KiB,51516
+25,2,rofi-rs,search_pss_kib,KiB,18942
+25,2,rofi-rs,peak_rss_kib,KiB,51532
+25,2,rofi-rs,startup_cpu_ms,ms CPU,382.187026
+25,2,rofi-rs,startup_cpu_pct,% of one core,108.03335543296309
+25,2,rofi-rs,idle_cpu_pct,% of one core,0.6795184333956177
+25,2,rofi-rs,search_cpu_pct,% of one core,9.879428490217224
+25,2,rofi-rs,search_cpu_ms,ms CPU,78.685848
+25,2,rofi-rs,launch_ms,ms,19.811993
+25,2,rofi-rs,launch_client_ms,ms,19.094951
+25,3,native,first_present_ms,ms,211.542927
+25,3,native,catalog_present_ms,ms,211.542927
+25,3,native,focus_ms,ms,188.376925
+25,3,native,interactive_ms,ms,244.872927
+25,3,native,first_input_ms,ms,30.929022
+25,3,native,search_ms,ms,30.352518500000002
+25,3,native,clear_ms,ms,28.3517935
+25,3,native,key_transport_ms,ms,0.4338855
+25,3,native,idle_rss_kib,KiB,30204
+25,3,native,idle_pss_kib,KiB,8877
+25,3,native,search_rss_kib,KiB,30204
+25,3,native,search_pss_kib,KiB,8877
+25,3,native,peak_rss_kib,KiB,30204
+25,3,native,startup_cpu_ms,ms CPU,156.316639
+25,3,native,startup_cpu_pct,% of one core,73.17542365909496
+25,3,native,idle_cpu_pct,% of one core,0.03265768261558693
+25,3,native,search_cpu_pct,% of one core,7.656821982771888
+25,3,native,search_cpu_ms,ms CPU,40.697335
+25,3,native,launch_ms,ms,14.077812
+25,3,native,launch_client_ms,ms,13.596132
+26,1,rofi-rs,first_present_ms,ms,328.172018
+26,1,rofi-rs,catalog_present_ms,ms,328.172018
+26,1,rofi-rs,focus_ms,ms,310.487677
+26,1,rofi-rs,interactive_ms,ms,378.168018
+26,1,rofi-rs,first_input_ms,ms,47.30688
+26,1,rofi-rs,search_ms,ms,46.687505
+26,1,rofi-rs,clear_ms,ms,43.953576999999996
+26,1,rofi-rs,key_transport_ms,ms,0.489156
+26,1,rofi-rs,idle_rss_kib,KiB,51528
+26,1,rofi-rs,idle_pss_kib,KiB,18751
+26,1,rofi-rs,search_rss_kib,KiB,51544
+26,1,rofi-rs,search_pss_kib,KiB,18767
+26,1,rofi-rs,peak_rss_kib,KiB,51544
+26,1,rofi-rs,startup_cpu_ms,ms CPU,370.798367
+26,1,rofi-rs,startup_cpu_pct,% of one core,112.20123004014768
+26,1,rofi-rs,idle_cpu_pct,% of one core,0.7578874903729629
+26,1,rofi-rs,search_cpu_pct,% of one core,9.859823736706373
+26,1,rofi-rs,search_cpu_ms,ms CPU,76.916096
+26,1,rofi-rs,launch_ms,ms,19.315846
+26,1,rofi-rs,launch_client_ms,ms,18.663128
+26,2,native,first_present_ms,ms,209.033211
+26,2,native,catalog_present_ms,ms,209.033211
+26,2,native,focus_ms,ms,194.061046
+26,2,native,interactive_ms,ms,242.373211
+26,2,native,first_input_ms,ms,30.788035
+26,2,native,search_ms,ms,29.9701655
+26,2,native,clear_ms,ms,27.712301
+26,2,native,key_transport_ms,ms,0.4916405
+26,2,native,idle_rss_kib,KiB,30188
+26,2,native,idle_pss_kib,KiB,8867
+26,2,native,search_rss_kib,KiB,30188
+26,2,native,search_pss_kib,KiB,8867
+26,2,native,peak_rss_kib,KiB,30188
+26,2,native,startup_cpu_ms,ms CPU,162.503595
+26,2,native,startup_cpu_pct,% of one core,76.94514138759419
+26,2,native,idle_cpu_pct,% of one core,0.025221406863525316
+26,2,native,search_cpu_pct,% of one core,8.512333435725797
+26,2,native,search_cpu_ms,ms CPU,45.272764
+26,2,native,launch_ms,ms,17.738933
+26,2,native,launch_client_ms,ms,17.234206
+26,3,rofi,first_present_ms,ms,188.466248
+26,3,rofi,catalog_present_ms,ms,321.802248
+26,3,rofi,focus_ms,ms,176.847168
+26,3,rofi,interactive_ms,ms,371.802248
+26,3,rofi,first_input_ms,ms,46.693892
+26,3,rofi,search_ms,ms,30.319882
+26,3,rofi,clear_ms,ms,28.0497585
+26,3,rofi,key_transport_ms,ms,0.4328185
+26,3,rofi,idle_rss_kib,KiB,32664
+26,3,rofi,idle_pss_kib,KiB,10202
+26,3,rofi,search_rss_kib,KiB,32664
+26,3,rofi,search_pss_kib,KiB,10202
+26,3,rofi,peak_rss_kib,KiB,32664
+26,3,rofi,startup_cpu_ms,ms CPU,183.057237
+26,3,rofi,startup_cpu_pct,% of one core,95.14745489658772
+26,3,rofi,idle_cpu_pct,% of one core,0.08921499220186163
+26,3,rofi,search_cpu_pct,% of one core,24.37224541276281
+26,3,rofi,search_cpu_ms,ms CPU,133.332786
+26,3,rofi,launch_ms,ms,17.019859
+26,3,rofi,launch_client_ms,ms,16.345327
+27,1,native,first_present_ms,ms,210.885223
+27,1,native,catalog_present_ms,ms,210.885223
+27,1,native,focus_ms,ms,194.314567
+27,1,native,interactive_ms,ms,244.212223
+27,1,native,first_input_ms,ms,30.369665
+27,1,native,search_ms,ms,30.291541000000002
+27,1,native,clear_ms,ms,28.3133455
+27,1,native,key_transport_ms,ms,0.455545
+27,1,native,idle_rss_kib,KiB,30316
+27,1,native,idle_pss_kib,KiB,8819
+27,1,native,search_rss_kib,KiB,30316
+27,1,native,search_pss_kib,KiB,8819
+27,1,native,peak_rss_kib,KiB,30316
+27,1,native,startup_cpu_ms,ms CPU,161.427378
+27,1,native,startup_cpu_pct,% of one core,75.62020360130123
+27,1,native,idle_cpu_pct,% of one core,0.032017331421513834
+27,1,native,search_cpu_pct,% of one core,7.490856594444723
+27,1,native,search_cpu_ms,ms CPU,39.799299
+27,1,native,launch_ms,ms,13.78162
+27,1,native,launch_client_ms,ms,13.251127
+27,2,rofi,first_present_ms,ms,192.976775
+27,2,rofi,catalog_present_ms,ms,326.295775
+27,2,rofi,focus_ms,ms,180.603451
+27,2,rofi,interactive_ms,ms,376.293775
+27,2,rofi,first_input_ms,ms,47.279601
+27,2,rofi,search_ms,ms,30.470430999999998
+27,2,rofi,clear_ms,ms,28.202328
+27,2,rofi,key_transport_ms,ms,0.456165
+27,2,rofi,idle_rss_kib,KiB,32756
+27,2,rofi,idle_pss_kib,KiB,10257
+27,2,rofi,search_rss_kib,KiB,32756
+27,2,rofi,search_pss_kib,KiB,10257
+27,2,rofi,peak_rss_kib,KiB,32756
+27,2,rofi,startup_cpu_ms,ms CPU,185.197112
+27,2,rofi,startup_cpu_pct,% of one core,94.38776143900036
+27,2,rofi,idle_cpu_pct,% of one core,0.13856085504724447
+27,2,rofi,search_cpu_pct,% of one core,24.364700306054797
+27,2,rofi,search_cpu_ms,ms CPU,133.303192
+27,2,rofi,launch_ms,ms,14.616586
+27,2,rofi,launch_client_ms,ms,14.153165
+27,3,rofi-rs,first_present_ms,ms,339.723205
+27,3,rofi-rs,catalog_present_ms,ms,339.723205
+27,3,rofi-rs,focus_ms,ms,320.025527
+27,3,rofi-rs,interactive_ms,ms,389.708205
+27,3,rofi-rs,first_input_ms,ms,47.346687
+27,3,rofi-rs,search_ms,ms,47.1890435
+27,3,rofi-rs,clear_ms,ms,44.1109735
+27,3,rofi-rs,key_transport_ms,ms,0.4464955
+27,3,rofi-rs,idle_rss_kib,KiB,51484
+27,3,rofi-rs,idle_pss_kib,KiB,18853
+27,3,rofi-rs,search_rss_kib,KiB,51500
+27,3,rofi-rs,search_pss_kib,KiB,18869
+27,3,rofi-rs,peak_rss_kib,KiB,51500
+27,3,rofi-rs,startup_cpu_ms,ms CPU,378.064325
+27,3,rofi-rs,startup_cpu_pct,% of one core,110.5402672848056
+27,3,rofi-rs,idle_cpu_pct,% of one core,0.6881345758573847
+27,3,rofi-rs,search_cpu_pct,% of one core,9.299491180850596
+27,3,rofi-rs,search_cpu_ms,ms CPU,74.197716
+27,3,rofi-rs,launch_ms,ms,17.631839
+27,3,rofi-rs,launch_client_ms,ms,17.138353
+28,1,rofi,first_present_ms,ms,181.393413
+28,1,rofi,catalog_present_ms,ms,298.046413
+28,1,rofi,focus_ms,ms,158.026092
+28,1,rofi,interactive_ms,ms,348.052413
+28,1,rofi,first_input_ms,ms,47.535012
+28,1,rofi,search_ms,ms,30.2250515
+28,1,rofi,clear_ms,ms,28.183562000000002
+28,1,rofi,key_transport_ms,ms,0.5367045
+28,1,rofi,idle_rss_kib,KiB,32736
+28,1,rofi,idle_pss_kib,KiB,10229
+28,1,rofi,search_rss_kib,KiB,32736
+28,1,rofi,search_pss_kib,KiB,10229
+28,1,rofi,peak_rss_kib,KiB,32736
+28,1,rofi,startup_cpu_ms,ms CPU,168.945688
+28,1,rofi,startup_cpu_pct,% of one core,91.85020817311351
+28,1,rofi,idle_cpu_pct,% of one core,0.14136138699529127
+28,1,rofi,search_cpu_pct,% of one core,24.384999756562113
+28,1,rofi,search_cpu_ms,ms CPU,129.563965
+28,1,rofi,launch_ms,ms,14.67489
+28,1,rofi,launch_client_ms,ms,14.106315
+28,2,native,first_present_ms,ms,222.419619
+28,2,native,catalog_present_ms,ms,222.419619
+28,2,native,focus_ms,ms,195.84159
+28,2,native,interactive_ms,ms,255.754619
+28,2,native,first_input_ms,ms,30.550787
+28,2,native,search_ms,ms,30.315997
+28,2,native,clear_ms,ms,28.257851000000002
+28,2,native,key_transport_ms,ms,0.4706655
+28,2,native,idle_rss_kib,KiB,30280
+28,2,native,idle_pss_kib,KiB,8880
+28,2,native,search_rss_kib,KiB,30280
+28,2,native,search_pss_kib,KiB,8880
+28,2,native,peak_rss_kib,KiB,30280
+28,2,native,startup_cpu_ms,ms CPU,163.336086
+28,2,native,startup_cpu_pct,% of one core,72.65205485586652
+28,2,native,idle_cpu_pct,% of one core,0.031579681907672116
+28,2,native,search_cpu_pct,% of one core,7.486044967433551
+28,2,native,search_cpu_ms,ms CPU,39.761508
+28,2,native,launch_ms,ms,15.147597
+28,2,native,launch_client_ms,ms,14.631892
+28,3,rofi-rs,first_present_ms,ms,342.790227
+28,3,rofi-rs,catalog_present_ms,ms,342.790227
+28,3,rofi-rs,focus_ms,ms,314.16873
+28,3,rofi-rs,interactive_ms,ms,376.127227
+28,3,rofi-rs,first_input_ms,ms,30.660963
+28,3,rofi-rs,search_ms,ms,46.8828885
+28,3,rofi-rs,clear_ms,ms,43.458110500000004
+28,3,rofi-rs,key_transport_ms,ms,0.5301665
+28,3,rofi-rs,idle_rss_kib,KiB,51584
+28,3,rofi-rs,idle_pss_kib,KiB,18818
+28,3,rofi-rs,search_rss_kib,KiB,51604
+28,3,rofi-rs,search_pss_kib,KiB,18838
+28,3,rofi-rs,peak_rss_kib,KiB,51604
+28,3,rofi-rs,startup_cpu_ms,ms CPU,371.334026
+28,3,rofi-rs,startup_cpu_pct,% of one core,107.59268660455876
+28,3,rofi-rs,idle_cpu_pct,% of one core,0.7586948242106859
+28,3,rofi-rs,search_cpu_pct,% of one core,10.838361306043693
+28,3,rofi-rs,search_cpu_ms,ms CPU,84.517582
+28,3,rofi-rs,launch_ms,ms,21.29089
+28,3,rofi-rs,launch_client_ms,ms,20.830055
+29,1,native,first_present_ms,ms,225.545935
+29,1,native,catalog_present_ms,ms,225.545935
+29,1,native,focus_ms,ms,203.834096
+29,1,native,interactive_ms,ms,258.882935
+29,1,native,first_input_ms,ms,30.652085
+29,1,native,search_ms,ms,30.7185655
+29,1,native,clear_ms,ms,28.853315000000002
+29,1,native,key_transport_ms,ms,0.402324
+29,1,native,idle_rss_kib,KiB,30044
+29,1,native,idle_pss_kib,KiB,8884
+29,1,native,search_rss_kib,KiB,30044
+29,1,native,search_pss_kib,KiB,8884
+29,1,native,peak_rss_kib,KiB,30044
+29,1,native,startup_cpu_ms,ms CPU,168.738822
+29,1,native,startup_cpu_pct,% of one core,74.0726575403283
+29,1,native,idle_cpu_pct,% of one core,0.02880028762698273
+29,1,native,search_cpu_pct,% of one core,6.051851931131339
+29,1,native,search_cpu_ms,ms CPU,32.038359
+29,1,native,launch_ms,ms,6.747301
+29,1,native,launch_client_ms,ms,6.469919
+29,2,rofi-rs,first_present_ms,ms,172.336447
+29,2,rofi-rs,catalog_present_ms,ms,172.336447
+29,2,rofi-rs,focus_ms,ms,139.173944
+29,2,rofi-rs,interactive_ms,ms,222.341447
+29,2,rofi-rs,first_input_ms,ms,48.643274
+29,2,rofi-rs,search_ms,ms,48.8528175
+29,2,rofi-rs,clear_ms,ms,47.12988
+29,2,rofi-rs,key_transport_ms,ms,0.232938
+29,2,rofi-rs,idle_rss_kib,KiB,51616
+29,2,rofi-rs,idle_pss_kib,KiB,18816
+29,2,rofi-rs,search_rss_kib,KiB,51632
+29,2,rofi-rs,search_pss_kib,KiB,18832
+29,2,rofi-rs,peak_rss_kib,KiB,51632
+29,2,rofi-rs,startup_cpu_ms,ms CPU,165.857466
+29,2,rofi-rs,startup_cpu_pct,% of one core,95.68282434813985
+29,2,rofi-rs,idle_cpu_pct,% of one core,0.47314167251169675
+29,2,rofi-rs,search_cpu_pct,% of one core,4.920961328331325
+29,2,rofi-rs,search_cpu_ms,ms CPU,39.251107
+29,2,rofi-rs,launch_ms,ms,7.584645
+29,2,rofi-rs,launch_client_ms,ms,7.344162
+29,3,rofi,first_present_ms,ms,96.742961
+29,3,rofi,catalog_present_ms,ms,180.072961
+29,3,rofi,focus_ms,ms,69.136155
+29,3,rofi,interactive_ms,ms,213.404961
+29,3,rofi,first_input_ms,ms,32.265604
+29,3,rofi,search_ms,ms,30.881363999999998
+29,3,rofi,clear_ms,ms,28.940818999999998
+29,3,rofi,key_transport_ms,ms,0.410496
+29,3,rofi,idle_rss_kib,KiB,32688
+29,3,rofi,idle_pss_kib,KiB,10251
+29,3,rofi,search_rss_kib,KiB,32688
+29,3,rofi,search_pss_kib,KiB,10251
+29,3,rofi,peak_rss_kib,KiB,32872
+29,3,rofi,startup_cpu_ms,ms CPU,77.332054
+29,3,rofi,startup_cpu_pct,% of one core,79.1738872228084
+29,3,rofi,idle_cpu_pct,% of one core,1.4617849318359795
+29,3,rofi,search_cpu_pct,% of one core,19.324590838488096
+29,3,rofi,search_cpu_ms,ms CPU,102.820839
+29,3,rofi,launch_ms,ms,12.190413
+29,3,rofi,launch_client_ms,ms,11.699896
+30,1,rofi-rs,first_present_ms,ms,248.450699
+30,1,rofi-rs,catalog_present_ms,ms,248.450699
+30,1,rofi-rs,focus_ms,ms,215.459958
+30,1,rofi-rs,interactive_ms,ms,298.441699
+30,1,rofi-rs,first_input_ms,ms,48.492109
+30,1,rofi-rs,search_ms,ms,46.91451
+30,1,rofi-rs,clear_ms,ms,44.1332
+30,1,rofi-rs,key_transport_ms,ms,0.4314825
+30,1,rofi-rs,idle_rss_kib,KiB,51800
+30,1,rofi-rs,idle_pss_kib,KiB,18959
+30,1,rofi-rs,search_rss_kib,KiB,51820
+30,1,rofi-rs,search_pss_kib,KiB,18979
+30,1,rofi-rs,peak_rss_kib,KiB,51820
+30,1,rofi-rs,startup_cpu_ms,ms CPU,246.265413
+30,1,rofi-rs,startup_cpu_pct,% of one core,98.66538350266592
+30,1,rofi-rs,idle_cpu_pct,% of one core,0.6883261903736831
+30,1,rofi-rs,search_cpu_pct,% of one core,9.23039347479104
+30,1,rofi-rs,search_cpu_ms,ms CPU,72.025307
+30,1,rofi-rs,launch_ms,ms,16.642795
+30,1,rofi-rs,launch_client_ms,ms,16.257748
+30,2,rofi,first_present_ms,ms,182.838375
+30,2,rofi,catalog_present_ms,ms,299.494375
+30,2,rofi,focus_ms,ms,160.2597
+30,2,rofi,interactive_ms,ms,349.489375
+30,2,rofi,first_input_ms,ms,47.518968
+30,2,rofi,search_ms,ms,30.218336
+30,2,rofi,clear_ms,ms,28.1609475
+30,2,rofi,key_transport_ms,ms,0.4922155
+30,2,rofi,idle_rss_kib,KiB,32784
+30,2,rofi,idle_pss_kib,KiB,10230
+30,2,rofi,search_rss_kib,KiB,32784
+30,2,rofi,search_pss_kib,KiB,10230
+30,2,rofi,peak_rss_kib,KiB,32784
+30,2,rofi,startup_cpu_ms,ms CPU,168.46121
+30,2,rofi,startup_cpu_pct,% of one core,91.01977453343785
+30,2,rofi,idle_cpu_pct,% of one core,0.14085815424415107
+30,2,rofi,search_cpu_pct,% of one core,24.528343372146963
+30,2,rofi,search_cpu_ms,ms CPU,129.807939
+30,2,rofi,launch_ms,ms,14.238148
+30,2,rofi,launch_client_ms,ms,13.579256
+30,3,native,first_present_ms,ms,223.859018
+30,3,native,catalog_present_ms,ms,223.859018
+30,3,native,focus_ms,ms,198.380384
+30,3,native,interactive_ms,ms,257.191018
+30,3,native,first_input_ms,ms,30.375039
+30,3,native,search_ms,ms,30.393188000000002
+30,3,native,clear_ms,ms,28.479504499999997
+30,3,native,key_transport_ms,ms,0.439447
+30,3,native,idle_rss_kib,KiB,30100
+30,3,native,idle_pss_kib,KiB,8792
+30,3,native,search_rss_kib,KiB,30100
+30,3,native,search_pss_kib,KiB,8792
+30,3,native,peak_rss_kib,KiB,30100
+30,3,native,startup_cpu_ms,ms CPU,166.193164
+30,3,native,startup_cpu_pct,% of one core,73.41057653954219
+30,3,native,idle_cpu_pct,% of one core,0.03200340611313468
+30,3,native,search_cpu_pct,% of one core,7.590743324648401
+30,3,native,search_cpu_ms,ms CPU,40.332814
+30,3,native,launch_ms,ms,14.001756
+30,3,native,launch_client_ms,ms,13.502979
+31,1,rofi,first_present_ms,ms,180.71982
+31,1,rofi,catalog_present_ms,ms,297.38282
+31,1,rofi,focus_ms,ms,163.697048
+31,1,rofi,interactive_ms,ms,347.38182
+31,1,rofi,first_input_ms,ms,47.250381
+31,1,rofi,search_ms,ms,30.411791
+31,1,rofi,clear_ms,ms,28.1645845
+31,1,rofi,key_transport_ms,ms,0.4774625
+31,1,rofi,idle_rss_kib,KiB,32832
+31,1,rofi,idle_pss_kib,KiB,10261
+31,1,rofi,search_rss_kib,KiB,32832
+31,1,rofi,search_pss_kib,KiB,10261
+31,1,rofi,peak_rss_kib,KiB,32832
+31,1,rofi,startup_cpu_ms,ms CPU,172.471065
+31,1,rofi,startup_cpu_pct,% of one core,93.9938118043509
+31,1,rofi,idle_cpu_pct,% of one core,0.15243184191995546
+31,1,rofi,search_cpu_pct,% of one core,24.02876239833455
+31,1,rofi,search_cpu_ms,ms CPU,127.511947
+31,1,rofi,launch_ms,ms,14.11967
+31,1,rofi,launch_client_ms,ms,13.630146
+31,2,rofi-rs,first_present_ms,ms,353.782549
+31,2,rofi-rs,catalog_present_ms,ms,353.782549
+31,2,rofi-rs,focus_ms,ms,328.554216
+31,2,rofi-rs,interactive_ms,ms,387.110549
+31,2,rofi-rs,first_input_ms,ms,30.67817
+31,2,rofi-rs,search_ms,ms,46.793065999999996
+31,2,rofi-rs,clear_ms,ms,43.6697635
+31,2,rofi-rs,key_transport_ms,ms,0.4864605
+31,2,rofi-rs,idle_rss_kib,KiB,51568
+31,2,rofi-rs,idle_pss_kib,KiB,18830
+31,2,rofi-rs,search_rss_kib,KiB,51592
+31,2,rofi-rs,search_pss_kib,KiB,18854
+31,2,rofi-rs,peak_rss_kib,KiB,51660
+31,2,rofi-rs,startup_cpu_ms,ms CPU,387.587719
+31,2,rofi-rs,startup_cpu_pct,% of one core,108.87760042345627
+31,2,rofi-rs,idle_cpu_pct,% of one core,0.7261775560713822
+31,2,rofi-rs,search_cpu_pct,% of one core,9.98683141873829
+31,2,rofi-rs,search_cpu_ms,ms CPU,79.53969
+31,2,rofi-rs,launch_ms,ms,18.298014
+31,2,rofi-rs,launch_client_ms,ms,17.799472
+31,3,native,first_present_ms,ms,210.208869
+31,3,native,catalog_present_ms,ms,210.208869
+31,3,native,focus_ms,ms,193.801782
+31,3,native,interactive_ms,ms,243.545869
+31,3,native,first_input_ms,ms,30.757008
+31,3,native,search_ms,ms,30.340926500000002
+31,3,native,clear_ms,ms,27.5862815
+31,3,native,key_transport_ms,ms,0.5108855
+31,3,native,idle_rss_kib,KiB,30108
+31,3,native,idle_pss_kib,KiB,8832
+31,3,native,search_rss_kib,KiB,30108
+31,3,native,search_pss_kib,KiB,8832
+31,3,native,peak_rss_kib,KiB,30348
+31,3,native,startup_cpu_ms,ms CPU,158.749399
+31,3,native,startup_cpu_pct,% of one core,74.7420609929919
+31,3,native,idle_cpu_pct,% of one core,0.03130828888036435
+31,3,native,search_cpu_pct,% of one core,8.728005213311338
+31,3,native,search_cpu_ms,ms CPU,46.364654
+31,3,native,launch_ms,ms,15.350026
+31,3,native,launch_client_ms,ms,14.792262
+32,1,rofi-rs,first_present_ms,ms,361.791035
+32,1,rofi-rs,catalog_present_ms,ms,361.791035
+32,1,rofi-rs,focus_ms,ms,336.538187
+32,1,rofi-rs,interactive_ms,ms,395.128035
+32,1,rofi-rs,first_input_ms,ms,30.427216
+32,1,rofi-rs,search_ms,ms,46.78013
+32,1,rofi-rs,clear_ms,ms,43.42730400000001
+32,1,rofi-rs,key_transport_ms,ms,0.5248285
+32,1,rofi-rs,idle_rss_kib,KiB,51468
+32,1,rofi-rs,idle_pss_kib,KiB,18891
+32,1,rofi-rs,search_rss_kib,KiB,51480
+32,1,rofi-rs,search_pss_kib,KiB,18903
+32,1,rofi-rs,peak_rss_kib,KiB,51480
+32,1,rofi-rs,startup_cpu_ms,ms CPU,394.125413
+32,1,rofi-rs,startup_cpu_pct,% of one core,108.21891015240696
+32,1,rofi-rs,idle_cpu_pct,% of one core,0.7664110495380005
+32,1,rofi-rs,search_cpu_pct,% of one core,10.668566646309626
+32,1,rofi-rs,search_cpu_ms,ms CPU,83.099741
+32,1,rofi-rs,launch_ms,ms,18.89552
+32,1,rofi-rs,launch_client_ms,ms,18.347903
+32,2,native,first_present_ms,ms,226.505523
+32,2,native,catalog_present_ms,ms,226.505523
+32,2,native,focus_ms,ms,204.396415
+32,2,native,interactive_ms,ms,259.844523
+32,2,native,first_input_ms,ms,30.427295
+32,2,native,search_ms,ms,30.154818
+32,2,native,clear_ms,ms,27.849676
+32,2,native,key_transport_ms,ms,0.437836
+32,2,native,idle_rss_kib,KiB,30332
+32,2,native,idle_pss_kib,KiB,8919
+32,2,native,search_rss_kib,KiB,30332
+32,2,native,search_pss_kib,KiB,8919
+32,2,native,peak_rss_kib,KiB,30332
+32,2,native,startup_cpu_ms,ms CPU,171.631425
+32,2,native,startup_cpu_pct,% of one core,74.95528956064909
+32,2,native,idle_cpu_pct,% of one core,0.0326627446684268
+32,2,native,search_cpu_pct,% of one core,8.234140181164522
+32,2,native,search_cpu_ms,ms CPU,43.767926
+32,2,native,launch_ms,ms,16.382289
+32,2,native,launch_client_ms,ms,15.801233
+32,3,rofi,first_present_ms,ms,188.176653
+32,3,rofi,catalog_present_ms,ms,321.505653
+32,3,rofi,focus_ms,ms,172.212006
+32,3,rofi,interactive_ms,ms,371.507653
+32,3,rofi,first_input_ms,ms,46.81892
+32,3,rofi,search_ms,ms,30.0268105
+32,3,rofi,clear_ms,ms,35.8739495
+32,3,rofi,key_transport_ms,ms,0.519244
+32,3,rofi,idle_rss_kib,KiB,32740
+32,3,rofi,idle_pss_kib,KiB,10230
+32,3,rofi,search_rss_kib,KiB,32740
+32,3,rofi,search_pss_kib,KiB,10230
+32,3,rofi,peak_rss_kib,KiB,32852
+32,3,rofi,startup_cpu_ms,ms CPU,176.877797
+32,3,rofi,startup_cpu_pct,% of one core,92.4824330076215
+32,3,rofi,idle_cpu_pct,% of one core,0.15657551213641108
+32,3,rofi,search_cpu_pct,% of one core,24.201611775719766
+32,3,rofi,search_cpu_ms,ms CPU,143.791182
+32,3,rofi,launch_ms,ms,16.886641
+32,3,rofi,launch_client_ms,ms,16.25406
+33,1,native,first_present_ms,ms,217.221818
+33,1,native,catalog_present_ms,ms,217.221818
+33,1,native,focus_ms,ms,198.038135
+33,1,native,interactive_ms,ms,250.562818
+33,1,native,first_input_ms,ms,30.388681
+33,1,native,search_ms,ms,30.378211
+33,1,native,clear_ms,ms,28.3132565
+33,1,native,key_transport_ms,ms,0.4853085
+33,1,native,idle_rss_kib,KiB,30068
+33,1,native,idle_pss_kib,KiB,8788
+33,1,native,search_rss_kib,KiB,30068
+33,1,native,search_pss_kib,KiB,8790
+33,1,native,peak_rss_kib,KiB,30068
+33,1,native,startup_cpu_ms,ms CPU,163.907037
+33,1,native,startup_cpu_pct,% of one core,74.60551365513821
+33,1,native,idle_cpu_pct,% of one core,0.033200554442883064
+33,1,native,search_cpu_pct,% of one core,7.8007807168164565
+33,1,native,search_cpu_ms,ms CPU,41.411951
+33,1,native,launch_ms,ms,13.748432
+33,1,native,launch_client_ms,ms,13.25105
+33,2,rofi,first_present_ms,ms,190.970434
+33,2,rofi,catalog_present_ms,ms,324.291434
+33,2,rofi,focus_ms,ms,175.579369
+33,2,rofi,interactive_ms,ms,374.291434
+33,2,rofi,first_input_ms,ms,46.743563
+33,2,rofi,search_ms,ms,30.378695
+33,2,rofi,clear_ms,ms,27.967484
+33,2,rofi,key_transport_ms,ms,0.497102
+33,2,rofi,idle_rss_kib,KiB,32824
+33,2,rofi,idle_pss_kib,KiB,10256
+33,2,rofi,search_rss_kib,KiB,32824
+33,2,rofi,search_pss_kib,KiB,10256
+33,2,rofi,peak_rss_kib,KiB,33012
+33,2,rofi,startup_cpu_ms,ms CPU,183.258484
+33,2,rofi,startup_cpu_pct,% of one core,94.62970631577961
+33,2,rofi,idle_cpu_pct,% of one core,0.1646068599103086
+33,2,rofi,search_cpu_pct,% of one core,24.104876841655837
+33,2,rofi,search_cpu_ms,ms CPU,134.767254
+33,2,rofi,launch_ms,ms,14.59987
+33,2,rofi,launch_client_ms,ms,14.015789
+33,3,rofi-rs,first_present_ms,ms,339.241514
+33,3,rofi-rs,catalog_present_ms,ms,339.241514
+33,3,rofi-rs,focus_ms,ms,320.663025
+33,3,rofi-rs,interactive_ms,ms,389.228514
+33,3,rofi-rs,first_input_ms,ms,47.466534
+33,3,rofi-rs,search_ms,ms,47.0046805
+33,3,rofi-rs,clear_ms,ms,43.8371475
+33,3,rofi-rs,key_transport_ms,ms,0.4999885
+33,3,rofi-rs,idle_rss_kib,KiB,51176
+33,3,rofi-rs,idle_pss_kib,KiB,18741
+33,3,rofi-rs,search_rss_kib,KiB,51196
+33,3,rofi-rs,search_pss_kib,KiB,18761
+33,3,rofi-rs,peak_rss_kib,KiB,51196
+33,3,rofi-rs,startup_cpu_ms,ms CPU,395.641205
+33,3,rofi-rs,startup_cpu_pct,% of one core,115.89070701865452
+33,3,rofi-rs,idle_cpu_pct,% of one core,0.7290519786770552
+33,3,rofi-rs,search_cpu_pct,% of one core,10.030650245451458
+33,3,rofi-rs,search_cpu_ms,ms CPU,79.897302
+33,3,rofi-rs,launch_ms,ms,19.822381
+33,3,rofi-rs,launch_client_ms,ms,19.306314
+34,1,rofi,first_present_ms,ms,179.657685
+34,1,rofi,catalog_present_ms,ms,312.983685
+34,1,rofi,focus_ms,ms,168.542186
+34,1,rofi,interactive_ms,ms,362.979685
+34,1,rofi,first_input_ms,ms,46.139383
+34,1,rofi,search_ms,ms,30.556497999999998
+34,1,rofi,clear_ms,ms,44.1744415
+34,1,rofi,key_transport_ms,ms,0.485499
+34,1,rofi,idle_rss_kib,KiB,32588
+34,1,rofi,idle_pss_kib,KiB,10197
+34,1,rofi,search_rss_kib,KiB,32588
+34,1,rofi,search_pss_kib,KiB,10215
+34,1,rofi,peak_rss_kib,KiB,32660
+34,1,rofi,startup_cpu_ms,ms CPU,175.632223
+34,1,rofi,startup_cpu_pct,% of one core,95.760341555253
+34,1,rofi,idle_cpu_pct,% of one core,0.15661457618097027
+34,1,rofi,search_cpu_pct,% of one core,26.016966393523575
+34,1,rofi,search_cpu_ms,ms CPU,163.008569
+34,1,rofi,launch_ms,ms,16.004891
+34,1,rofi,launch_client_ms,ms,15.561326
+34,2,native,first_present_ms,ms,218.574489
+34,2,native,catalog_present_ms,ms,218.574489
+34,2,native,focus_ms,ms,204.221487
+34,2,native,interactive_ms,ms,251.907489
+34,2,native,first_input_ms,ms,30.012373
+34,2,native,search_ms,ms,30.144598000000002
+34,2,native,clear_ms,ms,27.485531
+34,2,native,key_transport_ms,ms,0.4954395
+34,2,native,idle_rss_kib,KiB,30276
+34,2,native,idle_pss_kib,KiB,8917
+34,2,native,search_rss_kib,KiB,30276
+34,2,native,search_pss_kib,KiB,8917
+34,2,native,peak_rss_kib,KiB,30276
+34,2,native,startup_cpu_ms,ms CPU,168.723163
+34,2,native,startup_cpu_pct,% of one core,76.18002162926632
+34,2,native,idle_cpu_pct,% of one core,0.02954678001792887
+34,2,native,search_cpu_pct,% of one core,8.090689224914554
+34,2,native,search_cpu_ms,ms CPU,42.941713
+34,2,native,launch_ms,ms,14.771911
+34,2,native,launch_client_ms,ms,14.273801
+34,3,rofi-rs,first_present_ms,ms,358.10386
+34,3,rofi-rs,catalog_present_ms,ms,358.10386
+34,3,rofi-rs,focus_ms,ms,329.828804
+34,3,rofi-rs,interactive_ms,ms,391.43686
+34,3,rofi-rs,first_input_ms,ms,30.737291
+34,3,rofi-rs,search_ms,ms,47.411232999999996
+34,3,rofi-rs,clear_ms,ms,44.1917435
+34,3,rofi-rs,key_transport_ms,ms,0.4216585
+34,3,rofi-rs,idle_rss_kib,KiB,51248
+34,3,rofi-rs,idle_pss_kib,KiB,18835
+34,3,rofi-rs,search_rss_kib,KiB,51268
+34,3,rofi-rs,search_pss_kib,KiB,18855
+34,3,rofi-rs,peak_rss_kib,KiB,51268
+34,3,rofi-rs,startup_cpu_ms,ms CPU,386.255837
+34,3,rofi-rs,startup_cpu_pct,% of one core,107.1952960711815
+34,3,rofi-rs,idle_cpu_pct,% of one core,0.7807285497986282
+34,3,rofi-rs,search_cpu_pct,% of one core,9.519491587715462
+34,3,rofi-rs,search_cpu_ms,ms CPU,75.838122
+34,3,rofi-rs,launch_ms,ms,17.6175
+34,3,rofi-rs,launch_client_ms,ms,17.148832
+35,1,native,first_present_ms,ms,220.237981
+35,1,native,catalog_present_ms,ms,220.237981
+35,1,native,focus_ms,ms,203.856999
+35,1,native,interactive_ms,ms,253.575981
+35,1,native,first_input_ms,ms,30.657785
+35,1,native,search_ms,ms,30.7383265
+35,1,native,clear_ms,ms,28.596181
+35,1,native,key_transport_ms,ms,0.4578
+35,1,native,idle_rss_kib,KiB,30356
+35,1,native,idle_pss_kib,KiB,8925
+35,1,native,search_rss_kib,KiB,30356
+35,1,native,search_pss_kib,KiB,8925
+35,1,native,peak_rss_kib,KiB,30356
+35,1,native,startup_cpu_ms,ms CPU,171.444007
+35,1,native,startup_cpu_pct,% of one core,77.03910854389984
+35,1,native,idle_cpu_pct,% of one core,0.02787634624196628
+35,1,native,search_cpu_pct,% of one core,8.093269489099908
+35,1,native,search_cpu_ms,ms CPU,42.98715
+35,1,native,launch_ms,ms,15.374267
+35,1,native,launch_client_ms,ms,14.899473
+35,2,rofi-rs,first_present_ms,ms,375.007119
+35,2,rofi-rs,catalog_present_ms,ms,375.007119
+35,2,rofi-rs,focus_ms,ms,347.299075
+35,2,rofi-rs,interactive_ms,ms,408.335119
+35,2,rofi-rs,first_input_ms,ms,29.786979
+35,2,rofi-rs,search_ms,ms,46.916022
+35,2,rofi-rs,clear_ms,ms,44.136945999999995
+35,2,rofi-rs,key_transport_ms,ms,0.4880905
+35,2,rofi-rs,idle_rss_kib,KiB,51684
+35,2,rofi-rs,idle_pss_kib,KiB,18864
+35,2,rofi-rs,search_rss_kib,KiB,51704
+35,2,rofi-rs,search_pss_kib,KiB,18884
+35,2,rofi-rs,peak_rss_kib,KiB,51704
+35,2,rofi-rs,startup_cpu_ms,ms CPU,414.390768
+35,2,rofi-rs,startup_cpu_pct,% of one core,109.58017885433206
+35,2,rofi-rs,idle_cpu_pct,% of one core,0.7035569828539028
+35,2,rofi-rs,search_cpu_pct,% of one core,9.209235113312184
+35,2,rofi-rs,search_cpu_ms,ms CPU,73.37225
+35,2,rofi-rs,launch_ms,ms,17.2718
+35,2,rofi-rs,launch_client_ms,ms,16.775247
+35,3,rofi,first_present_ms,ms,177.341759
+35,3,rofi,catalog_present_ms,ms,293.996759
+35,3,rofi,focus_ms,ms,159.119113
+35,3,rofi,interactive_ms,ms,343.989759
+35,3,rofi,first_input_ms,ms,47.56858
+35,3,rofi,search_ms,ms,30.427732
+35,3,rofi,clear_ms,ms,28.415249000000003
+35,3,rofi,key_transport_ms,ms,0.4439155
+35,3,rofi,idle_rss_kib,KiB,32652
+35,3,rofi,idle_pss_kib,KiB,10187
+35,3,rofi,search_rss_kib,KiB,32652
+35,3,rofi,search_pss_kib,KiB,10187
+35,3,rofi,peak_rss_kib,KiB,32652
+35,3,rofi,startup_cpu_ms,ms CPU,167.181227
+35,3,rofi,startup_cpu_pct,% of one core,93.13700518369535
+35,3,rofi,idle_cpu_pct,% of one core,0.1519465390280288
+35,3,rofi,search_cpu_pct,% of one core,24.87633066054368
+35,3,rofi,search_cpu_ms,ms CPU,140.0074
+35,3,rofi,launch_ms,ms,14.501254
+35,3,rofi,launch_client_ms,ms,14.012295
+36,1,rofi-rs,first_present_ms,ms,360.286988
+36,1,rofi-rs,catalog_present_ms,ms,360.286988
+36,1,rofi-rs,focus_ms,ms,333.046331
+36,1,rofi-rs,interactive_ms,ms,393.622988
+36,1,rofi-rs,first_input_ms,ms,30.730514
+36,1,rofi-rs,search_ms,ms,47.1292575
+36,1,rofi-rs,clear_ms,ms,43.4166155
+36,1,rofi-rs,key_transport_ms,ms,0.4998325
+36,1,rofi-rs,idle_rss_kib,KiB,51308
+36,1,rofi-rs,idle_pss_kib,KiB,18696
+36,1,rofi-rs,search_rss_kib,KiB,51328
+36,1,rofi-rs,search_pss_kib,KiB,18716
+36,1,rofi-rs,peak_rss_kib,KiB,51328
+36,1,rofi-rs,startup_cpu_ms,ms CPU,392.589574
+36,1,rofi-rs,startup_cpu_pct,% of one core,108.33024087719737
+36,1,rofi-rs,idle_cpu_pct,% of one core,0.8054071568088488
+36,1,rofi-rs,search_cpu_pct,% of one core,10.367143963711321
+36,1,rofi-rs,search_cpu_ms,ms CPU,82.656312
+36,1,rofi-rs,launch_ms,ms,18.830339
+36,1,rofi-rs,launch_client_ms,ms,18.372377
+36,2,rofi,first_present_ms,ms,182.795557
+36,2,rofi,catalog_present_ms,ms,299.447557
+36,2,rofi,focus_ms,ms,161.991295
+36,2,rofi,interactive_ms,ms,349.445557
+36,2,rofi,first_input_ms,ms,47.487856
+36,2,rofi,search_ms,ms,30.564272000000003
+36,2,rofi,clear_ms,ms,35.456295499999996
+36,2,rofi,key_transport_ms,ms,0.543955
+36,2,rofi,idle_rss_kib,KiB,32772
+36,2,rofi,idle_pss_kib,KiB,10253
+36,2,rofi,search_rss_kib,KiB,32772
+36,2,rofi,search_pss_kib,KiB,10253
+36,2,rofi,peak_rss_kib,KiB,32772
+36,2,rofi,startup_cpu_ms,ms CPU,171.994915
+36,2,rofi,startup_cpu_pct,% of one core,93.04989666368226
+36,2,rofi,idle_cpu_pct,% of one core,0.13547464747302848
+36,2,rofi,search_cpu_pct,% of one core,23.633712083772423
+36,2,rofi,search_cpu_ms,ms CPU,141.150744
+36,2,rofi,launch_ms,ms,15.3849
+36,2,rofi,launch_client_ms,ms,14.957345
+36,3,native,first_present_ms,ms,218.624916
+36,3,native,catalog_present_ms,ms,218.624916
+36,3,native,focus_ms,ms,198.628623
+36,3,native,interactive_ms,ms,251.959916
+36,3,native,first_input_ms,ms,30.51663
+36,3,native,search_ms,ms,30.2727955
+36,3,native,clear_ms,ms,28.3517795
+36,3,native,key_transport_ms,ms,0.4619245
+36,3,native,idle_rss_kib,KiB,30224
+36,3,native,idle_pss_kib,KiB,8899
+36,3,native,search_rss_kib,KiB,30224
+36,3,native,search_pss_kib,KiB,8899
+36,3,native,peak_rss_kib,KiB,30224
+36,3,native,startup_cpu_ms,ms CPU,167.268545
+36,3,native,startup_cpu_pct,% of one core,75.68373681663081
+36,3,native,idle_cpu_pct,% of one core,0.027732205339287212
+36,3,native,search_cpu_pct,% of one core,7.462911664105039
+36,3,native,search_cpu_ms,ms CPU,39.619778
+36,3,native,launch_ms,ms,15.280416
+36,3,native,launch_client_ms,ms,14.745003
+37,1,rofi,first_present_ms,ms,192.346115
+37,1,rofi,catalog_present_ms,ms,325.675115
+37,1,rofi,focus_ms,ms,178.933007
+37,1,rofi,interactive_ms,ms,375.676115
+37,1,rofi,first_input_ms,ms,46.685746
+37,1,rofi,search_ms,ms,30.452540499999998
+37,1,rofi,clear_ms,ms,28.1741915
+37,1,rofi,key_transport_ms,ms,0.539027
+37,1,rofi,idle_rss_kib,KiB,32884
+37,1,rofi,idle_pss_kib,KiB,10277
+37,1,rofi,search_rss_kib,KiB,32884
+37,1,rofi,search_pss_kib,KiB,10277
+37,1,rofi,peak_rss_kib,KiB,32884
+37,1,rofi,startup_cpu_ms,ms CPU,182.647187
+37,1,rofi,startup_cpu_pct,% of one core,93.59250800342282
+37,1,rofi,idle_cpu_pct,% of one core,0.15447652979632645
+37,1,rofi,search_cpu_pct,% of one core,24.250808636027926
+37,1,rofi,search_cpu_ms,ms CPU,131.297688
+37,1,rofi,launch_ms,ms,15.843705
+37,1,rofi,launch_client_ms,ms,15.314645
+37,2,rofi-rs,first_present_ms,ms,352.176913
+37,2,rofi-rs,catalog_present_ms,ms,352.176913
+37,2,rofi-rs,focus_ms,ms,329.171207
+37,2,rofi-rs,interactive_ms,ms,385.509913
+37,2,rofi-rs,first_input_ms,ms,30.848591
+37,2,rofi-rs,search_ms,ms,46.969422
+37,2,rofi-rs,clear_ms,ms,44.0775545
+37,2,rofi-rs,key_transport_ms,ms,0.474036
+37,2,rofi-rs,idle_rss_kib,KiB,51648
+37,2,rofi-rs,idle_pss_kib,KiB,18967
+37,2,rofi-rs,search_rss_kib,KiB,51664
+37,2,rofi-rs,search_pss_kib,KiB,18983
+37,2,rofi-rs,peak_rss_kib,KiB,51668
+37,2,rofi-rs,startup_cpu_ms,ms CPU,404.521658
+37,2,rofi-rs,startup_cpu_pct,% of one core,114.16853384786671
+37,2,rofi-rs,idle_cpu_pct,% of one core,0.7185191202672006
+37,2,rofi-rs,search_cpu_pct,% of one core,9.461568453076563
+37,2,rofi-rs,search_cpu_ms,ms CPU,75.326598
+37,2,rofi-rs,launch_ms,ms,17.79305
+37,2,rofi-rs,launch_client_ms,ms,17.23202
+37,3,native,first_present_ms,ms,240.42742
+37,3,native,catalog_present_ms,ms,240.42742
+37,3,native,focus_ms,ms,221.837708
+37,3,native,interactive_ms,ms,273.75942
+37,3,native,first_input_ms,ms,29.621675
+37,3,native,search_ms,ms,30.2517695
+37,3,native,clear_ms,ms,28.2178255
+37,3,native,key_transport_ms,ms,0.464831
+37,3,native,idle_rss_kib,KiB,30192
+37,3,native,idle_pss_kib,KiB,8827
+37,3,native,search_rss_kib,KiB,30192
+37,3,native,search_pss_kib,KiB,8827
+37,3,native,peak_rss_kib,KiB,30292
+37,3,native,startup_cpu_ms,ms CPU,183.694452
+37,3,native,startup_cpu_pct,% of one core,75.37209623819595
+37,3,native,idle_cpu_pct,% of one core,0.03313543396443017
+37,3,native,search_cpu_pct,% of one core,7.83839255566755
+37,3,native,search_cpu_ms,ms CPU,41.628505
+37,3,native,launch_ms,ms,13.938557
+37,3,native,launch_client_ms,ms,13.520833
+38,1,rofi-rs,first_present_ms,ms,246.017328
+38,1,rofi-rs,catalog_present_ms,ms,246.017328
+38,1,rofi-rs,focus_ms,ms,223.026554
+38,1,rofi-rs,interactive_ms,ms,279.352328
+38,1,rofi-rs,first_input_ms,ms,32.200363
+38,1,rofi-rs,search_ms,ms,46.760606
+38,1,rofi-rs,clear_ms,ms,43.5163535
+38,1,rofi-rs,key_transport_ms,ms,0.541661
+38,1,rofi-rs,idle_rss_kib,KiB,51548
+38,1,rofi-rs,idle_pss_kib,KiB,18871
+38,1,rofi-rs,search_rss_kib,KiB,51576
+38,1,rofi-rs,search_pss_kib,KiB,18899
+38,1,rofi-rs,peak_rss_kib,KiB,51576
+38,1,rofi-rs,startup_cpu_ms,ms CPU,254.541639
+38,1,rofi-rs,startup_cpu_pct,% of one core,103.1054339316591
+38,1,rofi-rs,idle_cpu_pct,% of one core,0.7518643779703055
+38,1,rofi-rs,search_cpu_pct,% of one core,10.524604771023697
+38,1,rofi-rs,search_cpu_ms,ms CPU,80.31363
+38,1,rofi-rs,launch_ms,ms,19.500813
+38,1,rofi-rs,launch_client_ms,ms,19.025363
+38,2,native,first_present_ms,ms,226.737029
+38,2,native,catalog_present_ms,ms,226.737029
+38,2,native,focus_ms,ms,198.101187
+38,2,native,interactive_ms,ms,260.061029
+38,2,native,first_input_ms,ms,30.760471
+38,2,native,search_ms,ms,30.343200500000002
+38,2,native,clear_ms,ms,28.282916999999998
+38,2,native,key_transport_ms,ms,0.498894
+38,2,native,idle_rss_kib,KiB,30268
+38,2,native,idle_pss_kib,KiB,8911
+38,2,native,search_rss_kib,KiB,30268
+38,2,native,search_pss_kib,KiB,8911
+38,2,native,peak_rss_kib,KiB,30268
+38,2,native,startup_cpu_ms,ms CPU,166.252453
+38,2,native,startup_cpu_pct,% of one core,72.63856386979073
+38,2,native,idle_cpu_pct,% of one core,0.03149691699418421
+38,2,native,search_cpu_pct,% of one core,8.88430652276005
+38,2,native,search_cpu_ms,ms CPU,47.182286
+38,2,native,launch_ms,ms,14.789855
+38,2,native,launch_client_ms,ms,14.151404
+38,3,rofi,first_present_ms,ms,184.895945
+38,3,rofi,catalog_present_ms,ms,318.217945
+38,3,rofi,focus_ms,ms,171.141995
+38,3,rofi,interactive_ms,ms,384.887945
+38,3,rofi,first_input_ms,ms,61.988001
+38,3,rofi,search_ms,ms,30.3307335
+38,3,rofi,clear_ms,ms,28.107971499999998
+38,3,rofi,key_transport_ms,ms,0.5221485
+38,3,rofi,idle_rss_kib,KiB,32708
+38,3,rofi,idle_pss_kib,KiB,10196
+38,3,rofi,search_rss_kib,KiB,32708
+38,3,rofi,search_pss_kib,KiB,10196
+38,3,rofi,peak_rss_kib,KiB,32708
+38,3,rofi,startup_cpu_ms,ms CPU,175.978144
+38,3,rofi,startup_cpu_pct,% of one core,93.70579452542376
+38,3,rofi,idle_cpu_pct,% of one core,0.09883407667400847
+38,3,rofi,search_cpu_pct,% of one core,24.476093612119456
+38,3,rofi,search_cpu_ms,ms CPU,129.272902
+38,3,rofi,launch_ms,ms,14.40705
+38,3,rofi,launch_client_ms,ms,13.872604
+39,1,native,first_present_ms,ms,210.985629
+39,1,native,catalog_present_ms,ms,210.985629
+39,1,native,focus_ms,ms,194.462682
+39,1,native,interactive_ms,ms,244.311629
+39,1,native,first_input_ms,ms,30.362905
+39,1,native,search_ms,ms,30.421833999999997
+39,1,native,clear_ms,ms,28.508952999999998
+39,1,native,key_transport_ms,ms,0.4363755
+39,1,native,idle_rss_kib,KiB,30224
+39,1,native,idle_pss_kib,KiB,8785
+39,1,native,search_rss_kib,KiB,30224
+39,1,native,search_pss_kib,KiB,8785
+39,1,native,peak_rss_kib,KiB,30224
+39,1,native,startup_cpu_ms,ms CPU,161.91151
+39,1,native,startup_cpu_pct,% of one core,75.84063555536781
+39,1,native,idle_cpu_pct,% of one core,0.03594297826562851
+39,1,native,search_cpu_pct,% of one core,7.759503394675901
+39,1,native,search_cpu_ms,ms CPU,41.195765
+39,1,native,launch_ms,ms,14.443208
+39,1,native,launch_client_ms,ms,13.962709
+39,2,rofi,first_present_ms,ms,176.372435
+39,2,rofi,catalog_present_ms,ms,309.705435
+39,2,rofi,focus_ms,ms,164.334692
+39,2,rofi,interactive_ms,ms,359.700435
+39,2,rofi,first_input_ms,ms,47.108851
+39,2,rofi,search_ms,ms,30.416376999999997
+39,2,rofi,clear_ms,ms,28.0520145
+39,2,rofi,key_transport_ms,ms,0.4215435
+39,2,rofi,idle_rss_kib,KiB,32780
+39,2,rofi,idle_pss_kib,KiB,10246
+39,2,rofi,search_rss_kib,KiB,32780
+39,2,rofi,search_pss_kib,KiB,10246
+39,2,rofi,peak_rss_kib,KiB,32780
+39,2,rofi,startup_cpu_ms,ms CPU,170.855889
+39,2,rofi,startup_cpu_pct,% of one core,94.93314511603806
+39,2,rofi,idle_cpu_pct,% of one core,0.1617117858352552
+39,2,rofi,search_cpu_pct,% of one core,24.49296128915989
+39,2,rofi,search_cpu_ms,ms CPU,129.565276
+39,2,rofi,launch_ms,ms,15.918165
+39,2,rofi,launch_client_ms,ms,15.344494
+39,3,rofi-rs,first_present_ms,ms,335.331962
+39,3,rofi-rs,catalog_present_ms,ms,335.331962
+39,3,rofi-rs,focus_ms,ms,314.453048
+39,3,rofi-rs,interactive_ms,ms,385.330962
+39,3,rofi-rs,first_input_ms,ms,47.51788
+39,3,rofi-rs,search_ms,ms,47.014464
+39,3,rofi-rs,clear_ms,ms,44.011764
+39,3,rofi-rs,key_transport_ms,ms,0.5172385
+39,3,rofi-rs,idle_rss_kib,KiB,51468
+39,3,rofi-rs,idle_pss_kib,KiB,18816
+39,3,rofi-rs,search_rss_kib,KiB,51492
+39,3,rofi-rs,search_pss_kib,KiB,18840
+39,3,rofi-rs,peak_rss_kib,KiB,51492
+39,3,rofi-rs,startup_cpu_ms,ms CPU,377.871158
+39,3,rofi-rs,startup_cpu_pct,% of one core,111.99025916826265
+39,3,rofi-rs,idle_cpu_pct,% of one core,0.7672826978768006
+39,3,rofi-rs,search_cpu_pct,% of one core,9.375386282328213
+39,3,rofi-rs,search_cpu_ms,ms CPU,74.673708
+39,3,rofi-rs,launch_ms,ms,19.57811
+39,3,rofi-rs,launch_client_ms,ms,18.914447
+40,1,rofi,first_present_ms,ms,179.636647
+40,1,rofi,catalog_present_ms,ms,296.306647
+40,1,rofi,focus_ms,ms,158.750545
+40,1,rofi,interactive_ms,ms,346.292647
+40,1,rofi,first_input_ms,ms,46.735149
+40,1,rofi,search_ms,ms,30.321154
+40,1,rofi,clear_ms,ms,27.9661805
+40,1,rofi,key_transport_ms,ms,0.5282415
+40,1,rofi,idle_rss_kib,KiB,32732
+40,1,rofi,idle_pss_kib,KiB,10231
+40,1,rofi,search_rss_kib,KiB,32732
+40,1,rofi,search_pss_kib,KiB,10231
+40,1,rofi,peak_rss_kib,KiB,32732
+40,1,rofi,startup_cpu_ms,ms CPU,169.525636
+40,1,rofi,startup_cpu_pct,% of one core,93.22686964665166
+40,1,rofi,idle_cpu_pct,% of one core,0.1425290658008917
+40,1,rofi,search_cpu_pct,% of one core,23.27316310739578
+40,1,rofi,search_cpu_ms,ms CPU,127.123558
+40,1,rofi,launch_ms,ms,15.029975
+40,1,rofi,launch_client_ms,ms,14.5698
+40,2,native,first_present_ms,ms,205.28059
+40,2,native,catalog_present_ms,ms,205.28059
+40,2,native,focus_ms,ms,193.265196
+40,2,native,interactive_ms,ms,238.61559
+40,2,native,first_input_ms,ms,30.29324
+40,2,native,search_ms,ms,30.351498499999998
+40,2,native,clear_ms,ms,28.2998665
+40,2,native,key_transport_ms,ms,0.4556625
+40,2,native,idle_rss_kib,KiB,30268
+40,2,native,idle_pss_kib,KiB,8794
+40,2,native,search_rss_kib,KiB,30268
+40,2,native,search_pss_kib,KiB,8794
+40,2,native,peak_rss_kib,KiB,30268
+40,2,native,startup_cpu_ms,ms CPU,160.979193
+40,2,native,startup_cpu_pct,% of one core,77.45850537218423
+40,2,native,idle_cpu_pct,% of one core,0.033320032848293914
+40,2,native,search_cpu_pct,% of one core,7.917824982039039
+40,2,native,search_cpu_ms,ms CPU,42.023283
+40,2,native,launch_ms,ms,13.784167
+40,2,native,launch_client_ms,ms,13.282505
+40,3,rofi-rs,first_present_ms,ms,354.68767
+40,3,rofi-rs,catalog_present_ms,ms,354.68767
+40,3,rofi-rs,focus_ms,ms,325.931214
+40,3,rofi-rs,interactive_ms,ms,388.02067
+40,3,rofi-rs,first_input_ms,ms,30.66313
+40,3,rofi-rs,search_ms,ms,47.1737315
+40,3,rofi-rs,clear_ms,ms,42.746534999999994
+40,3,rofi-rs,key_transport_ms,ms,0.493114
+40,3,rofi-rs,idle_rss_kib,KiB,51548
+40,3,rofi-rs,idle_pss_kib,KiB,18923
+40,3,rofi-rs,search_rss_kib,KiB,51572
+40,3,rofi-rs,search_pss_kib,KiB,18947
+40,3,rofi-rs,peak_rss_kib,KiB,51572
+40,3,rofi-rs,startup_cpu_ms,ms CPU,394.840351
+40,3,rofi-rs,startup_cpu_pct,% of one core,110.59549624806849
+40,3,rofi-rs,idle_cpu_pct,% of one core,0.7149607375684546
+40,3,rofi-rs,search_cpu_pct,% of one core,9.902717089699644
+40,3,rofi-rs,search_cpu_ms,ms CPU,78.91979
+40,3,rofi-rs,launch_ms,ms,18.167688
+40,3,rofi-rs,launch_client_ms,ms,17.740364
+41,1,native,first_present_ms,ms,214.992428
+41,1,native,catalog_present_ms,ms,214.992428
+41,1,native,focus_ms,ms,197.929823
+41,1,native,interactive_ms,ms,248.322428
+41,1,native,first_input_ms,ms,30.60419
+41,1,native,search_ms,ms,30.6303925
+41,1,native,clear_ms,ms,28.352556
+41,1,native,key_transport_ms,ms,0.4859835
+41,1,native,idle_rss_kib,KiB,30392
+41,1,native,idle_pss_kib,KiB,8850
+41,1,native,search_rss_kib,KiB,30392
+41,1,native,search_pss_kib,KiB,8850
+41,1,native,peak_rss_kib,KiB,30392
+41,1,native,startup_cpu_ms,ms CPU,162.682295
+41,1,native,startup_cpu_pct,% of one core,74.88136881211143
+41,1,native,idle_cpu_pct,% of one core,0.028486981631104916
+41,1,native,search_cpu_pct,% of one core,8.694413331353218
+41,1,native,search_cpu_ms,ms CPU,46.107576
+41,1,native,launch_ms,ms,16.451382
+41,1,native,launch_client_ms,ms,15.856435
+41,2,rofi-rs,first_present_ms,ms,358.187266
+41,2,rofi-rs,catalog_present_ms,ms,358.187266
+41,2,rofi-rs,focus_ms,ms,337.083038
+41,2,rofi-rs,interactive_ms,ms,408.184266
+41,2,rofi-rs,first_input_ms,ms,47.299252
+41,2,rofi-rs,search_ms,ms,47.150375
+41,2,rofi-rs,clear_ms,ms,43.943034
+41,2,rofi-rs,key_transport_ms,ms,0.478054
+41,2,rofi-rs,idle_rss_kib,KiB,51616
+41,2,rofi-rs,idle_pss_kib,KiB,18868
+41,2,rofi-rs,search_rss_kib,KiB,51640
+41,2,rofi-rs,search_pss_kib,KiB,18892
+41,2,rofi-rs,peak_rss_kib,KiB,51640
+41,2,rofi-rs,startup_cpu_ms,ms CPU,409.367335
+41,2,rofi-rs,startup_cpu_pct,% of one core,113.56238697158054
+41,2,rofi-rs,idle_cpu_pct,% of one core,0.706406992648831
+41,2,rofi-rs,search_cpu_pct,% of one core,10.768726744877366
+41,2,rofi-rs,search_cpu_ms,ms CPU,85.913918
+41,2,rofi-rs,launch_ms,ms,18.008315
+41,2,rofi-rs,launch_client_ms,ms,17.45106
+41,3,rofi,first_present_ms,ms,179.244639
+41,3,rofi,catalog_present_ms,ms,295.911639
+41,3,rofi,focus_ms,ms,162.408002
+41,3,rofi,interactive_ms,ms,345.907639
+41,3,rofi,first_input_ms,ms,47.315865
+41,3,rofi,search_ms,ms,30.6311395
+41,3,rofi,clear_ms,ms,27.094546
+41,3,rofi,key_transport_ms,ms,0.479071
+41,3,rofi,idle_rss_kib,KiB,32768
+41,3,rofi,idle_pss_kib,KiB,10232
+41,3,rofi,search_rss_kib,KiB,32768
+41,3,rofi,search_pss_kib,KiB,10232
+41,3,rofi,peak_rss_kib,KiB,32768
+41,3,rofi,startup_cpu_ms,ms CPU,170.021849
+41,3,rofi,startup_cpu_pct,% of one core,93.23262436712712
+41,3,rofi,idle_cpu_pct,% of one core,0.1383396371339276
+41,3,rofi,search_cpu_pct,% of one core,24.490965487965525
+41,3,rofi,search_cpu_ms,ms CPU,129.953303
+41,3,rofi,launch_ms,ms,15.072629
+41,3,rofi,launch_client_ms,ms,14.483208
+42,1,rofi-rs,first_present_ms,ms,359.880509
+42,1,rofi-rs,catalog_present_ms,ms,359.880509
+42,1,rofi-rs,focus_ms,ms,336.585083
+42,1,rofi-rs,interactive_ms,ms,393.212509
+42,1,rofi-rs,first_input_ms,ms,29.95657
+42,1,rofi-rs,search_ms,ms,47.022781
+42,1,rofi-rs,clear_ms,ms,44.0629625
+42,1,rofi-rs,key_transport_ms,ms,0.4655975
+42,1,rofi-rs,idle_rss_kib,KiB,51276
+42,1,rofi-rs,idle_pss_kib,KiB,18797
+42,1,rofi-rs,search_rss_kib,KiB,51296
+42,1,rofi-rs,search_pss_kib,KiB,18817
+42,1,rofi-rs,peak_rss_kib,KiB,51296
+42,1,rofi-rs,startup_cpu_ms,ms CPU,410.974532
+42,1,rofi-rs,startup_cpu_pct,% of one core,113.36523008866114
+42,1,rofi-rs,idle_cpu_pct,% of one core,0.7504038883204681
+42,1,rofi-rs,search_cpu_pct,% of one core,9.200185040853409
+42,1,rofi-rs,search_cpu_ms,ms CPU,73.377402
+42,1,rofi-rs,launch_ms,ms,17.925873
+42,1,rofi-rs,launch_client_ms,ms,17.358729
+42,2,rofi,first_present_ms,ms,190.574779
+42,2,rofi,catalog_present_ms,ms,307.224779
+42,2,rofi,focus_ms,ms,163.35239
+42,2,rofi,interactive_ms,ms,357.222779
+42,2,rofi,first_input_ms,ms,47.511184
+42,2,rofi,search_ms,ms,30.2851145
+42,2,rofi,clear_ms,ms,28.07915
+42,2,rofi,key_transport_ms,ms,0.426328
+42,2,rofi,idle_rss_kib,KiB,32716
+42,2,rofi,idle_pss_kib,KiB,10230
+42,2,rofi,search_rss_kib,KiB,32716
+42,2,rofi,search_pss_kib,KiB,10230
+42,2,rofi,peak_rss_kib,KiB,32716
+42,2,rofi,startup_cpu_ms,ms CPU,173.629412
+42,2,rofi,startup_cpu_pct,% of one core,89.92910467361632
+42,2,rofi,idle_cpu_pct,% of one core,0.14156938100642755
+42,2,rofi,search_cpu_pct,% of one core,24.25662299876099
+42,2,rofi,search_cpu_ms,ms CPU,128.782164
+42,2,rofi,launch_ms,ms,18.036554
+42,2,rofi,launch_client_ms,ms,17.561456
+42,3,native,first_present_ms,ms,214.839986
+42,3,native,catalog_present_ms,ms,214.839986
+42,3,native,focus_ms,ms,193.282679
+42,3,native,interactive_ms,ms,248.171986
+42,3,native,first_input_ms,ms,30.369289
+42,3,native,search_ms,ms,30.2164525
+42,3,native,clear_ms,ms,28.291311
+42,3,native,key_transport_ms,ms,0.4639005
+42,3,native,idle_rss_kib,KiB,30324
+42,3,native,idle_pss_kib,KiB,8850
+42,3,native,search_rss_kib,KiB,30324
+42,3,native,search_pss_kib,KiB,8850
+42,3,native,peak_rss_kib,KiB,30324
+42,3,native,startup_cpu_ms,ms CPU,161.332943
+42,3,native,startup_cpu_pct,% of one core,74.22033997144486
+42,3,native,idle_cpu_pct,% of one core,0.032546306512831906
+42,3,native,search_cpu_pct,% of one core,7.604800775178419
+42,3,native,search_cpu_ms,ms CPU,40.38191
+42,3,native,launch_ms,ms,15.919741
+42,3,native,launch_client_ms,ms,15.397329
+43,1,rofi,first_present_ms,ms,179.459689
+43,1,rofi,catalog_present_ms,ms,312.786689
+43,1,rofi,focus_ms,ms,165.657794
+43,1,rofi,interactive_ms,ms,362.779689
+43,1,rofi,first_input_ms,ms,47.090374
+43,1,rofi,search_ms,ms,30.2856165
+43,1,rofi,clear_ms,ms,28.118063
+43,1,rofi,key_transport_ms,ms,0.454509
+43,1,rofi,idle_rss_kib,KiB,32744
+43,1,rofi,idle_pss_kib,KiB,10255
+43,1,rofi,search_rss_kib,KiB,32744
+43,1,rofi,search_pss_kib,KiB,10255
+43,1,rofi,peak_rss_kib,KiB,32744
+43,1,rofi,startup_cpu_ms,ms CPU,171.216089
+43,1,rofi,startup_cpu_pct,% of one core,93.73820047144571
+43,1,rofi,idle_cpu_pct,% of one core,0.14078895720123777
+43,1,rofi,search_cpu_pct,% of one core,23.567595120016723
+43,1,rofi,search_cpu_ms,ms CPU,128.970687
+43,1,rofi,launch_ms,ms,15.312302
+43,1,rofi,launch_client_ms,ms,14.695993
+43,2,rofi-rs,first_present_ms,ms,351.437393
+43,2,rofi-rs,catalog_present_ms,ms,351.437393
+43,2,rofi-rs,focus_ms,ms,320.491008
+43,2,rofi-rs,interactive_ms,ms,384.770393
+43,2,rofi-rs,first_input_ms,ms,30.721934
+43,2,rofi-rs,search_ms,ms,46.823901
+43,2,rofi-rs,clear_ms,ms,43.484715
+43,2,rofi-rs,key_transport_ms,ms,0.5023345
+43,2,rofi-rs,idle_rss_kib,KiB,51444
+43,2,rofi-rs,idle_pss_kib,KiB,18850
+43,2,rofi-rs,search_rss_kib,KiB,51464
+43,2,rofi-rs,search_pss_kib,KiB,18870
+43,2,rofi-rs,peak_rss_kib,KiB,51464
+43,2,rofi-rs,startup_cpu_ms,ms CPU,387.019989
+43,2,rofi-rs,startup_cpu_pct,% of one core,109.43385422307438
+43,2,rofi-rs,idle_cpu_pct,% of one core,0.711362317846646
+43,2,rofi-rs,search_cpu_pct,% of one core,10.341843741313873
+43,2,rofi-rs,search_cpu_ms,ms CPU,82.858327
+43,2,rofi-rs,launch_ms,ms,17.734541
+43,2,rofi-rs,launch_client_ms,ms,17.135387
+43,3,native,first_present_ms,ms,207.850785
+43,3,native,catalog_present_ms,ms,207.850785
+43,3,native,focus_ms,ms,186.772541
+43,3,native,interactive_ms,ms,241.184785
+43,3,native,first_input_ms,ms,30.643419
+43,3,native,search_ms,ms,30.3425365
+43,3,native,clear_ms,ms,28.070495
+43,3,native,key_transport_ms,ms,0.500821
+43,3,native,idle_rss_kib,KiB,30136
+43,3,native,idle_pss_kib,KiB,8854
+43,3,native,search_rss_kib,KiB,30136
+43,3,native,search_pss_kib,KiB,8854
+43,3,native,peak_rss_kib,KiB,30136
+43,3,native,startup_cpu_ms,ms CPU,155.160375
+43,3,native,startup_cpu_pct,% of one core,73.83917937934636
+43,3,native,idle_cpu_pct,% of one core,0.04415165532226288
+43,3,native,search_cpu_pct,% of one core,8.00282553208971
+43,3,native,search_cpu_ms,ms CPU,42.497679
+43,3,native,launch_ms,ms,14.761951
+43,3,native,launch_client_ms,ms,14.15559
+44,1,rofi-rs,first_present_ms,ms,346.359325
+44,1,rofi-rs,catalog_present_ms,ms,346.359325
+44,1,rofi-rs,focus_ms,ms,323.172375
+44,1,rofi-rs,interactive_ms,ms,379.689325
+44,1,rofi-rs,first_input_ms,ms,30.372749
+44,1,rofi-rs,search_ms,ms,46.8343445
+44,1,rofi-rs,clear_ms,ms,43.3096455
+44,1,rofi-rs,key_transport_ms,ms,0.490501
+44,1,rofi-rs,idle_rss_kib,KiB,51324
+44,1,rofi-rs,idle_pss_kib,KiB,18672
+44,1,rofi-rs,search_rss_kib,KiB,51344
+44,1,rofi-rs,search_pss_kib,KiB,18692
+44,1,rofi-rs,peak_rss_kib,KiB,51344
+44,1,rofi-rs,startup_cpu_ms,ms CPU,388.468002
+44,1,rofi-rs,startup_cpu_pct,% of one core,111.38824418648052
+44,1,rofi-rs,idle_cpu_pct,% of one core,0.7294958137300501
+44,1,rofi-rs,search_cpu_pct,% of one core,10.201551371237946
+44,1,rofi-rs,search_cpu_ms,ms CPU,81.348905
+44,1,rofi-rs,launch_ms,ms,19.041019
+44,1,rofi-rs,launch_client_ms,ms,18.482341
+44,2,native,first_present_ms,ms,210.266372
+44,2,native,catalog_present_ms,ms,210.266372
+44,2,native,focus_ms,ms,194.496028
+44,2,native,interactive_ms,ms,243.603372
+44,2,native,first_input_ms,ms,30.727076
+44,2,native,search_ms,ms,29.9299525
+44,2,native,clear_ms,ms,27.7799745
+44,2,native,key_transport_ms,ms,0.494184
+44,2,native,idle_rss_kib,KiB,30252
+44,2,native,idle_pss_kib,KiB,8859
+44,2,native,search_rss_kib,KiB,30252
+44,2,native,search_pss_kib,KiB,8859
+44,2,native,peak_rss_kib,KiB,30252
+44,2,native,startup_cpu_ms,ms CPU,162.513419
+44,2,native,startup_cpu_pct,% of one core,76.47988379481218
+44,2,native,idle_cpu_pct,% of one core,0.045745059146732873
+44,2,native,search_cpu_pct,% of one core,9.064278163268419
+44,2,native,search_cpu_ms,ms CPU,48.139409
+44,2,native,launch_ms,ms,16.732959
+44,2,native,launch_client_ms,ms,16.227403
+44,3,rofi,first_present_ms,ms,189.569843
+44,3,rofi,catalog_present_ms,ms,306.226843
+44,3,rofi,focus_ms,ms,174.326993
+44,3,rofi,interactive_ms,ms,356.220843
+44,3,rofi,first_input_ms,ms,47.221049
+44,3,rofi,search_ms,ms,30.317
+44,3,rofi,clear_ms,ms,28.2306025
+44,3,rofi,key_transport_ms,ms,0.524022
+44,3,rofi,idle_rss_kib,KiB,32608
+44,3,rofi,idle_pss_kib,KiB,10208
+44,3,rofi,search_rss_kib,KiB,32608
+44,3,rofi,search_pss_kib,KiB,10208
+44,3,rofi,peak_rss_kib,KiB,32652
+44,3,rofi,startup_cpu_ms,ms CPU,178.991175
+44,3,rofi,startup_cpu_pct,% of one core,93.14979528464562
+44,3,rofi,idle_cpu_pct,% of one core,0.17926517502968736
+44,3,rofi,search_cpu_pct,% of one core,23.49772291181811
+44,3,rofi,search_cpu_ms,ms CPU,135.763027
+44,3,rofi,launch_ms,ms,14.356338
+44,3,rofi,launch_client_ms,ms,13.800173
+45,1,native,first_present_ms,ms,211.796194
+45,1,native,catalog_present_ms,ms,211.796194
+45,1,native,focus_ms,ms,194.90131
+45,1,native,interactive_ms,ms,245.131194
+45,1,native,first_input_ms,ms,30.558943
+45,1,native,search_ms,ms,30.2860755
+45,1,native,clear_ms,ms,28.4201195
+45,1,native,key_transport_ms,ms,0.446638
+45,1,native,idle_rss_kib,KiB,30300
+45,1,native,idle_pss_kib,KiB,8914
+45,1,native,search_rss_kib,KiB,30300
+45,1,native,search_pss_kib,KiB,8914
+45,1,native,peak_rss_kib,KiB,30300
+45,1,native,startup_cpu_ms,ms CPU,160.002599
+45,1,native,startup_cpu_pct,% of one core,74.70165623580809
+45,1,native,idle_cpu_pct,% of one core,0.02438935415229848
+45,1,native,search_cpu_pct,% of one core,7.716287220593348
+45,1,native,search_cpu_ms,ms CPU,40.996336
+45,1,native,launch_ms,ms,14.50187
+45,1,native,launch_client_ms,ms,14.043748
+45,2,rofi,first_present_ms,ms,189.212581
+45,2,rofi,catalog_present_ms,ms,322.534581
+45,2,rofi,focus_ms,ms,173.389022
+45,2,rofi,interactive_ms,ms,372.537581
+45,2,rofi,first_input_ms,ms,46.560826
+45,2,rofi,search_ms,ms,30.509410000000003
+45,2,rofi,clear_ms,ms,27.8844885
+45,2,rofi,key_transport_ms,ms,0.4306025
+45,2,rofi,idle_rss_kib,KiB,32824
+45,2,rofi,idle_pss_kib,KiB,10250
+45,2,rofi,search_rss_kib,KiB,32824
+45,2,rofi,search_pss_kib,KiB,10250
+45,2,rofi,peak_rss_kib,KiB,32968
+45,2,rofi,startup_cpu_ms,ms CPU,180.440834
+45,2,rofi,startup_cpu_pct,% of one core,93.91766723167255
+45,2,rofi,idle_cpu_pct,% of one core,0.15528248326312713
+45,2,rofi,search_cpu_pct,% of one core,24.04891720288151
+45,2,rofi,search_cpu_ms,ms CPU,130.593697
+45,2,rofi,launch_ms,ms,15.214524
+45,2,rofi,launch_client_ms,ms,14.615693
+45,3,rofi-rs,first_present_ms,ms,355.911723
+45,3,rofi-rs,catalog_present_ms,ms,355.911723
+45,3,rofi-rs,focus_ms,ms,325.203581
+45,3,rofi-rs,interactive_ms,ms,389.246723
+45,3,rofi-rs,first_input_ms,ms,30.759034
+45,3,rofi-rs,search_ms,ms,46.683679999999995
+45,3,rofi-rs,clear_ms,ms,43.2688075
+45,3,rofi-rs,key_transport_ms,ms,0.5828515
+45,3,rofi-rs,idle_rss_kib,KiB,51736
+45,3,rofi-rs,idle_pss_kib,KiB,18876
+45,3,rofi-rs,search_rss_kib,KiB,51760
+45,3,rofi-rs,search_pss_kib,KiB,18900
+45,3,rofi-rs,peak_rss_kib,KiB,51760
+45,3,rofi-rs,startup_cpu_ms,ms CPU,384.549627
+45,3,rofi-rs,startup_cpu_pct,% of one core,107.370033383555
+45,3,rofi-rs,idle_cpu_pct,% of one core,0.7236716018877254
+45,3,rofi-rs,search_cpu_pct,% of one core,10.408098908326577
+45,3,rofi-rs,search_cpu_ms,ms CPU,82.963997
+45,3,rofi-rs,launch_ms,ms,19.440909
+45,3,rofi-rs,launch_client_ms,ms,18.969116
+46,1,rofi,first_present_ms,ms,180.250379
+46,1,rofi,catalog_present_ms,ms,296.913379
+46,1,rofi,focus_ms,ms,163.106058
+46,1,rofi,interactive_ms,ms,346.902379
+46,1,rofi,first_input_ms,ms,47.452295
+46,1,rofi,search_ms,ms,29.92406
+46,1,rofi,clear_ms,ms,43.9598075
+46,1,rofi,key_transport_ms,ms,0.4823965
+46,1,rofi,idle_rss_kib,KiB,32748
+46,1,rofi,idle_pss_kib,KiB,10208
+46,1,rofi,search_rss_kib,KiB,32748
+46,1,rofi,search_pss_kib,KiB,10208
+46,1,rofi,peak_rss_kib,KiB,32748
+46,1,rofi,startup_cpu_ms,ms CPU,170.454306
+46,1,rofi,startup_cpu_pct,% of one core,93.32467259909332
+46,1,rofi,idle_cpu_pct,% of one core,0.14372936445906095
+46,1,rofi,search_cpu_pct,% of one core,21.851406801296424
+46,1,rofi,search_cpu_ms,ms CPU,144.78354
+46,1,rofi,launch_ms,ms,18.25815
+46,1,rofi,launch_client_ms,ms,17.623675
+46,2,native,first_present_ms,ms,215.018561
+46,2,native,catalog_present_ms,ms,215.018561
+46,2,native,focus_ms,ms,201.548777
+46,2,native,interactive_ms,ms,248.350561
+46,2,native,first_input_ms,ms,29.791454
+46,2,native,search_ms,ms,29.981269
+46,2,native,clear_ms,ms,27.9094355
+46,2,native,key_transport_ms,ms,0.481977
+46,2,native,idle_rss_kib,KiB,30284
+46,2,native,idle_pss_kib,KiB,8884
+46,2,native,search_rss_kib,KiB,30284
+46,2,native,search_pss_kib,KiB,8884
+46,2,native,peak_rss_kib,KiB,30284
+46,2,native,startup_cpu_ms,ms CPU,167.646153
+46,2,native,startup_cpu_pct,% of one core,76.87097681937236
+46,2,native,idle_cpu_pct,% of one core,0.03165389515497952
+46,2,native,search_cpu_pct,% of one core,8.222966130428722
+46,2,native,search_cpu_ms,ms CPU,43.682799
+46,2,native,launch_ms,ms,16.665397
+46,2,native,launch_client_ms,ms,16.172241
+46,3,rofi-rs,first_present_ms,ms,341.422257
+46,3,rofi-rs,catalog_present_ms,ms,341.422257
+46,3,rofi-rs,focus_ms,ms,314.635606
+46,3,rofi-rs,interactive_ms,ms,374.751257
+46,3,rofi-rs,first_input_ms,ms,30.651667
+46,3,rofi-rs,search_ms,ms,46.6656545
+46,3,rofi-rs,clear_ms,ms,43.078258
+46,3,rofi-rs,key_transport_ms,ms,0.4927415
+46,3,rofi-rs,idle_rss_kib,KiB,51616
+46,3,rofi-rs,idle_pss_kib,KiB,18878
+46,3,rofi-rs,search_rss_kib,KiB,51636
+46,3,rofi-rs,search_pss_kib,KiB,18898
+46,3,rofi-rs,peak_rss_kib,KiB,51636
+46,3,rofi-rs,startup_cpu_ms,ms CPU,373.036322
+46,3,rofi-rs,startup_cpu_pct,% of one core,108.54937410152495
+46,3,rofi-rs,idle_cpu_pct,% of one core,0.6934293258342767
+46,3,rofi-rs,search_cpu_pct,% of one core,10.406182497882213
+46,3,rofi-rs,search_cpu_ms,ms CPU,82.922725
+46,3,rofi-rs,launch_ms,ms,19.242548
+46,3,rofi-rs,launch_client_ms,ms,18.735043
+47,1,native,first_present_ms,ms,214.212341
+47,1,native,catalog_present_ms,ms,214.212341
+47,1,native,focus_ms,ms,200.297633
+47,1,native,interactive_ms,ms,247.539341
+47,1,native,first_input_ms,ms,30.661524
+47,1,native,search_ms,ms,30.5555445
+47,1,native,clear_ms,ms,28.477327000000002
+47,1,native,key_transport_ms,ms,0.4934135
+47,1,native,idle_rss_kib,KiB,30336
+47,1,native,idle_pss_kib,KiB,8847
+47,1,native,search_rss_kib,KiB,30336
+47,1,native,search_pss_kib,KiB,8847
+47,1,native,peak_rss_kib,KiB,30336
+47,1,native,startup_cpu_ms,ms CPU,167.038091
+47,1,native,startup_cpu_pct,% of one core,77.18168797319606
+47,1,native,idle_cpu_pct,% of one core,0.04667347938332962
+47,1,native,search_cpu_pct,% of one core,9.234611693056003
+47,1,native,search_cpu_ms,ms CPU,49.006473
+47,1,native,launch_ms,ms,15.318883
+47,1,native,launch_client_ms,ms,14.760574
+47,2,rofi-rs,first_present_ms,ms,374.245698
+47,2,rofi-rs,catalog_present_ms,ms,374.245698
+47,2,rofi-rs,focus_ms,ms,340.693279
+47,2,rofi-rs,interactive_ms,ms,424.245698
+47,2,rofi-rs,first_input_ms,ms,47.294753
+47,2,rofi-rs,search_ms,ms,47.390769500000005
+47,2,rofi-rs,clear_ms,ms,44.3057245
+47,2,rofi-rs,key_transport_ms,ms,0.483634
+47,2,rofi-rs,idle_rss_kib,KiB,51664
+47,2,rofi-rs,idle_pss_kib,KiB,18914
+47,2,rofi-rs,search_rss_kib,KiB,51684
+47,2,rofi-rs,search_pss_kib,KiB,18934
+47,2,rofi-rs,peak_rss_kib,KiB,51688
+47,2,rofi-rs,startup_cpu_ms,ms CPU,417.241731
+47,2,rofi-rs,startup_cpu_pct,% of one core,110.81168799781926
+47,2,rofi-rs,idle_cpu_pct,% of one core,0.7997072914742744
+47,2,rofi-rs,search_cpu_pct,% of one core,11.579443207002644
+47,2,rofi-rs,search_cpu_ms,ms CPU,92.261077
+47,2,rofi-rs,launch_ms,ms,19.395625
+47,2,rofi-rs,launch_client_ms,ms,18.838973
+47,3,rofi,first_present_ms,ms,178.132249
+47,3,rofi,catalog_present_ms,ms,311.452249
+47,3,rofi,focus_ms,ms,164.098838
+47,3,rofi,interactive_ms,ms,361.454249
+47,3,rofi,first_input_ms,ms,47.511421
+47,3,rofi,search_ms,ms,30.5247905
+47,3,rofi,clear_ms,ms,28.361145999999998
+47,3,rofi,key_transport_ms,ms,0.479298
+47,3,rofi,idle_rss_kib,KiB,32624
+47,3,rofi,idle_pss_kib,KiB,10191
+47,3,rofi,search_rss_kib,KiB,32624
+47,3,rofi,search_pss_kib,KiB,10191
+47,3,rofi,peak_rss_kib,KiB,32636
+47,3,rofi,startup_cpu_ms,ms CPU,171.871109
+47,3,rofi,startup_cpu_pct,% of one core,94.71368409430193
+47,3,rofi,idle_cpu_pct,% of one core,0.07898883364800684
+47,3,rofi,search_cpu_pct,% of one core,24.41791498363299
+47,3,rofi,search_cpu_ms,ms CPU,133.650227
+47,3,rofi,launch_ms,ms,15.661812
+47,3,rofi,launch_client_ms,ms,15.104464
+48,1,rofi-rs,first_present_ms,ms,358.414872
+48,1,rofi-rs,catalog_present_ms,ms,358.414872
+48,1,rofi-rs,focus_ms,ms,329.823751
+48,1,rofi-rs,interactive_ms,ms,391.744872
+48,1,rofi-rs,first_input_ms,ms,30.491152
+48,1,rofi-rs,search_ms,ms,47.74544
+48,1,rofi-rs,clear_ms,ms,45.940996
+48,1,rofi-rs,key_transport_ms,ms,0.290928
+48,1,rofi-rs,idle_rss_kib,KiB,51600
+48,1,rofi-rs,idle_pss_kib,KiB,18852
+48,1,rofi-rs,search_rss_kib,KiB,51616
+48,1,rofi-rs,search_pss_kib,KiB,18868
+48,1,rofi-rs,peak_rss_kib,KiB,51660
+48,1,rofi-rs,startup_cpu_ms,ms CPU,391.229704
+48,1,rofi-rs,startup_cpu_pct,% of one core,108.47256943100886
+48,1,rofi-rs,idle_cpu_pct,% of one core,0.40997130868876686
+48,1,rofi-rs,search_cpu_pct,% of one core,6.020771490549153
+48,1,rofi-rs,search_cpu_ms,ms CPU,48.025555
+48,1,rofi-rs,launch_ms,ms,13.152283
+48,1,rofi-rs,launch_client_ms,ms,12.777998
+48,2,rofi,first_present_ms,ms,138.563836
+48,2,rofi,catalog_present_ms,ms,238.557836
+48,2,rofi,focus_ms,ms,118.380399
+48,2,rofi,interactive_ms,ms,288.560836
+48,2,rofi,first_input_ms,ms,47.997434
+48,2,rofi,search_ms,ms,30.6664415
+48,2,rofi,clear_ms,ms,28.61017
+48,2,rofi,key_transport_ms,ms,0.4135225
+48,2,rofi,idle_rss_kib,KiB,32776
+48,2,rofi,idle_pss_kib,KiB,10231
+48,2,rofi,search_rss_kib,KiB,32776
+48,2,rofi,search_pss_kib,KiB,10231
+48,2,rofi,peak_rss_kib,KiB,32776
+48,2,rofi,startup_cpu_ms,ms CPU,126.827404
+48,2,rofi,startup_cpu_pct,% of one core,90.40257934394711
+48,2,rofi,idle_cpu_pct,% of one core,0.06422021197721414
+48,2,rofi,search_cpu_pct,% of one core,21.571208479471274
+48,2,rofi,search_cpu_ms,ms CPU,114.422452
+48,2,rofi,launch_ms,ms,14.879881
+48,2,rofi,launch_client_ms,ms,14.349842
+48,3,native,first_present_ms,ms,172.652411
+48,3,native,catalog_present_ms,ms,172.652411
+48,3,native,focus_ms,ms,144.60882
+48,3,native,interactive_ms,ms,205.993411
+48,3,native,first_input_ms,ms,31.510794
+48,3,native,search_ms,ms,30.285974
+48,3,native,clear_ms,ms,28.426467
+48,3,native,key_transport_ms,ms,0.4305295
+48,3,native,idle_rss_kib,KiB,30088
+48,3,native,idle_pss_kib,KiB,8752
+48,3,native,search_rss_kib,KiB,30088
+48,3,native,search_pss_kib,KiB,8752
+48,3,native,peak_rss_kib,KiB,30088
+48,3,native,startup_cpu_ms,ms CPU,127.262677
+48,3,native,startup_cpu_pct,% of one core,73.11594763562759
+48,3,native,idle_cpu_pct,% of one core,0.03167471549111012
+48,3,native,search_cpu_pct,% of one core,7.732267244478887
+48,3,native,search_cpu_ms,ms CPU,41.062315
+48,3,native,launch_ms,ms,14.411518
+48,3,native,launch_client_ms,ms,13.920402
+49,1,rofi,first_present_ms,ms,196.328338
+49,1,rofi,catalog_present_ms,ms,312.992338
+49,1,rofi,focus_ms,ms,174.168423
+49,1,rofi,interactive_ms,ms,362.987338
+49,1,rofi,first_input_ms,ms,47.015768
+49,1,rofi,search_ms,ms,30.673146
+49,1,rofi,clear_ms,ms,35.967475
+49,1,rofi,key_transport_ms,ms,0.433616
+49,1,rofi,idle_rss_kib,KiB,32716
+49,1,rofi,idle_pss_kib,KiB,10220
+49,1,rofi,search_rss_kib,KiB,32716
+49,1,rofi,search_pss_kib,KiB,10230
+49,1,rofi,peak_rss_kib,KiB,32716
+49,1,rofi,startup_cpu_ms,ms CPU,183.330762
+49,1,rofi,startup_cpu_pct,% of one core,92.27373899296848
+49,1,rofi,idle_cpu_pct,% of one core,0.14415861759613333
+49,1,rofi,search_cpu_pct,% of one core,25.771948319226556
+49,1,rofi,search_cpu_ms,ms CPU,153.871987
+49,1,rofi,launch_ms,ms,17.418859
+49,1,rofi,launch_client_ms,ms,16.898055
+49,2,rofi-rs,first_present_ms,ms,337.077433
+49,2,rofi-rs,catalog_present_ms,ms,337.077433
+49,2,rofi-rs,focus_ms,ms,311.139973
+49,2,rofi-rs,interactive_ms,ms,370.414433
+49,2,rofi-rs,first_input_ms,ms,30.442565
+49,2,rofi-rs,search_ms,ms,47.0184185
+49,2,rofi-rs,clear_ms,ms,44.017286
+49,2,rofi-rs,key_transport_ms,ms,0.4832705
+49,2,rofi-rs,idle_rss_kib,KiB,51548
+49,2,rofi-rs,idle_pss_kib,KiB,18891
+49,2,rofi-rs,search_rss_kib,KiB,51572
+49,2,rofi-rs,search_pss_kib,KiB,18915
+49,2,rofi-rs,peak_rss_kib,KiB,51572
+49,2,rofi-rs,startup_cpu_ms,ms CPU,372.393298
+49,2,rofi-rs,startup_cpu_pct,% of one core,109.70148748320177
+49,2,rofi-rs,idle_cpu_pct,% of one core,0.6912724039847614
+49,2,rofi-rs,search_cpu_pct,% of one core,9.301765890621079
+49,2,rofi-rs,search_cpu_ms,ms CPU,74.128262
+49,2,rofi-rs,launch_ms,ms,17.507937
+49,2,rofi-rs,launch_client_ms,ms,17.014642
+49,3,native,first_present_ms,ms,211.840669
+49,3,native,catalog_present_ms,ms,211.840669
+49,3,native,focus_ms,ms,188.354751
+49,3,native,interactive_ms,ms,245.175669
+49,3,native,first_input_ms,ms,30.784043
+49,3,native,search_ms,ms,30.6298065
+49,3,native,clear_ms,ms,28.425199
+49,3,native,key_transport_ms,ms,0.528859
+49,3,native,idle_rss_kib,KiB,30092
+49,3,native,idle_pss_kib,KiB,8764
+49,3,native,search_rss_kib,KiB,30092
+49,3,native,search_pss_kib,KiB,8764
+49,3,native,peak_rss_kib,KiB,30092
+49,3,native,startup_cpu_ms,ms CPU,156.55078
+49,3,native,startup_cpu_pct,% of one core,73.14655268439363
+49,3,native,idle_cpu_pct,% of one core,0.029782453562368142
+49,3,native,search_cpu_pct,% of one core,8.159396843201428
+49,3,native,search_cpu_ms,ms CPU,43.222858
+49,3,native,launch_ms,ms,16.060882
+49,3,native,launch_client_ms,ms,15.537672
+50,1,rofi-rs,first_present_ms,ms,329.844641
+50,1,rofi-rs,catalog_present_ms,ms,329.844641
+50,1,rofi-rs,focus_ms,ms,311.204393
+50,1,rofi-rs,interactive_ms,ms,379.842641
+50,1,rofi-rs,first_input_ms,ms,47.404192
+50,1,rofi-rs,search_ms,ms,47.154959000000005
+50,1,rofi-rs,clear_ms,ms,44.279126000000005
+50,1,rofi-rs,key_transport_ms,ms,0.5106905
+50,1,rofi-rs,idle_rss_kib,KiB,51400
+50,1,rofi-rs,idle_pss_kib,KiB,18772
+50,1,rofi-rs,search_rss_kib,KiB,51424
+50,1,rofi-rs,search_pss_kib,KiB,18796
+50,1,rofi-rs,peak_rss_kib,KiB,51424
+50,1,rofi-rs,startup_cpu_ms,ms CPU,371.555606
+50,1,rofi-rs,startup_cpu_pct,% of one core,111.92410048894475
+50,1,rofi-rs,idle_cpu_pct,% of one core,0.7925824890638691
+50,1,rofi-rs,search_cpu_pct,% of one core,9.789750722216585
+50,1,rofi-rs,search_cpu_ms,ms CPU,77.979667
+50,1,rofi-rs,launch_ms,ms,17.054343
+50,1,rofi-rs,launch_client_ms,ms,16.493292
+50,2,native,first_present_ms,ms,210.582592
+50,2,native,catalog_present_ms,ms,210.582592
+50,2,native,focus_ms,ms,187.785231
+50,2,native,interactive_ms,ms,243.918592
+50,2,native,first_input_ms,ms,30.926921
+50,2,native,search_ms,ms,30.369834500000003
+50,2,native,clear_ms,ms,28.266431
+50,2,native,key_transport_ms,ms,0.4501165
+50,2,native,idle_rss_kib,KiB,30284
+50,2,native,idle_pss_kib,KiB,8826
+50,2,native,search_rss_kib,KiB,30284
+50,2,native,search_pss_kib,KiB,8826
+50,2,native,peak_rss_kib,KiB,30284
+50,2,native,startup_cpu_ms,ms CPU,155.287945
+50,2,native,startup_cpu_pct,% of one core,73.06161589816959
+50,2,native,idle_cpu_pct,% of one core,0.033939293881992766
+50,2,native,search_cpu_pct,% of one core,7.6879654888245
+50,2,native,search_cpu_ms,ms CPU,40.809708
+50,2,native,launch_ms,ms,14.552357
+50,2,native,launch_client_ms,ms,14.007829
+50,3,rofi,first_present_ms,ms,193.337402
+50,3,rofi,catalog_present_ms,ms,309.990402
+50,3,rofi,focus_ms,ms,170.8405
+50,3,rofi,interactive_ms,ms,359.998402
+50,3,rofi,first_input_ms,ms,46.544673
+50,3,rofi,search_ms,ms,30.349094
+50,3,rofi,clear_ms,ms,28.0635465
+50,3,rofi,key_transport_ms,ms,0.5094185
+50,3,rofi,idle_rss_kib,KiB,32632
+50,3,rofi,idle_pss_kib,KiB,10157
+50,3,rofi,search_rss_kib,KiB,32632
+50,3,rofi,search_pss_kib,KiB,10157
+50,3,rofi,peak_rss_kib,KiB,32728
+50,3,rofi,startup_cpu_ms,ms CPU,180.484875
+50,3,rofi,startup_cpu_pct,% of one core,92.10786633976538
+50,3,rofi,idle_cpu_pct,% of one core,0.16482597232014573
+50,3,rofi,search_cpu_pct,% of one core,23.896603277447273
+50,3,rofi,search_cpu_ms,ms CPU,141.896704
+50,3,rofi,launch_ms,ms,15.799185
+50,3,rofi,launch_client_ms,ms,15.274898
+51,1,native,first_present_ms,ms,211.624302
+51,1,native,catalog_present_ms,ms,211.624302
+51,1,native,focus_ms,ms,195.022367
+51,1,native,interactive_ms,ms,244.952302
+51,1,native,first_input_ms,ms,30.4564
+51,1,native,search_ms,ms,30.389756499999997
+51,1,native,clear_ms,ms,28.287413
+51,1,native,key_transport_ms,ms,0.4244945
+51,1,native,idle_rss_kib,KiB,30140
+51,1,native,idle_pss_kib,KiB,8890
+51,1,native,search_rss_kib,KiB,30140
+51,1,native,search_pss_kib,KiB,8890
+51,1,native,peak_rss_kib,KiB,30140
+51,1,native,startup_cpu_ms,ms CPU,162.491076
+51,1,native,startup_cpu_pct,% of one core,75.8998475982818
+51,1,native,idle_cpu_pct,% of one core,0.025438199415968882
+51,1,native,search_cpu_pct,% of one core,7.918908361439834
+51,1,native,search_cpu_ms,ms CPU,42.041134
+51,1,native,launch_ms,ms,14.604273
+51,1,native,launch_client_ms,ms,14.122986
+51,2,rofi,first_present_ms,ms,201.72836
+51,2,rofi,catalog_present_ms,ms,318.38736
+51,2,rofi,focus_ms,ms,175.098872
+51,2,rofi,interactive_ms,ms,368.39136
+51,2,rofi,first_input_ms,ms,47.010717
+51,2,rofi,search_ms,ms,30.2689775
+51,2,rofi,clear_ms,ms,28.113917
+51,2,rofi,key_transport_ms,ms,0.4840785
+51,2,rofi,idle_rss_kib,KiB,32808
+51,2,rofi,idle_pss_kib,KiB,10208
+51,2,rofi,search_rss_kib,KiB,32808
+51,2,rofi,search_pss_kib,KiB,10208
+51,2,rofi,peak_rss_kib,KiB,32808
+51,2,rofi,startup_cpu_ms,ms CPU,182.360839
+51,2,rofi,startup_cpu_pct,% of one core,89.09539307410896
+51,2,rofi,idle_cpu_pct,% of one core,0.1479486148997206
+51,2,rofi,search_cpu_pct,% of one core,23.694561800237953
+51,2,rofi,search_cpu_ms,ms CPU,128.743463
+51,2,rofi,launch_ms,ms,17.199834
+51,2,rofi,launch_client_ms,ms,16.605678
+51,3,rofi-rs,first_present_ms,ms,347.777538
+51,3,rofi-rs,catalog_present_ms,ms,347.777538
+51,3,rofi-rs,focus_ms,ms,314.659389
+51,3,rofi-rs,interactive_ms,ms,397.772538
+51,3,rofi-rs,first_input_ms,ms,47.024385
+51,3,rofi-rs,search_ms,ms,46.728515
+51,3,rofi-rs,clear_ms,ms,43.9104105
+51,3,rofi-rs,key_transport_ms,ms,0.515025
+51,3,rofi-rs,idle_rss_kib,KiB,51492
+51,3,rofi-rs,idle_pss_kib,KiB,18772
+51,3,rofi-rs,search_rss_kib,KiB,51512
+51,3,rofi-rs,search_pss_kib,KiB,18792
+51,3,rofi-rs,peak_rss_kib,KiB,51512
+51,3,rofi-rs,startup_cpu_ms,ms CPU,373.63068
+51,3,rofi-rs,startup_cpu_pct,% of one core,106.63767258233295
+51,3,rofi-rs,idle_cpu_pct,% of one core,0.8097529945922374
+51,3,rofi-rs,search_cpu_pct,% of one core,10.199459548732518
+51,3,rofi-rs,search_cpu_ms,ms CPU,79.55824
+51,3,rofi-rs,launch_ms,ms,17.30038
+51,3,rofi-rs,launch_client_ms,ms,16.804033
+52,1,rofi,first_present_ms,ms,181.654998
+52,1,rofi,catalog_present_ms,ms,298.326998
+52,1,rofi,focus_ms,ms,161.409717
+52,1,rofi,interactive_ms,ms,348.315998
+52,1,rofi,first_input_ms,ms,46.839
+52,1,rofi,search_ms,ms,30.314377
+52,1,rofi,clear_ms,ms,35.907292500000004
+52,1,rofi,key_transport_ms,ms,0.440188
+52,1,rofi,idle_rss_kib,KiB,32844
+52,1,rofi,idle_pss_kib,KiB,10258
+52,1,rofi,search_rss_kib,KiB,32844
+52,1,rofi,search_pss_kib,KiB,10258
+52,1,rofi,peak_rss_kib,KiB,32844
+52,1,rofi,startup_cpu_ms,ms CPU,169.061802
+52,1,rofi,startup_cpu_pct,% of one core,91.96629001942043
+52,1,rofi,idle_cpu_pct,% of one core,0.1521085716607987
+52,1,rofi,search_cpu_pct,% of one core,22.715431814031188
+52,1,rofi,search_cpu_ms,ms CPU,135.326549
+52,1,rofi,launch_ms,ms,18.313202
+52,1,rofi,launch_client_ms,ms,17.820265
+52,2,native,first_present_ms,ms,219.546438
+52,2,native,catalog_present_ms,ms,219.546438
+52,2,native,focus_ms,ms,197.938103
+52,2,native,interactive_ms,ms,252.885438
+52,2,native,first_input_ms,ms,30.00966
+52,2,native,search_ms,ms,30.287560499999998
+52,2,native,clear_ms,ms,28.166423
+52,2,native,key_transport_ms,ms,0.4632025
+52,2,native,idle_rss_kib,KiB,30376
+52,2,native,idle_pss_kib,KiB,8844
+52,2,native,search_rss_kib,KiB,30376
+52,2,native,search_pss_kib,KiB,8844
+52,2,native,peak_rss_kib,KiB,30396
+52,2,native,startup_cpu_ms,ms CPU,165.161953
+52,2,native,startup_cpu_pct,% of one core,74.2386295124909
+52,2,native,idle_cpu_pct,% of one core,0.032613230239364126
+52,2,native,search_cpu_pct,% of one core,7.961644254873986
+52,2,native,search_cpu_ms,ms CPU,42.246987
+52,2,native,launch_ms,ms,15.808504
+52,2,native,launch_client_ms,ms,15.302615
+52,3,rofi-rs,first_present_ms,ms,351.444363
+52,3,rofi-rs,catalog_present_ms,ms,351.444363
+52,3,rofi-rs,focus_ms,ms,332.192559
+52,3,rofi-rs,interactive_ms,ms,401.441363
+52,3,rofi-rs,first_input_ms,ms,47.40701
+52,3,rofi-rs,search_ms,ms,46.7065965
+52,3,rofi-rs,clear_ms,ms,43.21983
+52,3,rofi-rs,key_transport_ms,ms,0.5655275
+52,3,rofi-rs,idle_rss_kib,KiB,51508
+52,3,rofi-rs,idle_pss_kib,KiB,18930
+52,3,rofi-rs,search_rss_kib,KiB,51528
+52,3,rofi-rs,search_pss_kib,KiB,18950
+52,3,rofi-rs,peak_rss_kib,KiB,51588
+52,3,rofi-rs,startup_cpu_ms,ms CPU,407.254427
+52,3,rofi-rs,startup_cpu_pct,% of one core,115.1604827088125
+52,3,rofi-rs,idle_cpu_pct,% of one core,0.7330713670446676
+52,3,rofi-rs,search_cpu_pct,% of one core,10.759831069732089
+52,3,rofi-rs,search_cpu_ms,ms CPU,85.773036
+52,3,rofi-rs,launch_ms,ms,19.648275
+52,3,rofi-rs,launch_client_ms,ms,19.177941
+53,1,native,first_present_ms,ms,212.707092
+53,1,native,catalog_present_ms,ms,212.707092
+53,1,native,focus_ms,ms,199.756453
+53,1,native,interactive_ms,ms,246.042092
+53,1,native,first_input_ms,ms,30.281481
+53,1,native,search_ms,ms,30.34023
+53,1,native,clear_ms,ms,28.245399
+53,1,native,key_transport_ms,ms,0.480547
+53,1,native,idle_rss_kib,KiB,30448
+53,1,native,idle_pss_kib,KiB,8930
+53,1,native,search_rss_kib,KiB,30448
+53,1,native,search_pss_kib,KiB,8930
+53,1,native,peak_rss_kib,KiB,30448
+53,1,native,startup_cpu_ms,ms CPU,161.223941
+53,1,native,startup_cpu_pct,% of one core,74.85009999662992
+53,1,native,idle_cpu_pct,% of one core,0.042364526161822326
+53,1,native,search_cpu_pct,% of one core,7.988413450673544
+53,1,native,search_cpu_ms,ms CPU,42.425248
+53,1,native,launch_ms,ms,15.928328
+53,1,native,launch_client_ms,ms,15.423983
+53,2,rofi-rs,first_present_ms,ms,341.423422
+53,2,rofi-rs,catalog_present_ms,ms,341.423422
+53,2,rofi-rs,focus_ms,ms,317.37722
+53,2,rofi-rs,interactive_ms,ms,374.765422
+53,2,rofi-rs,first_input_ms,ms,30.758828
+53,2,rofi-rs,search_ms,ms,46.693121500000004
+53,2,rofi-rs,clear_ms,ms,43.4657655
+53,2,rofi-rs,key_transport_ms,ms,0.474913
+53,2,rofi-rs,idle_rss_kib,KiB,51760
+53,2,rofi-rs,idle_pss_kib,KiB,18977
+53,2,rofi-rs,search_rss_kib,KiB,51780
+53,2,rofi-rs,search_pss_kib,KiB,18997
+53,2,rofi-rs,peak_rss_kib,KiB,51780
+53,2,rofi-rs,startup_cpu_ms,ms CPU,387.193263
+53,2,rofi-rs,startup_cpu_pct,% of one core,112.67891595874926
+53,2,rofi-rs,idle_cpu_pct,% of one core,0.6964612457773387
+53,2,rofi-rs,search_cpu_pct,% of one core,10.08416046486664
+53,2,rofi-rs,search_cpu_ms,ms CPU,80.336226
+53,2,rofi-rs,launch_ms,ms,20.88344
+53,2,rofi-rs,launch_client_ms,ms,20.377921
+53,3,rofi,first_present_ms,ms,187.224281
+53,3,rofi,catalog_present_ms,ms,303.885281
+53,3,rofi,focus_ms,ms,169.019669
+53,3,rofi,interactive_ms,ms,353.891281
+53,3,rofi,first_input_ms,ms,47.103007
+53,3,rofi,search_ms,ms,30.700631
+53,3,rofi,clear_ms,ms,28.2689265
+53,3,rofi,key_transport_ms,ms,0.4768915
+53,3,rofi,idle_rss_kib,KiB,32808
+53,3,rofi,idle_pss_kib,KiB,10245
+53,3,rofi,search_rss_kib,KiB,32808
+53,3,rofi,search_pss_kib,KiB,10245
+53,3,rofi,peak_rss_kib,KiB,32808
+53,3,rofi,startup_cpu_ms,ms CPU,178.198701
+53,3,rofi,startup_cpu_pct,% of one core,93.94675603124382
+53,3,rofi,idle_cpu_pct,% of one core,0.13366993658457477
+53,3,rofi,search_cpu_pct,% of one core,24.3358372243562
+53,3,rofi,search_cpu_ms,ms CPU,132.130071
+53,3,rofi,launch_ms,ms,15.435264
+53,3,rofi,launch_client_ms,ms,14.835658
+54,1,rofi-rs,first_present_ms,ms,357.607199
+54,1,rofi-rs,catalog_present_ms,ms,357.607199
+54,1,rofi-rs,focus_ms,ms,339.186647
+54,1,rofi-rs,interactive_ms,ms,407.594199
+54,1,rofi-rs,first_input_ms,ms,47.123223
+54,1,rofi-rs,search_ms,ms,47.364275500000005
+54,1,rofi-rs,clear_ms,ms,44.3447395
+54,1,rofi-rs,key_transport_ms,ms,0.4811725
+54,1,rofi-rs,idle_rss_kib,KiB,51404
+54,1,rofi-rs,idle_pss_kib,KiB,18779
+54,1,rofi-rs,search_rss_kib,KiB,51428
+54,1,rofi-rs,search_pss_kib,KiB,18803
+54,1,rofi-rs,peak_rss_kib,KiB,51428
+54,1,rofi-rs,startup_cpu_ms,ms CPU,409.859593
+54,1,rofi-rs,startup_cpu_pct,% of one core,113.8809299369375
+54,1,rofi-rs,idle_cpu_pct,% of one core,0.7660480739611119
+54,1,rofi-rs,search_cpu_pct,% of one core,11.274736199363339
+54,1,rofi-rs,search_cpu_ms,ms CPU,89.873118
+54,1,rofi-rs,launch_ms,ms,19.202597
+54,1,rofi-rs,launch_client_ms,ms,18.669953
+54,2,rofi,first_present_ms,ms,205.892353
+54,2,rofi,catalog_present_ms,ms,322.559353
+54,2,rofi,focus_ms,ms,189.316454
+54,2,rofi,interactive_ms,ms,372.555353
+54,2,rofi,first_input_ms,ms,47.353281
+54,2,rofi,search_ms,ms,30.627351
+54,2,rofi,clear_ms,ms,44.829239
+54,2,rofi,key_transport_ms,ms,0.4870835
+54,2,rofi,idle_rss_kib,KiB,32736
+54,2,rofi,idle_pss_kib,KiB,10225
+54,2,rofi,search_rss_kib,KiB,32736
+54,2,rofi,search_pss_kib,KiB,10225
+54,2,rofi,peak_rss_kib,KiB,32736
+54,2,rofi,startup_cpu_ms,ms CPU,199.492991
+54,2,rofi,startup_cpu_pct,% of one core,95.35439438098061
+54,2,rofi,idle_cpu_pct,% of one core,0.1485964722291103
+54,2,rofi,search_cpu_pct,% of one core,26.0415024784219
+54,2,rofi,search_cpu_ms,ms CPU,164.109295
+54,2,rofi,launch_ms,ms,15.762476
+54,2,rofi,launch_client_ms,ms,15.188244
+54,3,native,first_present_ms,ms,218.856594
+54,3,native,catalog_present_ms,ms,218.856594
+54,3,native,focus_ms,ms,199.376821
+54,3,native,interactive_ms,ms,252.178594
+54,3,native,first_input_ms,ms,30.243943
+54,3,native,search_ms,ms,30.6030675
+54,3,native,clear_ms,ms,27.285209000000002
+54,3,native,key_transport_ms,ms,0.4483875
+54,3,native,idle_rss_kib,KiB,30088
+54,3,native,idle_pss_kib,KiB,8887
+54,3,native,search_rss_kib,KiB,30088
+54,3,native,search_pss_kib,KiB,8887
+54,3,native,peak_rss_kib,KiB,30232
+54,3,native,startup_cpu_ms,ms CPU,165.277033
+54,3,native,startup_cpu_pct,% of one core,74.62988536335872
+54,3,native,idle_cpu_pct,% of one core,0.029497339146270597
+54,3,native,search_cpu_pct,% of one core,7.871532957738136
+54,3,native,search_cpu_ms,ms CPU,41.790718
+54,3,native,launch_ms,ms,14.633863
+54,3,native,launch_client_ms,ms,14.098479
+55,1,rofi,first_present_ms,ms,195.847262
+55,1,rofi,catalog_present_ms,ms,312.506262
+55,1,rofi,focus_ms,ms,175.095089
+55,1,rofi,interactive_ms,ms,362.511262
+55,1,rofi,first_input_ms,ms,47.26416
+55,1,rofi,search_ms,ms,30.329537000000002
+55,1,rofi,clear_ms,ms,28.107393000000002
+55,1,rofi,key_transport_ms,ms,0.4501695
+55,1,rofi,idle_rss_kib,KiB,32840
+55,1,rofi,idle_pss_kib,KiB,10202
+55,1,rofi,search_rss_kib,KiB,32840
+55,1,rofi,search_pss_kib,KiB,10202
+55,1,rofi,peak_rss_kib,KiB,32840
+55,1,rofi,startup_cpu_ms,ms CPU,185.009969
+55,1,rofi,startup_cpu_pct,% of one core,93.32366965840681
+55,1,rofi,idle_cpu_pct,% of one core,0.1403625579688024
+55,1,rofi,search_cpu_pct,% of one core,24.201955245025708
+55,1,rofi,search_cpu_ms,ms CPU,128.523212
+55,1,rofi,launch_ms,ms,15.100808
+55,1,rofi,launch_client_ms,ms,14.597567
+55,2,rofi-rs,first_present_ms,ms,351.572864
+55,2,rofi-rs,catalog_present_ms,ms,351.572864
+55,2,rofi-rs,focus_ms,ms,323.159583
+55,2,rofi-rs,interactive_ms,ms,384.903864
+55,2,rofi-rs,first_input_ms,ms,30.794634
+55,2,rofi-rs,search_ms,ms,47.0351815
+55,2,rofi-rs,clear_ms,ms,43.982061
+55,2,rofi-rs,key_transport_ms,ms,0.480182
+55,2,rofi-rs,idle_rss_kib,KiB,51612
+55,2,rofi-rs,idle_pss_kib,KiB,18920
+55,2,rofi-rs,search_rss_kib,KiB,51636
+55,2,rofi-rs,search_pss_kib,KiB,18944
+55,2,rofi-rs,peak_rss_kib,KiB,51636
+55,2,rofi-rs,startup_cpu_ms,ms CPU,394.503641
+55,2,rofi-rs,startup_cpu_pct,% of one core,111.5088751596145
+55,2,rofi-rs,idle_cpu_pct,% of one core,0.7242398282649739
+55,2,rofi-rs,search_cpu_pct,% of one core,9.525930920880398
+55,2,rofi-rs,search_cpu_ms,ms CPU,75.925042
+55,2,rofi-rs,launch_ms,ms,16.7937
+55,2,rofi-rs,launch_client_ms,ms,16.311549
+55,3,native,first_present_ms,ms,215.928604
+55,3,native,catalog_present_ms,ms,215.928604
+55,3,native,focus_ms,ms,189.662772
+55,3,native,interactive_ms,ms,249.256604
+55,3,native,first_input_ms,ms,30.626582
+55,3,native,search_ms,ms,30.3562875
+55,3,native,clear_ms,ms,28.3165855
+55,3,native,key_transport_ms,ms,0.4758905
+55,3,native,idle_rss_kib,KiB,30304
+55,3,native,idle_pss_kib,KiB,8926
+55,3,native,search_rss_kib,KiB,30304
+55,3,native,search_pss_kib,KiB,8926
+55,3,native,peak_rss_kib,KiB,30304
+55,3,native,startup_cpu_ms,ms CPU,157.412899
+55,3,native,startup_cpu_pct,% of one core,72.1872112619184
+55,3,native,idle_cpu_pct,% of one core,0.03187291282238403
+55,3,native,search_cpu_pct,% of one core,7.760638698875089
+55,3,native,search_cpu_ms,ms CPU,41.237504
+55,3,native,launch_ms,ms,14.211737
+55,3,native,launch_client_ms,ms,13.640054
+56,1,rofi-rs,first_present_ms,ms,346.990714
+56,1,rofi-rs,catalog_present_ms,ms,346.990714
+56,1,rofi-rs,focus_ms,ms,325.992893
+56,1,rofi-rs,interactive_ms,ms,397.001714
+56,1,rofi-rs,first_input_ms,ms,47.199949
+56,1,rofi-rs,search_ms,ms,46.911460500000004
+56,1,rofi-rs,clear_ms,ms,43.262122500000004
+56,1,rofi-rs,key_transport_ms,ms,0.5009495
+56,1,rofi-rs,idle_rss_kib,KiB,51788
+56,1,rofi-rs,idle_pss_kib,KiB,18987
+56,1,rofi-rs,search_rss_kib,KiB,51812
+56,1,rofi-rs,search_pss_kib,KiB,19011
+56,1,rofi-rs,peak_rss_kib,KiB,51812
+56,1,rofi-rs,startup_cpu_ms,ms CPU,395.327726
+56,1,rofi-rs,startup_cpu_pct,% of one core,113.17213352650316
+56,1,rofi-rs,idle_cpu_pct,% of one core,0.7322016126462957
+56,1,rofi-rs,search_cpu_pct,% of one core,10.252340563730092
+56,1,rofi-rs,search_cpu_ms,ms CPU,81.753685
+56,1,rofi-rs,launch_ms,ms,20.580697
+56,1,rofi-rs,launch_client_ms,ms,19.828674
+56,2,native,first_present_ms,ms,209.650632
+56,2,native,catalog_present_ms,ms,209.650632
+56,2,native,focus_ms,ms,193.621685
+56,2,native,interactive_ms,ms,242.991632
+56,2,native,first_input_ms,ms,30.761448
+56,2,native,search_ms,ms,30.269754
+56,2,native,clear_ms,ms,28.0544185
+56,2,native,key_transport_ms,ms,0.504346
+56,2,native,idle_rss_kib,KiB,30340
+56,2,native,idle_pss_kib,KiB,8920
+56,2,native,search_rss_kib,KiB,30340
+56,2,native,search_pss_kib,KiB,8920
+56,2,native,peak_rss_kib,KiB,30340
+56,2,native,startup_cpu_ms,ms CPU,162.512459
+56,2,native,startup_cpu_pct,% of one core,76.72333796942821
+56,2,native,idle_cpu_pct,% of one core,0.03292851126722724
+56,2,native,search_cpu_pct,% of one core,8.086105903745286
+56,2,native,search_cpu_ms,ms CPU,42.956501
+56,2,native,launch_ms,ms,16.217004
+56,2,native,launch_client_ms,ms,15.640618
+56,3,rofi,first_present_ms,ms,188.655585
+56,3,rofi,catalog_present_ms,ms,305.327585
+56,3,rofi,focus_ms,ms,167.343077
+56,3,rofi,interactive_ms,ms,355.325585
+56,3,rofi,first_input_ms,ms,46.836349
+56,3,rofi,search_ms,ms,30.183785999999998
+56,3,rofi,clear_ms,ms,44.1500145
+56,3,rofi,key_transport_ms,ms,0.475607
+56,3,rofi,idle_rss_kib,KiB,32832
+56,3,rofi,idle_pss_kib,KiB,10260
+56,3,rofi,search_rss_kib,KiB,32832
+56,3,rofi,search_pss_kib,KiB,10260
+56,3,rofi,peak_rss_kib,KiB,32832
+56,3,rofi,startup_cpu_ms,ms CPU,177.201644
+56,3,rofi,startup_cpu_pct,% of one core,92.61099234302868
+56,3,rofi,idle_cpu_pct,% of one core,0.17578581951953634
+56,3,rofi,search_cpu_pct,% of one core,22.28195464610105
+56,3,rofi,search_cpu_ms,ms CPU,139.742685
+56,3,rofi,launch_ms,ms,16.645856
+56,3,rofi,launch_client_ms,ms,16.00681
+57,1,native,first_present_ms,ms,208.623488
+57,1,native,catalog_present_ms,ms,208.623488
+57,1,native,focus_ms,ms,192.877505
+57,1,native,interactive_ms,ms,241.946488
+57,1,native,first_input_ms,ms,29.969475
+57,1,native,search_ms,ms,30.411054
+57,1,native,clear_ms,ms,28.2915015
+57,1,native,key_transport_ms,ms,0.400752
+57,1,native,idle_rss_kib,KiB,30180
+57,1,native,idle_pss_kib,KiB,8800
+57,1,native,search_rss_kib,KiB,30180
+57,1,native,search_pss_kib,KiB,8800
+57,1,native,peak_rss_kib,KiB,30180
+57,1,native,startup_cpu_ms,ms CPU,160.96574
+57,1,native,startup_cpu_pct,% of one core,76.08568644444564
+57,1,native,idle_cpu_pct,% of one core,0.03137047573496245
+57,1,native,search_cpu_pct,% of one core,7.811929739826368
+57,1,native,search_cpu_ms,ms CPU,41.493715
+57,1,native,launch_ms,ms,16.266555
+57,1,native,launch_client_ms,ms,15.728361
+57,2,rofi,first_present_ms,ms,191.339367
+57,2,rofi,catalog_present_ms,ms,308.007367
+57,2,rofi,focus_ms,ms,170.055135
+57,2,rofi,interactive_ms,ms,358.003367
+57,2,rofi,first_input_ms,ms,46.74595
+57,2,rofi,search_ms,ms,30.153267
+57,2,rofi,clear_ms,ms,35.900909
+57,2,rofi,key_transport_ms,ms,0.4989325
+57,2,rofi,idle_rss_kib,KiB,32864
+57,2,rofi,idle_pss_kib,KiB,10241
+57,2,rofi,search_rss_kib,KiB,32864
+57,2,rofi,search_pss_kib,KiB,10241
+57,2,rofi,peak_rss_kib,KiB,32864
+57,2,rofi,startup_cpu_ms,ms CPU,179.96917
+57,2,rofi,startup_cpu_pct,% of one core,92.51197753424397
+57,2,rofi,idle_cpu_pct,% of one core,0.17194107462714245
+57,2,rofi,search_cpu_pct,% of one core,23.077503923741506
+57,2,rofi,search_cpu_ms,ms CPU,140.555316
+57,2,rofi,launch_ms,ms,17.186344
+57,2,rofi,launch_client_ms,ms,16.544008
+57,3,rofi-rs,first_present_ms,ms,369.201978
+57,3,rofi-rs,catalog_present_ms,ms,369.201978
+57,3,rofi-rs,focus_ms,ms,340.177381
+57,3,rofi-rs,interactive_ms,ms,402.523978
+57,3,rofi-rs,first_input_ms,ms,30.659206
+57,3,rofi-rs,search_ms,ms,46.9012475
+57,3,rofi-rs,clear_ms,ms,43.56003
+57,3,rofi-rs,key_transport_ms,ms,0.513608
+57,3,rofi-rs,idle_rss_kib,KiB,51340
+57,3,rofi-rs,idle_pss_kib,KiB,18763
+57,3,rofi-rs,search_rss_kib,KiB,51368
+57,3,rofi-rs,search_pss_kib,KiB,18791
+57,3,rofi-rs,peak_rss_kib,KiB,51368
+57,3,rofi-rs,startup_cpu_ms,ms CPU,402.908172
+57,3,rofi-rs,startup_cpu_pct,% of one core,108.46144694924287
+57,3,rofi-rs,idle_cpu_pct,% of one core,0.7024075800792281
+57,3,rofi-rs,search_cpu_pct,% of one core,10.286213905755977
+57,3,rofi-rs,search_cpu_ms,ms CPU,82.016883
+57,3,rofi-rs,launch_ms,ms,19.710054
+57,3,rofi-rs,launch_client_ms,ms,18.959104
+58,1,rofi,first_present_ms,ms,181.337487
+58,1,rofi,catalog_present_ms,ms,298.004487
+58,1,rofi,focus_ms,ms,159.75262
+58,1,rofi,interactive_ms,ms,347.998487
+58,1,rofi,first_input_ms,ms,47.527883
+58,1,rofi,search_ms,ms,30.2411775
+58,1,rofi,clear_ms,ms,44.0987575
+58,1,rofi,key_transport_ms,ms,0.4781735
+58,1,rofi,idle_rss_kib,KiB,32760
+58,1,rofi,idle_pss_kib,KiB,10247
+58,1,rofi,search_rss_kib,KiB,32760
+58,1,rofi,search_pss_kib,KiB,10247
+58,1,rofi,peak_rss_kib,KiB,32760
+58,1,rofi,startup_cpu_ms,ms CPU,168.491351
+58,1,rofi,startup_cpu_pct,% of one core,91.6380067459151
+58,1,rofi,idle_cpu_pct,% of one core,0.1592482884842158
+58,1,rofi,search_cpu_pct,% of one core,22.01593015905475
+58,1,rofi,search_cpu_ms,ms CPU,142.723939
+58,1,rofi,launch_ms,ms,17.802912
+58,1,rofi,launch_client_ms,ms,17.270791
+58,2,native,first_present_ms,ms,220.372008
+58,2,native,catalog_present_ms,ms,220.372008
+58,2,native,focus_ms,ms,197.113305
+58,2,native,interactive_ms,ms,253.704008
+58,2,native,first_input_ms,ms,30.2315
+58,2,native,search_ms,ms,30.4185675
+58,2,native,clear_ms,ms,27.9138205
+58,2,native,key_transport_ms,ms,0.44049
+58,2,native,idle_rss_kib,KiB,30140
+58,2,native,idle_pss_kib,KiB,8819
+58,2,native,search_rss_kib,KiB,30140
+58,2,native,search_pss_kib,KiB,8819
+58,2,native,peak_rss_kib,KiB,30140
+58,2,native,startup_cpu_ms,ms CPU,164.14861
+58,2,native,startup_cpu_pct,% of one core,73.6009358082893
+58,2,native,idle_cpu_pct,% of one core,0.0360870017568016
+58,2,native,search_cpu_pct,% of one core,8.002670508585158
+58,2,native,search_cpu_ms,ms CPU,42.42969
+58,2,native,launch_ms,ms,15.73663
+58,2,native,launch_client_ms,ms,15.21779
+58,3,rofi-rs,first_present_ms,ms,340.812248
+58,3,rofi-rs,catalog_present_ms,ms,340.812248
+58,3,rofi-rs,focus_ms,ms,321.609399
+58,3,rofi-rs,interactive_ms,ms,390.811248
+58,3,rofi-rs,first_input_ms,ms,46.503087
+58,3,rofi-rs,search_ms,ms,46.6455215
+58,3,rofi-rs,clear_ms,ms,43.42519
+58,3,rofi-rs,key_transport_ms,ms,0.475246
+58,3,rofi-rs,idle_rss_kib,KiB,51596
+58,3,rofi-rs,idle_pss_kib,KiB,18928
+58,3,rofi-rs,search_rss_kib,KiB,51612
+58,3,rofi-rs,search_pss_kib,KiB,18944
+58,3,rofi-rs,peak_rss_kib,KiB,51612
+58,3,rofi-rs,startup_cpu_ms,ms CPU,379.83673
+58,3,rofi-rs,startup_cpu_pct,% of one core,110.41960117819984
+58,3,rofi-rs,idle_cpu_pct,% of one core,0.7605406302660592
+58,3,rofi-rs,search_cpu_pct,% of one core,10.504285044776664
+58,3,rofi-rs,search_cpu_ms,ms CPU,83.724957
+58,3,rofi-rs,launch_ms,ms,19.281555
+58,3,rofi-rs,launch_client_ms,ms,18.725192
+59,1,native,first_present_ms,ms,213.957155
+59,1,native,catalog_present_ms,ms,213.957155
+59,1,native,focus_ms,ms,198.009102
+59,1,native,interactive_ms,ms,247.284155
+59,1,native,first_input_ms,ms,30.303322
+59,1,native,search_ms,ms,30.358800000000002
+59,1,native,clear_ms,ms,28.111274
+59,1,native,key_transport_ms,ms,0.4938395
+59,1,native,idle_rss_kib,KiB,30192
+59,1,native,idle_pss_kib,KiB,8839
+59,1,native,search_rss_kib,KiB,30192
+59,1,native,search_pss_kib,KiB,8839
+59,1,native,peak_rss_kib,KiB,30192
+59,1,native,startup_cpu_ms,ms CPU,166.240417
+59,1,native,startup_cpu_pct,% of one core,76.76367104841721
+59,1,native,idle_cpu_pct,% of one core,0.04262055245861952
+59,1,native,search_cpu_pct,% of one core,8.565713057541974
+59,1,native,search_cpu_ms,ms CPU,45.479986
+59,1,native,launch_ms,ms,15.769224
+59,1,native,launch_client_ms,ms,15.229697
+59,2,rofi-rs,first_present_ms,ms,340.179351
+59,2,rofi-rs,catalog_present_ms,ms,340.179351
+59,2,rofi-rs,focus_ms,ms,315.075909
+59,2,rofi-rs,interactive_ms,ms,373.508351
+59,2,rofi-rs,first_input_ms,ms,30.875353
+59,2,rofi-rs,search_ms,ms,46.837903
+59,2,rofi-rs,clear_ms,ms,43.424581
+59,2,rofi-rs,key_transport_ms,ms,0.489674
+59,2,rofi-rs,idle_rss_kib,KiB,51664
+59,2,rofi-rs,idle_pss_kib,KiB,18887
+59,2,rofi-rs,search_rss_kib,KiB,51688
+59,2,rofi-rs,search_pss_kib,KiB,18911
+59,2,rofi-rs,peak_rss_kib,KiB,51688
+59,2,rofi-rs,startup_cpu_ms,ms CPU,375.746906
+59,2,rofi-rs,startup_cpu_pct,% of one core,109.77594045019153
+59,2,rofi-rs,idle_cpu_pct,% of one core,0.7467743302621135
+59,2,rofi-rs,search_cpu_pct,% of one core,9.841971661329165
+59,2,rofi-rs,search_cpu_ms,ms CPU,78.392418
+59,2,rofi-rs,launch_ms,ms,19.737308
+59,2,rofi-rs,launch_client_ms,ms,19.178442
+59,3,rofi,first_present_ms,ms,193.621352
+59,3,rofi,catalog_present_ms,ms,310.279352
+59,3,rofi,focus_ms,ms,165.164235
+59,3,rofi,interactive_ms,ms,360.280352
+59,3,rofi,first_input_ms,ms,47.557751
+59,3,rofi,search_ms,ms,30.1229935
+59,3,rofi,clear_ms,ms,35.5319245
+59,3,rofi,key_transport_ms,ms,0.5056975
+59,3,rofi,idle_rss_kib,KiB,32672
+59,3,rofi,idle_pss_kib,KiB,10209
+59,3,rofi,search_rss_kib,KiB,32672
+59,3,rofi,search_pss_kib,KiB,10209
+59,3,rofi,peak_rss_kib,KiB,32672
+59,3,rofi,startup_cpu_ms,ms CPU,174.928035
+59,3,rofi,startup_cpu_pct,% of one core,89.36065039019033
+59,3,rofi,idle_cpu_pct,% of one core,0.15044019226907854
+59,3,rofi,search_cpu_pct,% of one core,24.90554091895731
+59,3,rofi,search_cpu_ms,ms CPU,148.696965
+59,3,rofi,launch_ms,ms,15.837551
+59,3,rofi,launch_client_ms,ms,15.411701
+60,1,rofi-rs,first_present_ms,ms,353.754531
+60,1,rofi-rs,catalog_present_ms,ms,353.754531
+60,1,rofi-rs,focus_ms,ms,334.178511
+60,1,rofi-rs,interactive_ms,ms,403.760531
+60,1,rofi-rs,first_input_ms,ms,46.541612
+60,1,rofi-rs,search_ms,ms,47.0882575
+60,1,rofi-rs,clear_ms,ms,43.9818935
+60,1,rofi-rs,key_transport_ms,ms,0.512385
+60,1,rofi-rs,idle_rss_kib,KiB,51516
+60,1,rofi-rs,idle_pss_kib,KiB,18882
+60,1,rofi-rs,search_rss_kib,KiB,51540
+60,1,rofi-rs,search_pss_kib,KiB,18906
+60,1,rofi-rs,peak_rss_kib,KiB,51632
+60,1,rofi-rs,startup_cpu_ms,ms CPU,394.440213
+60,1,rofi-rs,startup_cpu_pct,% of one core,110.57145237822935
+60,1,rofi-rs,idle_cpu_pct,% of one core,0.7577862889269242
+60,1,rofi-rs,search_cpu_pct,% of one core,9.786239843701129
+60,1,rofi-rs,search_cpu_ms,ms CPU,78.012385
+60,1,rofi-rs,launch_ms,ms,18.200923
+60,1,rofi-rs,launch_client_ms,ms,17.573291
+60,2,rofi,first_present_ms,ms,194.522122
+60,2,rofi,catalog_present_ms,ms,311.193122
+60,2,rofi,focus_ms,ms,167.944256
+60,2,rofi,interactive_ms,ms,361.181122
+60,2,rofi,first_input_ms,ms,46.320685
+60,2,rofi,search_ms,ms,30.654832
+60,2,rofi,clear_ms,ms,28.350662
+60,2,rofi,key_transport_ms,ms,0.4507475
+60,2,rofi,idle_rss_kib,KiB,32808
+60,2,rofi,idle_pss_kib,KiB,10265
+60,2,rofi,search_rss_kib,KiB,32808
+60,2,rofi,search_pss_kib,KiB,10283
+60,2,rofi,peak_rss_kib,KiB,32808
+60,2,rofi,startup_cpu_ms,ms CPU,177.771298
+60,2,rofi,startup_cpu_pct,% of one core,90.21760686180252
+60,2,rofi,idle_cpu_pct,% of one core,0.14415753997917036
+60,2,rofi,search_cpu_pct,% of one core,24.832204254945474
+60,2,rofi,search_cpu_ms,ms CPU,135.73556
+60,2,rofi,launch_ms,ms,15.480906
+60,2,rofi,launch_client_ms,ms,14.917229
+60,3,native,first_present_ms,ms,221.883931
+60,3,native,catalog_present_ms,ms,221.883931
+60,3,native,focus_ms,ms,198.674405
+60,3,native,interactive_ms,ms,271.882931
+60,3,native,first_input_ms,ms,45.779793
+60,3,native,search_ms,ms,30.643704
+60,3,native,clear_ms,ms,28.384290999999997
+60,3,native,key_transport_ms,ms,0.468952
+60,3,native,idle_rss_kib,KiB,30316
+60,3,native,idle_pss_kib,KiB,8917
+60,3,native,search_rss_kib,KiB,30316
+60,3,native,search_pss_kib,KiB,8917
+60,3,native,peak_rss_kib,KiB,30324
+60,3,native,startup_cpu_ms,ms CPU,164.454532
+60,3,native,startup_cpu_pct,% of one core,72.89743299994068
+60,3,native,idle_cpu_pct,% of one core,0.03200550174106184
+60,3,native,search_cpu_pct,% of one core,9.856119581032228
+60,3,native,search_cpu_ms,ms CPU,52.206579
+60,3,native,launch_ms,ms,16.387299
+60,3,native,launch_client_ms,ms,15.779559

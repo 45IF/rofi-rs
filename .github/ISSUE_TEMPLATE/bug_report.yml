@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a reproducible launcher or compatibility problem
+body:
+  - type: input
+    id: version
+    attributes:
+      label: rofi-rs version or commit
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: Backend
+      options: [GTK, Native Wayland, Auto, Unknown]
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Distribution, compositor and version, plus scale, locale or input method if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction and outcome
+      description: Include the command, expected behavior, actual behavior, and sanitized logs or a synthetic fixture.
+    validations:
+      required: true

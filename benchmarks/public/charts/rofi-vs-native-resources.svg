@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="565" viewBox="0 0 930 565" role="img" aria-labelledby="title desc">
+<title id="title">Resources</title><desc id="desc">Box spans P25–P75. Whiskers span P05–P95. Each row has its own scale.</desc>
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<g font-family="system-ui, sans-serif" fill="#1d2633">
+<text x="22" y="32" font-size="22" font-weight="700">Resources</text>
+<text x="22" y="55" font-size="13" >Box spans P25–P75. Whiskers span P05–P95. Each row has its own scale.</text>
+<rect x="25" y="71" width="14" height="11" fill="#566ca0"/>
+<text x="46" y="81" font-size="12" >System Rofi</text>
+<rect x="265" y="71" width="14" height="11" fill="#16816b"/>
+<text x="286" y="81" font-size="12" >Native Wayland rofi-rs</text>
+<text x="22" y="133" font-size="13" font-weight="600">Idle RSS</text>
+<line x1="322.00" y1="103.00" x2="322.00" y2="153.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="322.0" y="170" font-size="11" text-anchor="middle">0</text>
+<line x1="458.00" y1="103.00" x2="458.00" y2="153.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="458.0" y="170" font-size="11" text-anchor="middle">9,202.0</text>
+<line x1="594.00" y1="103.00" x2="594.00" y2="153.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="594.0" y="170" font-size="11" text-anchor="middle">18,404.1</text>
+<line x1="730.00" y1="103.00" x2="730.00" y2="153.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="730.0" y="170" font-size="11" text-anchor="middle">27,606.1</text>
+<line x1="866.00" y1="103.00" x2="866.00" y2="153.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="866.0" y="170" font-size="11" text-anchor="middle">36,808.1</text>
+<text x="910" y="170" font-size="11" text-anchor="end">KiB</text>
+<line x1="804.09" y1="118.00" x2="807.71" y2="118.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="804.09" y1="114.00" x2="804.09" y2="122.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="807.71" y1="114.00" x2="807.71" y2="122.00" stroke="#566ca0" stroke-width="2"/>
+<rect x="805.52" y="111" width="1.71" height="14" fill="#566ca0" fill-opacity=".35" stroke="#566ca0"/>
+<line x1="806.38" y1="109.00" x2="806.38" y2="127.00" stroke="#566ca0" stroke-width="3"/>
+<line x1="766.68" y1="142.00" x2="772.00" y2="142.00" stroke="#16816b" stroke-width="2"/>
+<line x1="766.68" y1="138.00" x2="766.68" y2="146.00" stroke="#16816b" stroke-width="2"/>
+<line x1="772.00" y1="138.00" x2="772.00" y2="146.00" stroke="#16816b" stroke-width="2"/>
+<rect x="767.94" y="135" width="2.14" height="14" fill="#16816b" fill-opacity=".35" stroke="#16816b"/>
+<line x1="768.75" y1="133.00" x2="768.75" y2="151.00" stroke="#16816b" stroke-width="3"/>
+<text x="22" y="226" font-size="13" font-weight="600">Idle PSS</text>
+<line x1="322.00" y1="196.00" x2="322.00" y2="246.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="322.0" y="263" font-size="11" text-anchor="middle">0</text>
+<line x1="458.00" y1="196.00" x2="458.00" y2="246.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="458.0" y="263" font-size="11" text-anchor="middle">2,874.3</text>
+<line x1="594.00" y1="196.00" x2="594.00" y2="246.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="594.0" y="263" font-size="11" text-anchor="middle">5,748.5</text>
+<line x1="730.00" y1="196.00" x2="730.00" y2="246.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="730.0" y="263" font-size="11" text-anchor="middle">8,622.8</text>
+<line x1="866.00" y1="196.00" x2="866.00" y2="246.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="866.0" y="263" font-size="11" text-anchor="middle">11,497.1</text>
+<text x="910" y="263" font-size="11" text-anchor="end">KiB</text>
+<line x1="804.19" y1="211.00" x2="807.71" y2="211.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="804.19" y1="207.00" x2="804.19" y2="215.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="807.71" y1="207.00" x2="807.71" y2="215.00" stroke="#566ca0" stroke-width="2"/>
+<rect x="805.30" y="204" width="1.86" height="14" fill="#566ca0" fill-opacity=".35" stroke="#566ca0"/>
+<line x1="806.33" y1="202.00" x2="806.33" y2="220.00" stroke="#566ca0" stroke-width="3"/>
+<line x1="737.62" y1="235.00" x2="745.16" y2="235.00" stroke="#16816b" stroke-width="2"/>
+<line x1="737.62" y1="231.00" x2="737.62" y2="239.00" stroke="#16816b" stroke-width="2"/>
+<line x1="745.16" y1="231.00" x2="745.16" y2="239.00" stroke="#16816b" stroke-width="2"/>
+<rect x="739.28" y="228" width="3.92" height="14" fill="#16816b" fill-opacity=".35" stroke="#16816b"/>
+<line x1="740.87" y1="226.00" x2="740.87" y2="244.00" stroke="#16816b" stroke-width="3"/>
+<text x="22" y="319" font-size="13" font-weight="600">Startup through search high-water RSS</text>
+<line x1="322.00" y1="289.00" x2="322.00" y2="339.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="322.0" y="356" font-size="11" text-anchor="middle">0</text>
+<line x1="458.00" y1="289.00" x2="458.00" y2="339.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="458.0" y="356" font-size="11" text-anchor="middle">9,231.2</text>
+<line x1="594.00" y1="289.00" x2="594.00" y2="339.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="594.0" y="356" font-size="11" text-anchor="middle">18,462.4</text>
+<line x1="730.00" y1="289.00" x2="730.00" y2="339.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="730.0" y="356" font-size="11" text-anchor="middle">27,693.6</text>
+<line x1="866.00" y1="289.00" x2="866.00" y2="339.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="866.0" y="356" font-size="11" text-anchor="middle">36,924.8</text>
+<text x="910" y="356" font-size="11" text-anchor="end">KiB</text>
+<line x1="803.04" y1="304.00" x2="807.71" y2="304.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="803.04" y1="300.00" x2="803.04" y2="308.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="807.71" y1="300.00" x2="807.71" y2="308.00" stroke="#566ca0" stroke-width="2"/>
+<rect x="804.14" y="297" width="1.86" height="14" fill="#566ca0" fill-opacity=".35" stroke="#566ca0"/>
+<line x1="804.99" y1="295.00" x2="804.99" y2="313.00" stroke="#566ca0" stroke-width="3"/>
+<line x1="765.28" y1="328.00" x2="770.58" y2="328.00" stroke="#16816b" stroke-width="2"/>
+<line x1="765.28" y1="324.00" x2="765.28" y2="332.00" stroke="#16816b" stroke-width="2"/>
+<line x1="770.58" y1="324.00" x2="770.58" y2="332.00" stroke="#16816b" stroke-width="2"/>
+<rect x="766.62" y="321" width="2.27" height="14" fill="#16816b" fill-opacity=".35" stroke="#16816b"/>
+<line x1="767.75" y1="319.00" x2="767.75" y2="337.00" stroke="#16816b" stroke-width="3"/>
+<text x="22" y="412" font-size="13" font-weight="600">CPU through first presentation callback</text>
+<line x1="322.00" y1="382.00" x2="322.00" y2="432.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="322.0" y="449" font-size="11" text-anchor="middle">0</text>
+<line x1="458.00" y1="382.00" x2="458.00" y2="432.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="458.0" y="449" font-size="11" text-anchor="middle">52.809</text>
+<line x1="594.00" y1="382.00" x2="594.00" y2="432.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="594.0" y="449" font-size="11" text-anchor="middle">105.619</text>
+<line x1="730.00" y1="382.00" x2="730.00" y2="432.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="730.0" y="449" font-size="11" text-anchor="middle">158.428</text>
+<line x1="866.00" y1="382.00" x2="866.00" y2="432.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="866.0" y="449" font-size="11" text-anchor="middle">211.238</text>
+<text x="910" y="449" font-size="11" text-anchor="end">ms CPU</text>
+<line x1="547.18" y1="397.00" x2="807.71" y2="397.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="547.18" y1="393.00" x2="547.18" y2="401.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="807.71" y1="393.00" x2="807.71" y2="401.00" stroke="#566ca0" stroke-width="2"/>
+<rect x="759.54" y="390" width="28.22" height="14" fill="#566ca0" fill-opacity=".35" stroke="#566ca0"/>
+<line x1="774.75" y1="388.00" x2="774.75" y2="406.00" stroke="#566ca0" stroke-width="3"/>
+<line x1="676.10" y1="421.00" x2="764.11" y2="421.00" stroke="#16816b" stroke-width="2"/>
+<line x1="676.10" y1="417.00" x2="676.10" y2="425.00" stroke="#16816b" stroke-width="2"/>
+<line x1="764.11" y1="417.00" x2="764.11" y2="425.00" stroke="#16816b" stroke-width="2"/>
+<rect x="736.56" y="414" width="13.64" height="14" fill="#16816b" fill-opacity=".35" stroke="#16816b"/>
+<line x1="743.17" y1="412.00" x2="743.17" y2="430.00" stroke="#16816b" stroke-width="3"/>
+<text x="22" y="505" font-size="13" font-weight="600">CPU for the fixed search sequence</text>
+<line x1="322.00" y1="475.00" x2="322.00" y2="525.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="322.0" y="542" font-size="11" text-anchor="middle">0</text>
+<line x1="458.00" y1="475.00" x2="458.00" y2="525.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="458.0" y="542" font-size="11" text-anchor="middle">41.708</text>
+<line x1="594.00" y1="475.00" x2="594.00" y2="525.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="594.0" y="542" font-size="11" text-anchor="middle">83.415</text>
+<line x1="730.00" y1="475.00" x2="730.00" y2="525.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="730.0" y="542" font-size="11" text-anchor="middle">125.123</text>
+<line x1="866.00" y1="475.00" x2="866.00" y2="525.00" stroke="#d9dfe9" stroke-width="1"/>
+<text x="866.0" y="542" font-size="11" text-anchor="middle">166.830</text>
+<text x="910" y="542" font-size="11" text-anchor="end">ms CPU</text>
+<line x1="648.29" y1="490.00" x2="807.71" y2="490.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="648.29" y1="486.00" x2="648.29" y2="494.00" stroke="#566ca0" stroke-width="2"/>
+<line x1="807.71" y1="486.00" x2="807.71" y2="494.00" stroke="#566ca0" stroke-width="2"/>
+<rect x="742.09" y="483" width="35.80" height="14" fill="#566ca0" fill-opacity=".35" stroke="#566ca0"/>
+<line x1="750.48" y1="481.00" x2="750.48" y2="499.00" stroke="#566ca0" stroke-width="3"/>
+<line x1="445.30" y1="514.00" x2="477.07" y2="514.00" stroke="#16816b" stroke-width="2"/>
+<line x1="445.30" y1="510.00" x2="445.30" y2="518.00" stroke="#16816b" stroke-width="2"/>
+<line x1="477.07" y1="510.00" x2="477.07" y2="518.00" stroke="#16816b" stroke-width="2"/>
+<rect x="454.98" y="507" width="9.53" height="14" fill="#16816b" fill-opacity=".35" stroke="#16816b"/>
+<line x1="458.69" y1="505.00" x2="458.69" y2="523.00" stroke="#16816b" stroke-width="3"/>
+</g></svg>

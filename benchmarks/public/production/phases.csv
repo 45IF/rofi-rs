@@ -1,0 +1,847 @@
+iteration,implementation,group,metric,wall_ms,process_cpu_ms,thread_cpu_ms
+1,rofi,startup,Wayland socket connection,0.151314,0.153194,
+1,rofi,startup,Wayland role to configure acknowledgement,5.8249,5.189393,
+1,rofi,startup,Spawn to first loader constructor,27.913314,,
+1,rofi,startup,Spawn to first_frame submission,160.94701,,
+1,rofi,startup,first_frame submission to presentation,21.420342,,
+1,rofi,startup,Spawn to catalog_frame submission,284.976981,,
+1,rofi,startup,catalog_frame submission to presentation,30.721371,,
+1,rofi,first input,Wayland key delivery to submission,22.464969,,
+1,rofi,first input,Submission to presentation,24.33477,,
+1,rofi,subsequent search,Wayland key delivery to submission,6.978423,,
+1,rofi,subsequent search,Submission to presentation,16.395792,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.069555,,
+1,rofi,subsequent clear,Submission to presentation,37.593945,,
+1,rofi,subsequent search,Wayland key delivery to submission,6.040265,,
+1,rofi,subsequent search,Submission to presentation,23.861052,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.400107,,
+1,rofi,subsequent clear,Submission to presentation,18.400587,,
+1,rofi,subsequent search,Wayland key delivery to submission,6.180025,,
+1,rofi,subsequent search,Submission to presentation,23.805983,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.275597,,
+1,rofi,subsequent clear,Submission to presentation,18.291227,,
+1,rofi,subsequent search,Wayland key delivery to submission,5.941819,,
+1,rofi,subsequent search,Submission to presentation,23.777684,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.361951,,
+1,rofi,subsequent clear,Submission to presentation,18.176641,,
+1,rofi,subsequent search,Wayland key delivery to submission,6.239402,,
+1,rofi,subsequent search,Submission to presentation,23.72563,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.20489,,
+1,rofi,subsequent clear,Submission to presentation,18.672222,,
+1,rofi,subsequent search,Wayland key delivery to submission,6.054945,,
+1,rofi,subsequent search,Submission to presentation,24.415662,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.17488,,
+1,rofi,subsequent clear,Submission to presentation,18.670898,,
+1,rofi,subsequent search,Wayland key delivery to submission,6.132656,,
+1,rofi,subsequent search,Submission to presentation,24.228069,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.361876,,
+1,rofi,subsequent clear,Submission to presentation,18.275468,,
+1,rofi,subsequent search,Wayland key delivery to submission,5.94521,,
+1,rofi,subsequent search,Submission to presentation,24.016634,,
+1,rofi,subsequent clear,Wayland key delivery to submission,9.366599,,
+1,rofi,subsequent clear,Submission to presentation,18.186149,,
+1,rofi-rs,startup,CLI dispatch,0.122757,0.098767,0.097522
+1,rofi-rs,startup,Exec and GTK binary loader,126.145704,123.581033,123.582473
+1,rofi-rs,startup,Read XDG catalog settings,0.034861,0.034931,0.034905
+1,rofi-rs,startup,GTK initialization,36.455008,53.159663,21.247862
+1,rofi-rs,startup,Wayland socket connection,0.123289,0.585739,
+1,rofi-rs,startup,Layer-shell discovery,6.164383,11.447194,5.770264
+1,rofi-rs,startup,Theme and GTK widget setup,5.921514,5.820536,5.821234
+1,rofi-rs,startup,Read and build stylesheet,0.087635,0.088084,0.0891
+1,rofi-rs,startup,Parse stylesheet,0.556872,0.537766,0.540318
+1,rofi-rs,startup,Read launch history,0.071762,0.070255,0.067108
+1,rofi-rs,startup,Desktop discovery and parsing,18.810215,46.413716,18.477151
+1,rofi-rs,startup,Catalog collation and sorting,0.779854,1.749016,0.759891
+1,rofi-rs,startup,Prepare index and release input fields,2.109533,4.247142,2.089424
+1,rofi-rs,startup,Time UI waits for catalog publication,0.030089,0.026508,0.022662
+1,rofi-rs,startup,GTK window realization,0.61882,0.621075,0.624955
+1,rofi-rs,startup,Preferred-size and font measurement,31.385843,28.421314,23.55995
+1,rofi-rs,startup,Synchronous GTK present call,5.109764,4.369432,3.648818
+1,rofi-rs,startup,Wayland role to configure acknowledgement,2.582278,2.017412,
+1,rofi-rs,startup,Spawn to first loader constructor,3.862684,,
+1,rofi-rs,startup,Spawn to first_frame submission,329.064456,,
+1,rofi-rs,startup,first_frame submission to presentation,28.685476,,
+1,rofi-rs,startup,Spawn to catalog_frame submission,329.064456,,
+1,rofi-rs,startup,catalog_frame submission to presentation,28.685476,,
+1,rofi-rs,startup operations,file-icon,0.3402,0.323184,0.324734
+1,rofi-rs,startup operations,file-icon,0.090358,0.090381,0.090669
+1,rofi-rs,startup operations,file-icon,0.070671,0.070846,0.071233
+1,rofi-rs,startup operations,file-icon,0.067299,0.067379,0.067667
+1,rofi-rs,startup operations,file-icon,0.085899,0.083458,0.082793
+1,rofi-rs,startup operations,file-icon,0.097184,0.097534,0.098556
+1,rofi-rs,first input,Wayland key delivery to submission,9.880234,,
+1,rofi-rs,first input,Submission to presentation,22.688249,,
+1,rofi-rs,first input,Wayland key delivery to GTK key signal,0.062027,,
+1,rofi-rs,first input,Entry change to ranking complete,0.051314,0.05097,0.050093
+1,rofi-rs,first input,Ranking complete to widget updates complete,0.148371,0.148331,0.148143
+1,rofi-rs,first input,Widget updates complete to gtk-update,8.68702,0.146954,0.148055
+1,rofi-rs,first input,Widget updates complete to gtk-layout,8.870311,0.329643,0.330358
+1,rofi-rs,first input,Widget updates complete to frame-callback-request,9.376417,0.84304,
+1,rofi-rs,first input,Widget updates complete to submission,9.449251,0.916094,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,4.592808,,
+1,rofi-rs,subsequent search,Submission to presentation,15.579817,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.051616,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.098807,0.094764,0.09456
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.110547,0.11052,0.110239
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,3.583922,0.07989,0.080375
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,3.727017,0.223193,0.223842
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,4.1146,0.612083,
+1,rofi-rs,subsequent search,Widget updates complete to submission,4.186628,0.684178,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,16.054431,,
+1,rofi-rs,subsequent clear,Submission to presentation,15.200716,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.048689,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.004846,0.004422,0.003971
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.079857,0.079985,0.080034
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,14.915085,0.087849,0.089259
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.150615,0.322632,0.325574
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,15.656522,0.853469,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,15.786212,0.976882,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,2.761249,,
+1,rofi-rs,subsequent search,Submission to presentation,29.725183,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.054745,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.072177,0.071896,0.071626
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.182191,0.182188,0.182047
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,1.640808,0.111568,0.11251
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,1.805147,0.275654,0.276271
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.215745,0.696357,
+1,rofi-rs,subsequent search,Widget updates complete to submission,2.307981,0.788593,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,1.464765,,
+1,rofi-rs,subsequent clear,Submission to presentation,29.775766,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.062246,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.005194,0.00468,0.004032
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.180793,0.173993,0.174073
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.207351,0.06401,0.064204
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,0.380947,0.237583,0.237955
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,0.92143,0.794281,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,1.046222,0.919127,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,17.442061,,
+1,rofi-rs,subsequent search,Submission to presentation,14.670425,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.051578,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.089519,0.089131,0.088478
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.223175,0.223223,0.223148
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,16.177953,0.115597,0.116839
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,16.410799,0.339729,0.340863
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,16.773641,0.71334,
+1,rofi-rs,subsequent search,Widget updates complete to submission,16.906342,0.846052,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,16.784006,,
+1,rofi-rs,subsequent clear,Submission to presentation,14.566485,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.05266,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.005407,0.004953,0.004404
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.095333,0.09556,0.095686
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.685649,0.077281,0.078163
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.855963,0.247466,0.248779
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.35388,0.773631,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,16.488052,0.901271,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,3.125748,,
+1,rofi-rs,subsequent search,Submission to presentation,29.271662,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.050641,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.071165,0.070816,0.070351
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.100436,0.100366,0.100166
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,2.126202,0.148509,0.149804
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,2.296184,0.317807,0.318688
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.649546,0.680639,
+1,rofi-rs,subsequent search,Widget updates complete to submission,2.761687,0.792849,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,2.075557,,
+1,rofi-rs,subsequent clear,Submission to presentation,29.325329,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.043306,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.005646,0.005123,0.004418
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.139449,0.139615,0.139705
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.882158,0.123616,0.124222
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,1.045549,0.28684,0.287595
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,1.624362,0.895582,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,1.704791,0.976049,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,17.415346,,
+1,rofi-rs,subsequent search,Submission to presentation,14.791684,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.073149,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.08317,0.082828,0.082277
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.200196,0.200185,0.200074
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,16.202928,0.154174,0.155625
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,16.382716,0.333495,0.334557
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,16.747721,0.708902,
+1,rofi-rs,subsequent search,Widget updates complete to submission,16.848682,0.809903,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,16.97515,,
+1,rofi-rs,subsequent clear,Submission to presentation,14.214958,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.057801,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.005197,0.004845,0.004102
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.185946,0.180141,0.180224
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.470412,0.111885,0.1135
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.695395,0.336467,0.337821
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.504051,1.200013,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,16.577227,1.273256,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,3.598671,,
+1,rofi-rs,subsequent search,Submission to presentation,28.825825,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.056535,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.079266,0.078974,0.078437
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.177353,0.177365,0.177185
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,2.287577,0.141881,0.142966
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,2.487206,0.341366,0.342013
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.936589,0.793471,
+1,rofi-rs,subsequent search,Widget updates complete to submission,3.079515,0.91513,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,2.288047,,
+1,rofi-rs,subsequent clear,Submission to presentation,29.138233,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.071739,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.005294,0.004917,0.004272
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.186457,0.186728,0.187006
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.852782,0.163635,0.163862
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,1.013523,0.324328,0.324607
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,1.743574,1.050824,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,1.841024,1.14834,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,1.206154,,
+1,rofi-rs,subsequent search,Submission to presentation,31.245969,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.052458,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.06761,0.067268,0.066885
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.129378,0.129431,0.129362
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,0.111042,0.107567,0.10775
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,0.25391,0.250562,0.250957
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,0.637986,0.644733,
+1,rofi-rs,subsequent search,Widget updates complete to submission,0.79727,0.80405,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,17.101515,,
+1,rofi-rs,subsequent clear,Submission to presentation,14.602929,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.036639,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.006013,0.00555,0.00463
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.091447,0.091532,0.091606
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.805579,0.148146,0.166021
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.976578,0.313916,0.31445
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.731378,1.103449,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,16.811035,1.183141,
+1,rofi-rs,subsequent search,Wayland key delivery to submission,2.63286,,
+1,rofi-rs,subsequent search,Submission to presentation,29.431922,,
+1,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.065716,,
+1,rofi-rs,subsequent search,Entry change to ranking complete,0.068064,0.067716,0.067163
+1,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.099412,0.099429,0.099294
+1,rofi-rs,subsequent search,Widget updates complete to gtk-update,1.582944,0.183518,0.184029
+1,rofi-rs,subsequent search,Widget updates complete to gtk-layout,1.74308,0.343583,0.344087
+1,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.110119,0.718419,
+1,rofi-rs,subsequent search,Widget updates complete to submission,2.200333,0.808712,
+1,rofi-rs,subsequent clear,Wayland key delivery to submission,2.003848,,
+1,rofi-rs,subsequent clear,Submission to presentation,29.245209,,
+1,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.054644,,
+1,rofi-rs,subsequent clear,Entry change to ranking complete,0.004611,0.00422,0.003633
+1,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.146801,0.141963,0.142058
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.576264,0.063125,0.063774
+1,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,0.740945,0.227729,0.228317
+1,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,1.57385,1.111454,
+1,rofi-rs,subsequent clear,Widget updates complete to submission,1.644531,1.182221,
+1,native,startup,Wayland socket connection,0.030173,0.030124,
+1,native,startup,Read launch history,0.050128,0.050272,0.0505
+1,native,startup,Desktop discovery and parsing,3.211746,3.195203,3.195192
+1,native,startup,Catalog collation and sorting,0.155318,0.155022,0.154579
+1,native,startup,Prepare index and release input fields,0.254167,0.254123,0.254192
+1,native,startup,Native connect and XKB context,0.074207,0.073968,0.073612
+1,native,startup,Native locale compose table,1.758986,1.75038,1.751271
+1,native,startup,Native registry round trip,0.187332,0.078095,0.07724
+1,native,startup,Native layer role requests and flush,0.008773,0.008705,0.008609
+1,native,startup,Native XDG settings,0.028117,0.028136,0.028127
+1,native,startup,Native complete catalog,3.874298,3.857727,3.8577
+1,native,startup,Native first ranking,0.002909,0.002927,0.002928
+1,native,startup,Native renderer and font description,0.014156,0.014172,0.014219
+1,native,startup,Native role to handled configure (overlaps catalog),3.947041,3.930697,3.930788
+1,native,startup,Native configure to first draw,0.054045,0.050719,0.050889
+1,native,startup,Native first paint,30.784183,22.58132,8.273779
+1,native,startup,Native Pango layout and first prompt,14.959583,14.710317,4.990571
+1,native,startup,Native draw end to commit request,0.004195,0.00376,0.003134
+1,native,startup,Wayland role to configure acknowledgement,34.798347,26.575293,
+1,native,startup,Spawn to first loader constructor,4.88482,,
+1,native,startup,Spawn to first_frame submission,44.255942,,
+1,native,startup,first_frame submission to presentation,21.574178,,
+1,native,startup,Spawn to catalog_frame submission,44.255942,,
+1,native,startup,catalog_frame submission to presentation,21.574178,,
+1,native,startup operations,native-icon,14.925593,6.97011,2.385927
+1,native,first input,Wayland key delivery to submission,4.154201,,
+1,native,first input,Submission to presentation,27.735151,,
+1,native,subsequent search,Wayland key delivery to submission,0.639923,,
+1,native,subsequent search,Submission to presentation,8.375749,,
+1,native,subsequent clear,Wayland key delivery to submission,0.699734,,
+1,native,subsequent clear,Submission to presentation,31.061182,,
+1,native,subsequent search,Wayland key delivery to submission,0.68277,,
+1,native,subsequent search,Submission to presentation,31.975367,,
+1,native,subsequent clear,Wayland key delivery to submission,0.804246,,
+1,native,subsequent clear,Submission to presentation,31.210706,,
+1,native,subsequent search,Wayland key delivery to submission,0.674489,,
+1,native,subsequent search,Submission to presentation,31.712301,,
+1,native,subsequent clear,Wayland key delivery to submission,0.915137,,
+1,native,subsequent clear,Submission to presentation,30.890509,,
+1,native,subsequent search,Wayland key delivery to submission,0.859779,,
+1,native,subsequent search,Submission to presentation,31.679977,,
+1,native,subsequent clear,Wayland key delivery to submission,1.224391,,
+1,native,subsequent clear,Submission to presentation,30.288131,,
+1,native,subsequent search,Wayland key delivery to submission,0.748316,,
+1,native,subsequent search,Submission to presentation,31.920605,,
+1,native,subsequent clear,Wayland key delivery to submission,0.815759,,
+1,native,subsequent clear,Submission to presentation,31.075166,,
+1,native,subsequent search,Wayland key delivery to submission,0.750855,,
+1,native,subsequent search,Submission to presentation,31.645194,,
+1,native,subsequent clear,Wayland key delivery to submission,0.940704,,
+1,native,subsequent clear,Submission to presentation,30.347478,,
+1,native,subsequent search,Wayland key delivery to submission,0.80999,,
+1,native,subsequent search,Submission to presentation,31.541813,,
+1,native,subsequent clear,Wayland key delivery to submission,0.743746,,
+1,native,subsequent clear,Submission to presentation,30.791837,,
+1,native,subsequent search,Wayland key delivery to submission,0.694872,,
+1,native,subsequent search,Submission to presentation,31.652499,,
+1,native,subsequent clear,Wayland key delivery to submission,0.845335,,
+1,native,subsequent clear,Submission to presentation,30.926988,,
+2,rofi-rs,startup,CLI dispatch,0.042542,0.042396,0.041867
+2,rofi-rs,startup,Exec and GTK binary loader,29.789512,29.074952,29.076625
+2,rofi-rs,startup,Read XDG catalog settings,0.022876,0.023108,0.02358
+2,rofi-rs,startup,GTK initialization,10.114874,13.926158,5.892588
+2,rofi-rs,startup,Wayland socket connection,0.06851,0.070668,
+2,rofi-rs,startup,Layer-shell discovery,1.32944,2.178111,1.184063
+2,rofi-rs,startup,Theme and GTK widget setup,1.32816,1.301728,1.301914
+2,rofi-rs,startup,Read and build stylesheet,0.04488,0.044946,0.044986
+2,rofi-rs,startup,Parse stylesheet,0.121018,0.121147,0.121389
+2,rofi-rs,startup,Read launch history,0.01618,0.015933,0.015294
+2,rofi-rs,startup,Desktop discovery and parsing,3.527849,7.9168,3.499416
+2,rofi-rs,startup,Catalog collation and sorting,0.14678,0.146236,0.146509
+2,rofi-rs,startup,Prepare index and release input fields,0.640214,1.623351,0.630376
+2,rofi-rs,startup,Time UI waits for catalog publication,0.007009,0.006246,0.005209
+2,rofi-rs,startup,GTK window realization,0.122541,0.122822,0.122926
+2,rofi-rs,startup,Preferred-size and font measurement,8.550402,8.458726,6.996901
+2,rofi-rs,startup,Synchronous GTK present call,1.338873,0.953487,0.788165
+2,rofi-rs,startup,Wayland role to configure acknowledgement,0.734067,0.463864,
+2,rofi-rs,startup,Spawn to first loader constructor,1.717068,,
+2,rofi-rs,startup,Spawn to first_frame submission,76.333543,,
+2,rofi-rs,startup,first_frame submission to presentation,20.254056,,
+2,rofi-rs,startup,Spawn to catalog_frame submission,76.333543,,
+2,rofi-rs,startup,catalog_frame submission to presentation,20.254056,,
+2,rofi-rs,startup operations,file-icon,0.085018,0.085184,0.085538
+2,rofi-rs,startup operations,file-icon,0.020954,0.021036,0.021195
+2,rofi-rs,startup operations,file-icon,0.015034,0.015101,0.015247
+2,rofi-rs,startup operations,file-icon,0.014053,0.014103,0.014252
+2,rofi-rs,startup operations,file-icon,0.013335,0.01338,0.013501
+2,rofi-rs,startup operations,file-icon,0.013257,0.013312,0.013441
+2,rofi-rs,first input,Wayland key delivery to submission,13.708796,,
+2,rofi-rs,first input,Submission to presentation,18.314556,,
+2,rofi-rs,first input,Wayland key delivery to GTK key signal,0.079587,,
+2,rofi-rs,first input,Entry change to ranking complete,0.115008,0.114646,0.11416
+2,rofi-rs,first input,Ranking complete to widget updates complete,0.198474,0.1989,0.19896
+2,rofi-rs,first input,Widget updates complete to gtk-update,12.246653,0.204666,0.205618
+2,rofi-rs,first input,Widget updates complete to gtk-layout,12.450519,0.407983,0.408351
+2,rofi-rs,first input,Widget updates complete to frame-callback-request,12.99605,0.96349,
+2,rofi-rs,first input,Widget updates complete to submission,13.072359,1.039845,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,14.457882,,
+2,rofi-rs,subsequent search,Submission to presentation,31.779801,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.037116,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.064823,0.064561,0.064314
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.116748,0.110788,0.110967
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,13.500919,0.164338,0.16505
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,13.655261,0.318816,0.319474
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,14.01059,0.646977,
+2,rofi-rs,subsequent search,Widget updates complete to submission,14.104601,0.741076,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,16.24159,,
+2,rofi-rs,subsequent clear,Submission to presentation,14.772854,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.053952,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.005974,0.005586,0.004459
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.087227,0.087333,0.087411
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,14.994468,0.087043,0.088241
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.167272,0.25938,0.260461
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,15.84243,0.968402,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,15.946463,1.072367,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,2.637211,,
+2,rofi-rs,subsequent search,Submission to presentation,29.818314,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.050283,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.058879,0.058584,0.057463
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.115203,0.115183,0.114964
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,1.567478,0.129667,0.130943
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,1.761607,0.306775,0.308204
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.196389,0.752449,
+2,rofi-rs,subsequent search,Widget updates complete to submission,2.272879,0.829009,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,1.387456,,
+2,rofi-rs,subsequent clear,Submission to presentation,29.712752,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.054084,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.005483,0.00513,0.004455
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.093713,0.093791,0.093939
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.091264,0.091323,0.091643
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,0.241482,0.24199,0.242371
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,0.953296,0.936015,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,1.047106,1.029873,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,17.000046,,
+2,rofi-rs,subsequent search,Submission to presentation,32.076335,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.029226,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.080456,0.080205,0.079579
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.125975,0.125886,0.125641
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,15.989664,0.113791,0.11499
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,16.179827,0.303043,0.304089
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,16.497436,0.629088,
+2,rofi-rs,subsequent search,Widget updates complete to submission,16.610666,0.742317,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,16.642204,,
+2,rofi-rs,subsequent clear,Submission to presentation,14.747682,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.06577,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.006528,0.006058,0.004943
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.17939,0.179495,0.179566
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,14.95657,0.128149,0.130245
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.208421,0.378421,0.379333
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.01945,1.172131,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,16.182097,1.334883,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,3.37963,,
+2,rofi-rs,subsequent search,Submission to presentation,29.241086,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.064167,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.064178,0.063816,0.063027
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.114387,0.114402,0.1142
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,2.263118,0.118965,0.12093
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,2.456955,0.31149,0.312372
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.875284,0.739278,
+2,rofi-rs,subsequent search,Widget updates complete to submission,2.961108,0.825166,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,2.187601,,
+2,rofi-rs,subsequent clear,Submission to presentation,29.258691,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.05941,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.006785,0.006348,0.005343
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.106366,0.106436,0.106548
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.754189,0.080192,0.080947
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,0.928212,0.254267,0.254925
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,1.75228,1.102373,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,1.840962,1.191088,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,0.991276,,
+2,rofi-rs,subsequent search,Submission to presentation,31.728157,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.050383,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.049092,0.048762,0.048282
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.10133,0.101304,0.101149
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,0.101719,0.101756,0.101804
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,0.241636,0.234148,0.234589
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,0.575768,0.579857,
+2,rofi-rs,subsequent search,Widget updates complete to submission,0.655248,0.659332,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,16.719552,,
+2,rofi-rs,subsequent clear,Submission to presentation,15.234501,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.027828,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.005111,0.004784,0.004116
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.07866,0.078702,0.078808
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.708513,0.082186,0.083707
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.967183,0.339822,0.340857
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.403552,0.799913,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,16.477126,0.87356,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,2.951636,,
+2,rofi-rs,subsequent search,Submission to presentation,13.467075,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.033145,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.044833,0.044564,0.044356
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.108139,0.108128,0.107972
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,2.106623,0.077107,0.077902
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,2.222981,0.193179,0.193779
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.526579,0.506246,
+2,rofi-rs,subsequent search,Widget updates complete to submission,2.625453,0.605162,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,2.441438,,
+2,rofi-rs,subsequent clear,Submission to presentation,12.902485,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.045834,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.00507,0.004689,0.004137
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.079261,0.079316,0.079298
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,1.192723,0.059288,0.060386
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,1.336442,0.202924,0.203529
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,2.065034,0.973329,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,2.174242,1.078803,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,5.182282,,
+2,rofi-rs,subsequent search,Submission to presentation,11.192697,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.047444,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.052025,0.051749,0.051495
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.096252,0.096222,0.096107
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,4.287756,0.089532,0.09069
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,4.428817,0.229915,0.230467
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,4.770248,0.577362,
+2,rofi-rs,subsequent search,Widget updates complete to submission,4.856678,0.66387,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,3.960595,,
+2,rofi-rs,subsequent clear,Submission to presentation,27.174655,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.053241,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.034372,0.028622,0.028173
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.105108,0.10509,0.104906
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,2.566539,0.067185,0.06796
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,2.71253,0.212899,0.213437
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,3.537535,1.072956,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,3.625866,1.161375,
+2,rofi-rs,subsequent search,Wayland key delivery to submission,0.905454,,
+2,rofi-rs,subsequent search,Submission to presentation,15.468394,,
+2,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.04572,,
+2,rofi-rs,subsequent search,Entry change to ranking complete,0.051994,0.051724,0.051325
+2,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.097954,0.097926,0.097934
+2,rofi-rs,subsequent search,Widget updates complete to gtk-update,0.09247,0.092507,0.092603
+2,rofi-rs,subsequent search,Widget updates complete to gtk-layout,0.199886,0.200205,0.200476
+2,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,0.507486,0.484953,
+2,rofi-rs,subsequent search,Widget updates complete to submission,0.577813,0.555308,
+2,rofi-rs,subsequent clear,Wayland key delivery to submission,16.995358,,
+2,rofi-rs,subsequent clear,Submission to presentation,14.945727,,
+2,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.066616,,
+2,rofi-rs,subsequent clear,Entry change to ranking complete,0.004836,0.004431,0.003908
+2,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.076242,0.076302,0.076378
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.778883,0.069046,0.070876
+2,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.958345,0.247811,0.248369
+2,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.624324,0.951741,
+2,rofi-rs,subsequent clear,Widget updates complete to submission,16.706026,1.033548,
+2,native,startup,Wayland socket connection,0.052373,0.052327,
+2,native,startup,Read launch history,0.042896,0.043132,0.043444
+2,native,startup,Desktop discovery and parsing,3.353784,3.209731,3.210039
+2,native,startup,Catalog collation and sorting,0.161274,0.160388,0.159892
+2,native,startup,Prepare index and release input fields,0.302117,0.302152,0.302084
+2,native,startup,Native connect and XKB context,0.075628,0.075238,0.074733
+2,native,startup,Native locale compose table,1.868283,1.801648,1.802773
+2,native,startup,Native registry round trip,0.174703,0.113023,0.111814
+2,native,startup,Native layer role requests and flush,0.029908,0.029862,0.029962
+2,native,startup,Native XDG settings,0.011692,0.011808,0.011808
+2,native,startup,Native complete catalog,4.168249,4.023649,4.023517
+2,native,startup,Native first ranking,0.004384,0.004406,0.004445
+2,native,startup,Native renderer and font description,0.029109,0.029134,0.029145
+2,native,startup,Native role to handled configure (overlaps catalog),4.246726,4.102339,4.102307
+2,native,startup,Native configure to first draw,0.027061,0.027072,0.0271
+2,native,startup,Native first paint,29.175095,21.905565,8.845125
+2,native,startup,Native Pango layout and first prompt,13.953308,13.74755,5.341035
+2,native,startup,Native draw end to commit request,0.011049,0.009915,0.008118
+2,native,startup,Wayland role to configure acknowledgement,33.490717,26.075655,
+2,native,startup,Spawn to first loader constructor,5.036419,,
+2,native,startup,Spawn to first_frame submission,44.079466,,
+2,native,startup,first_frame submission to presentation,29.756543,,
+2,native,startup,Spawn to catalog_frame submission,44.079466,,
+2,native,startup,catalog_frame submission to presentation,29.756543,,
+2,native,startup operations,native-icon,14.222552,7.173551,2.529364
+2,native,first input,Wayland key delivery to submission,4.190011,,
+2,native,first input,Submission to presentation,28.333274,,
+2,native,subsequent search,Wayland key delivery to submission,0.657152,,
+2,native,subsequent search,Submission to presentation,8.945268,,
+2,native,subsequent clear,Wayland key delivery to submission,0.675147,,
+2,native,subsequent clear,Submission to presentation,14.997455,,
+2,native,subsequent search,Wayland key delivery to submission,0.646008,,
+2,native,subsequent search,Submission to presentation,15.706004,,
+2,native,subsequent clear,Wayland key delivery to submission,0.67651,,
+2,native,subsequent clear,Submission to presentation,14.962483,,
+2,native,subsequent search,Wayland key delivery to submission,0.693088,,
+2,native,subsequent search,Submission to presentation,15.521624,,
+2,native,subsequent clear,Wayland key delivery to submission,0.643728,,
+2,native,subsequent clear,Submission to presentation,15.182394,,
+2,native,subsequent search,Wayland key delivery to submission,0.631951,,
+2,native,subsequent search,Submission to presentation,15.674725,,
+2,native,subsequent clear,Wayland key delivery to submission,0.666755,,
+2,native,subsequent clear,Submission to presentation,15.212836,,
+2,native,subsequent search,Wayland key delivery to submission,0.724693,,
+2,native,subsequent search,Submission to presentation,15.351152,,
+2,native,subsequent clear,Wayland key delivery to submission,0.658309,,
+2,native,subsequent clear,Submission to presentation,15.164375,,
+2,native,subsequent search,Wayland key delivery to submission,0.607922,,
+2,native,subsequent search,Submission to presentation,15.600792,,
+2,native,subsequent clear,Wayland key delivery to submission,0.718712,,
+2,native,subsequent clear,Submission to presentation,15.067782,,
+2,native,subsequent search,Wayland key delivery to submission,0.918751,,
+2,native,subsequent search,Submission to presentation,15.340641,,
+2,native,subsequent clear,Wayland key delivery to submission,0.714673,,
+2,native,subsequent clear,Submission to presentation,14.77195,,
+2,native,subsequent search,Wayland key delivery to submission,0.860069,,
+2,native,subsequent search,Submission to presentation,15.249882,,
+2,native,subsequent clear,Wayland key delivery to submission,0.762752,,
+2,native,subsequent clear,Submission to presentation,15.010814,,
+2,rofi,startup,Wayland socket connection,0.067901,0.071214,
+2,rofi,startup,Wayland role to configure acknowledgement,1.161927,1.014832,
+2,rofi,startup,Spawn to first loader constructor,7.236633,,
+2,rofi,startup,Spawn to first_frame submission,39.281843,,
+2,rofi,startup,first_frame submission to presentation,19.896891,,
+2,rofi,startup,Spawn to catalog_frame submission,119.287647,,
+2,rofi,startup,catalog_frame submission to presentation,23.228087,,
+2,rofi,first input,Wayland key delivery to submission,6.34893,,
+2,rofi,first input,Submission to presentation,25.714552,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.380743,,
+2,rofi,subsequent search,Submission to presentation,6.269614,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.884663,,
+2,rofi,subsequent clear,Submission to presentation,13.806636,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.410144,,
+2,rofi,subsequent search,Submission to presentation,14.98653,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.771197,,
+2,rofi,subsequent clear,Submission to presentation,13.845845,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.347211,,
+2,rofi,subsequent search,Submission to presentation,15.07316,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.7897,,
+2,rofi,subsequent clear,Submission to presentation,13.875436,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.299147,,
+2,rofi,subsequent search,Submission to presentation,14.883823,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.73522,,
+2,rofi,subsequent clear,Submission to presentation,13.969595,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.443413,,
+2,rofi,subsequent search,Submission to presentation,14.925952,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.831863,,
+2,rofi,subsequent clear,Submission to presentation,13.579831,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.364383,,
+2,rofi,subsequent search,Submission to presentation,14.944967,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.969128,,
+2,rofi,subsequent clear,Submission to presentation,13.723154,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.441224,,
+2,rofi,subsequent search,Submission to presentation,14.730739,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.895713,,
+2,rofi,subsequent clear,Submission to presentation,13.690967,,
+2,rofi,subsequent search,Wayland key delivery to submission,1.320869,,
+2,rofi,subsequent search,Submission to presentation,15.055818,,
+2,rofi,subsequent clear,Wayland key delivery to submission,1.81715,,
+2,rofi,subsequent clear,Submission to presentation,13.703453,,
+3,native,startup,Wayland socket connection,0.063889,0.063853,
+3,native,startup,Read launch history,0.023518,0.02363,0.02383
+3,native,startup,Desktop discovery and parsing,3.309274,3.298329,3.298461
+3,native,startup,Catalog collation and sorting,0.119463,0.119245,0.118929
+3,native,startup,Prepare index and release input fields,0.25629,0.256262,0.256195
+3,native,startup,Native connect and XKB context,0.090554,0.090057,0.089462
+3,native,startup,Native locale compose table,1.643211,1.640742,1.641051
+3,native,startup,Native registry round trip,0.159894,0.059181,0.058877
+3,native,startup,Native layer role requests and flush,0.009018,0.008954,0.008987
+3,native,startup,Native XDG settings,0.007591,0.007603,0.007514
+3,native,startup,Native complete catalog,3.889092,3.878052,3.878023
+3,native,startup,Native first ranking,0.00266,0.002662,0.002672
+3,native,startup,Native renderer and font description,0.011764,0.01176,0.01189
+3,native,startup,Native role to handled configure (overlaps catalog),3.933984,3.923006,3.923025
+3,native,startup,Native configure to first draw,0.049912,0.047479,0.0476
+3,native,startup,Native first paint,31.53418,23.215539,8.415639
+3,native,startup,Native Pango layout and first prompt,15.061875,14.692685,5.189592
+3,native,startup,Native draw end to commit request,0.005116,0.004508,0.003663
+3,native,startup,Wayland role to configure acknowledgement,35.532554,27.199789,
+3,native,startup,Spawn to first loader constructor,6.147714,,
+3,native,startup,Spawn to first_frame submission,46.324225,,
+3,native,startup,first_frame submission to presentation,18.498378,,
+3,native,startup,Spawn to catalog_frame submission,46.324225,,
+3,native,startup,catalog_frame submission to presentation,18.498378,,
+3,native,startup operations,native-icon,15.494202,7.58292,2.29193
+3,native,first input,Wayland key delivery to submission,3.270271,,
+3,native,first input,Submission to presentation,28.834992,,
+3,native,subsequent search,Wayland key delivery to submission,0.547279,,
+3,native,subsequent search,Submission to presentation,24.867041,,
+3,native,subsequent clear,Wayland key delivery to submission,0.843107,,
+3,native,subsequent clear,Submission to presentation,30.673153,,
+3,native,subsequent search,Wayland key delivery to submission,0.604448,,
+3,native,subsequent search,Submission to presentation,32.180681,,
+3,native,subsequent clear,Wayland key delivery to submission,0.724384,,
+3,native,subsequent clear,Submission to presentation,30.705371,,
+3,native,subsequent search,Wayland key delivery to submission,0.589074,,
+3,native,subsequent search,Submission to presentation,32.076243,,
+3,native,subsequent clear,Wayland key delivery to submission,0.756056,,
+3,native,subsequent clear,Submission to presentation,31.237837,,
+3,native,subsequent search,Wayland key delivery to submission,0.85718,,
+3,native,subsequent search,Submission to presentation,31.630016,,
+3,native,subsequent clear,Wayland key delivery to submission,0.696393,,
+3,native,subsequent clear,Submission to presentation,31.04776,,
+3,native,subsequent search,Wayland key delivery to submission,0.609497,,
+3,native,subsequent search,Submission to presentation,31.96201,,
+3,native,subsequent clear,Wayland key delivery to submission,0.623643,,
+3,native,subsequent clear,Submission to presentation,31.387941,,
+3,native,subsequent search,Wayland key delivery to submission,0.608404,,
+3,native,subsequent search,Submission to presentation,31.950402,,
+3,native,subsequent clear,Wayland key delivery to submission,0.699352,,
+3,native,subsequent clear,Submission to presentation,31.312285,,
+3,native,subsequent search,Wayland key delivery to submission,0.611692,,
+3,native,subsequent search,Submission to presentation,31.681626,,
+3,native,subsequent clear,Wayland key delivery to submission,1.087676,,
+3,native,subsequent clear,Submission to presentation,30.16661,,
+3,native,subsequent search,Wayland key delivery to submission,0.641309,,
+3,native,subsequent search,Submission to presentation,31.667398,,
+3,native,subsequent clear,Wayland key delivery to submission,0.703593,,
+3,native,subsequent clear,Submission to presentation,30.813664,,
+3,rofi,startup,Wayland socket connection,0.029855,0.030175,
+3,rofi,startup,Wayland role to configure acknowledgement,1.150543,0.985918,
+3,rofi,startup,Spawn to first loader constructor,5.319195,,
+3,rofi,startup,Spawn to first_frame submission,35.595444,,
+3,rofi,startup,first_frame submission to presentation,21.570891,,
+3,rofi,startup,Spawn to catalog_frame submission,115.342119,,
+3,rofi,startup,catalog_frame submission to presentation,25.166216,,
+3,rofi,first input,Wayland key delivery to submission,6.893167,,
+3,rofi,first input,Submission to presentation,25.270864,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.346849,,
+3,rofi,subsequent search,Submission to presentation,23.026696,,
+3,rofi,subsequent clear,Wayland key delivery to submission,2.130235,,
+3,rofi,subsequent clear,Submission to presentation,29.664538,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.442867,,
+3,rofi,subsequent search,Submission to presentation,30.690024,,
+3,rofi,subsequent clear,Wayland key delivery to submission,1.922153,,
+3,rofi,subsequent clear,Submission to presentation,29.831383,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.765842,,
+3,rofi,subsequent search,Submission to presentation,30.651166,,
+3,rofi,subsequent clear,Wayland key delivery to submission,2.095053,,
+3,rofi,subsequent clear,Submission to presentation,29.11818,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.60668,,
+3,rofi,subsequent search,Submission to presentation,30.576508,,
+3,rofi,subsequent clear,Wayland key delivery to submission,2.011598,,
+3,rofi,subsequent clear,Submission to presentation,29.377297,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.619593,,
+3,rofi,subsequent search,Submission to presentation,30.490053,,
+3,rofi,subsequent clear,Wayland key delivery to submission,2.06008,,
+3,rofi,subsequent clear,Submission to presentation,29.145214,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.442533,,
+3,rofi,subsequent search,Submission to presentation,14.888007,,
+3,rofi,subsequent clear,Wayland key delivery to submission,1.934832,,
+3,rofi,subsequent clear,Submission to presentation,29.709531,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.469407,,
+3,rofi,subsequent search,Submission to presentation,31.376588,,
+3,rofi,subsequent clear,Wayland key delivery to submission,1.974267,,
+3,rofi,subsequent clear,Submission to presentation,29.62399,,
+3,rofi,subsequent search,Wayland key delivery to submission,1.485173,,
+3,rofi,subsequent search,Submission to presentation,31.032823,,
+3,rofi,subsequent clear,Wayland key delivery to submission,2.024225,,
+3,rofi,subsequent clear,Submission to presentation,29.670818,,
+3,rofi-rs,startup,CLI dispatch,0.034756,0.034591,0.03418
+3,rofi-rs,startup,Exec and GTK binary loader,27.038965,26.645272,26.647397
+3,rofi-rs,startup,Read XDG catalog settings,0.016108,0.016018,0.016304
+3,rofi-rs,startup,GTK initialization,8.68493,12.409543,5.113469
+3,rofi-rs,startup,Wayland socket connection,0.040389,0.041057,
+3,rofi-rs,startup,Layer-shell discovery,1.147733,2.051089,1.055834
+3,rofi-rs,startup,Theme and GTK widget setup,1.474539,1.471283,1.471247
+3,rofi-rs,startup,Read and build stylesheet,0.022937,0.022976,0.023116
+3,rofi-rs,startup,Parse stylesheet,0.13016,0.130372,0.13048
+3,rofi-rs,startup,Read launch history,0.016962,0.01664,0.01607
+3,rofi-rs,startup,Desktop discovery and parsing,3.363798,7.300388,3.335418
+3,rofi-rs,startup,Catalog collation and sorting,0.134446,0.132461,0.1314
+3,rofi-rs,startup,Prepare index and release input fields,0.341707,1.334681,0.339768
+3,rofi-rs,startup,Time UI waits for catalog publication,0.005946,0.005228,0.004374
+3,rofi-rs,startup,GTK window realization,0.108229,0.108182,0.108162
+3,rofi-rs,startup,Preferred-size and font measurement,5.989262,5.933586,5.246854
+3,rofi-rs,startup,Synchronous GTK present call,1.477301,1.098633,0.885894
+3,rofi-rs,startup,Wayland role to configure acknowledgement,0.897342,0.645917,
+3,rofi-rs,startup,Spawn to first loader constructor,0.81944,,
+3,rofi-rs,startup,Spawn to first_frame submission,67.701529,,
+3,rofi-rs,startup,first_frame submission to presentation,26.053909,,
+3,rofi-rs,startup,Spawn to catalog_frame submission,67.701529,,
+3,rofi-rs,startup,catalog_frame submission to presentation,26.053909,,
+3,rofi-rs,startup operations,file-icon,0.088293,0.083096,0.083445
+3,rofi-rs,startup operations,file-icon,0.042334,0.042481,0.023131
+3,rofi-rs,startup operations,file-icon,0.017341,0.017505,0.017683
+3,rofi-rs,startup operations,file-icon,0.029651,0.029717,0.029818
+3,rofi-rs,startup operations,file-icon,0.014255,0.01438,0.014552
+3,rofi-rs,startup operations,file-icon,0.013273,0.013293,0.0134
+3,rofi-rs,first input,Wayland key delivery to submission,9.200697,,
+3,rofi-rs,first input,Submission to presentation,23.159991,,
+3,rofi-rs,first input,Wayland key delivery to GTK key signal,0.052676,,
+3,rofi-rs,first input,Entry change to ranking complete,0.059568,0.059183,0.058949
+3,rofi-rs,first input,Ranking complete to widget updates complete,0.147281,0.147204,0.146786
+3,rofi-rs,first input,Widget updates complete to gtk-update,7.312275,0.13093,0.132764
+3,rofi-rs,first input,Widget updates complete to gtk-layout,7.831651,0.636965,0.639684
+3,rofi-rs,first input,Widget updates complete to frame-callback-request,8.623352,1.389739,
+3,rofi-rs,first input,Widget updates complete to submission,8.728369,1.494758,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,4.716949,,
+3,rofi-rs,subsequent search,Submission to presentation,15.234897,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.040098,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.050961,0.050713,0.050397
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.099837,0.099758,0.099639
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,3.656389,0.096002,0.097518
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,3.87915,0.31231,0.313664
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,4.249578,0.696994,
+3,rofi-rs,subsequent search,Widget updates complete to submission,4.343613,0.791042,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,16.467375,,
+3,rofi-rs,subsequent clear,Submission to presentation,14.653842,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.079743,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.005117,0.004802,0.004195
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.147921,0.148008,0.148118
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,14.903772,0.118728,0.120592
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.197702,0.412464,0.41424
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,15.989773,1.236033,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,16.066568,1.312895,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,3.162553,,
+3,rofi-rs,subsequent search,Submission to presentation,29.224773,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.042192,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.088751,0.088383,0.088193
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.248471,0.248507,0.248121
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,1.852898,0.096645,0.097291
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,1.992566,0.235826,0.236345
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.464826,0.713198,
+3,rofi-rs,subsequent search,Widget updates complete to submission,2.637005,0.88539,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,2.047846,,
+3,rofi-rs,subsequent clear,Submission to presentation,29.205836,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.039956,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.005183,0.004837,0.0043
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.087993,0.088025,0.088085
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.639803,0.071372,0.071946
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,0.805745,0.236906,0.237597
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,1.673663,1.139012,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,1.761675,1.227086,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,16.770709,,
+3,rofi-rs,subsequent search,Submission to presentation,15.089554,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.050634,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.088045,0.087777,0.08712
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.214716,0.214638,0.214483
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,15.477467,0.10935,0.110702
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,15.687922,0.319414,0.321267
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,16.099587,0.74643,
+3,rofi-rs,subsequent search,Widget updates complete to submission,16.25137,0.890706,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,17.342044,,
+3,rofi-rs,subsequent clear,Submission to presentation,14.091661,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.032997,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.00525,0.00491,0.004359
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.140671,0.140758,0.140867
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.762179,0.073219,0.072838
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,16.025333,0.333931,0.335522
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.884419,1.196055,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,17.009413,1.321119,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,3.139076,,
+3,rofi-rs,subsequent search,Submission to presentation,28.820061,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.060898,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.116187,0.115828,0.114888
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.213105,0.213017,0.212756
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,1.879533,0.099752,0.100495
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,2.046669,0.266421,0.266825
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.400887,0.629914,
+3,rofi-rs,subsequent search,Widget updates complete to submission,2.497027,0.720308,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,2.010863,,
+3,rofi-rs,subsequent clear,Submission to presentation,29.161745,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.052925,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.005027,0.00473,0.00406
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.13836,0.138379,0.138531
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.852865,0.081841,0.082372
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,1.022958,0.251764,0.252293
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,1.585098,0.833686,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,1.664024,0.908457,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,17.432515,,
+3,rofi-rs,subsequent search,Submission to presentation,14.658904,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.052906,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.087245,0.086997,0.086807
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.202367,0.202332,0.202444
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,16.167154,0.178849,0.17993
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,16.387728,0.398606,0.399511
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,16.793544,0.818232,
+3,rofi-rs,subsequent search,Widget updates complete to submission,16.91,0.934816,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,17.066927,,
+3,rofi-rs,subsequent clear,Submission to presentation,14.026766,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.081534,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.005629,0.005303,0.004515
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.106771,0.106788,0.106903
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.638945,0.083544,0.084764
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.855989,0.299871,0.300451
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.605068,1.115801,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,16.710076,1.220878,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,3.322355,,
+3,rofi-rs,subsequent search,Submission to presentation,28.698456,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.053835,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.071017,0.070675,0.070262
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.134451,0.134399,0.134198
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,2.258899,0.112951,0.11404
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,2.409843,0.263619,0.264283
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,2.790298,0.646242,
+3,rofi-rs,subsequent search,Widget updates complete to submission,2.921419,0.777437,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,2.352215,,
+3,rofi-rs,subsequent clear,Submission to presentation,28.717186,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.055494,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.004558,0.004181,0.003711
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.140522,0.140669,0.14071
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,0.951574,0.086288,0.087043
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,1.146181,0.280786,0.281545
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,1.872305,1.042929,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,1.999745,1.170422,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,16.963837,,
+3,rofi-rs,subsequent search,Submission to presentation,15.048183,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.052531,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.084175,0.083913,0.066239
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.187313,0.187159,0.186924
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,15.841632,0.126898,0.127915
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,15.98738,0.272047,0.27271
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,16.341671,0.635363,
+3,rofi-rs,subsequent search,Widget updates complete to submission,16.451158,0.744855,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,16.493942,,
+3,rofi-rs,subsequent clear,Submission to presentation,31.323309,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.052456,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.005473,0.005018,0.004462
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.148379,0.148449,0.148512
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,15.375081,0.088368,0.08942
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,15.559415,0.272245,0.272877
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,16.057657,0.806746,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,16.136369,0.885696,
+3,rofi-rs,subsequent search,Wayland key delivery to submission,1.420544,,
+3,rofi-rs,subsequent search,Submission to presentation,14.796123,,
+3,rofi-rs,subsequent search,Wayland key delivery to GTK key signal,0.057778,,
+3,rofi-rs,subsequent search,Entry change to ranking complete,0.110348,0.10929,0.109347
+3,rofi-rs,subsequent search,Ranking complete to widget updates complete,0.168248,0.168094,0.166453
+3,rofi-rs,subsequent search,Widget updates complete to gtk-update,0.098725,0.098653,0.098719
+3,rofi-rs,subsequent search,Widget updates complete to gtk-layout,0.291768,0.283046,0.283487
+3,rofi-rs,subsequent search,Widget updates complete to frame-callback-request,0.726846,0.727702,
+3,rofi-rs,subsequent search,Widget updates complete to submission,0.840617,0.841477,
+3,rofi-rs,subsequent clear,Wayland key delivery to submission,17.807933,,
+3,rofi-rs,subsequent clear,Submission to presentation,30.775013,,
+3,rofi-rs,subsequent clear,Wayland key delivery to GTK key signal,0.023116,,
+3,rofi-rs,subsequent clear,Entry change to ranking complete,0.004645,0.004237,0.003782
+3,rofi-rs,subsequent clear,Ranking complete to widget updates complete,0.130284,0.130368,0.1304
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-update,16.311952,0.086839,0.088488
+3,rofi-rs,subsequent clear,Widget updates complete to gtk-layout,16.535655,0.309331,0.309886
+3,rofi-rs,subsequent clear,Widget updates complete to frame-callback-request,17.39401,1.214898,
+3,rofi-rs,subsequent clear,Widget updates complete to submission,17.479319,1.300337,

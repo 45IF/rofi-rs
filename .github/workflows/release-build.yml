@@ -1,0 +1,36 @@
+name: Build experimental source candidate
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-candidate:
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    timeout-minutes: 20
+    env:
+      RUSTUP_TOOLCHAIN: '1.97.1'
+    steps:
+      - name: Install build and packaging dependencies
+        run: |
+          pacman -Syu --noconfirm --needed git rustup python gcc binutils pkgconf tar gzip             gtk4 gtk4-layer-shell glib2 cairo pango gdk-pixbuf2 wayland wayland-protocols             libxkbcommon xkeyboard-config plocate
+          rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --component rustfmt
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Package reviewed source
+        run: ./release/package.sh "$GITHUB_WORKSPACE/dist"
+      - name: Test the packaged source
+        run: |
+          source_dir="$(mktemp -d)"
+          tar -xf dist/rofi-rs-0.1.0.tar.gz -C "$source_dir"
+          "$source_dir/rofi-rs-0.1.0/release/check.sh"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: rofi-rs-v0.1.0-source-candidate
+          path: |
+            dist/rofi-rs-0.1.0.tar.gz
+            dist/SHA256SUMS
+          if-no-files-found: error

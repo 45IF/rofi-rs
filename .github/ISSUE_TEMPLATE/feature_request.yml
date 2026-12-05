@@ -1,0 +1,17 @@
+name: Feature request
+description: Propose a launcher feature or compatibility improvement
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow
+      description: Describe what you are trying to do and the backend or mode involved.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected behavior
+      description: Include a small example and a link to upstream behavior when requesting Rofi compatibility.
+    validations:
+      required: true

@@ -1,0 +1,56 @@
+window.rofi_rs-surface {
+    background: transparent;
+}
+
+.rofi_rs-panel {
+    background-color: @rofi_rs_bg;
+    border: 1px solid @rofi_rs_border;
+    border-radius: 10px;
+    padding: 10px;
+    color: @rofi_rs_fg;
+    font-family: Iosevka, monospace;
+    font-size: 12pt;
+}
+
+entry.rofi_rs-query {
+    border-radius: 8px;
+    border: 1px solid alpha(@rofi_rs_border, 0.45);
+    box-shadow: none;
+    padding: 4px 12px;
+    color: @rofi_rs_fg;
+    background: alpha(@rofi_rs_bg, 0.7);
+    min-height: 28px;
+}
+
+entry.rofi_rs-query:focus-within {
+    border-color: @rofi_rs_border;
+}
+
+button.rofi_rs-result {
+    background: transparent;
+    color: @rofi_rs_fg;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    box-shadow: none;
+    padding: 2px 11px;
+    min-height: 32px;
+}
+
+button.rofi_rs-result:hover {
+    background: @rofi_rs_hover;
+}
+
+button.rofi_rs-result.rofi_rs-selected {
+    background: @rofi_rs_selected;
+    border-color: @rofi_rs_border;
+}
+
+.rofi_rs-status {
+    color: @rofi_rs_muted;
+    padding: 8px 4px;
+}
+
+.rofi_rs-path {
+    color: @rofi_rs_muted;
+    font-size: 9pt;
+}
