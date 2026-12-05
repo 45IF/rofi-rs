@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">rofi-rs social preview</title>
+  <desc id="desc">Search faster. Launch smarter. A Linux application launcher with GTK and experimental native Wayland backends.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#33271C"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop stop-color="#F59E0B" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#171310"/>
+  <rect x="32" y="32" width="1216" height="576" rx="26" fill="#1C1711" stroke="#4C3B29" stroke-width="2"/>
+  <rect x="33" y="33" width="1214" height="574" rx="25" fill="url(#grid)"/>
+  <ellipse cx="886" cy="318" rx="337" ry="276" fill="url(#glow)"/>
+  <path d="M112 166h42" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="169" y="174" fill="#DBB98F" font-size="21" font-weight="700" letter-spacing="3">LINUX APPLICATION LAUNCHER</text>
+    <text x="104" y="330" fill="#FFF6E9" font-size="140" font-weight="700" letter-spacing="-8">rofi-rs</text>
+    <text x="112" y="391" fill="#FAD19F" font-size="30">Search faster. Launch smarter.</text>
+    <text x="112" y="479" fill="#C5AE97" font-size="23">GTK default · Native Wayland experimental</text>
+  </g>
+  <g fill="none" stroke="#695039" stroke-width="2">
+    <rect x="762" y="194" width="328" height="62" rx="14"/>
+    <rect x="816" y="390" width="274" height="62" rx="14"/>
+    <path d="M793 225h223m-169 196h169" stroke="#9D7D60" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(811 188) scale(2.7)">
+    <rect x="3" y="3" width="90" height="90" rx="22" fill="#211A11" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M26 30h32M26 66h23" fill="none" stroke="#D3B99A" stroke-linecap="round" stroke-width="4"/>
+    <path d="M26 48h43m-11-9 11 9-11 9" fill="none" stroke="#F59E0B" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  </g>
+</svg>

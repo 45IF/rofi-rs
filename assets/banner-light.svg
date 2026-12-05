@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 224" role="img" aria-labelledby="title desc">
+  <title id="title">rofi-rs banner</title>
+  <desc id="desc">An amber launch arrow flanked by rows of search results.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" fill="none" stroke="#F3E9DA" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop stop-color="#F59E0B" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="1118" height="222" rx="19" fill="#FFFBF4" stroke="#E5D6C1" stroke-width="2"/>
+  <rect x="2" y="2" width="1116" height="220" rx="18" fill="url(#grid)"/>
+  <ellipse cx="560" cy="112" rx="340" ry="107" fill="url(#glow)"/>
+  <g fill="none" stroke="#E5D6C1" stroke-width="1.5">
+    <rect x="119" y="54" width="223" height="30" rx="7"/>
+    <rect x="119" y="96" width="295" height="32" rx="7" stroke="#B76812"/>
+    <rect x="119" y="140" width="196" height="30" rx="7"/>
+    <rect x="778" y="54" width="223" height="30" rx="7"/>
+    <rect x="706" y="96" width="295" height="32" rx="7" stroke="#B76812"/>
+    <rect x="805" y="140" width="196" height="30" rx="7"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="3">
+    <path d="M140 69h119m-119 86h89m570-86h119m-92 86h92" stroke="#A78D70"/>
+    <path d="M140 112h184m403 0h184" stroke="#B76812"/>
+  </g>
+  <g transform="translate(495 47) scale(1.35416667)">
+    <rect x="3" y="3" width="90" height="90" rx="22" fill="#211A11" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M26 30h32M26 66h23" fill="none" stroke="#D3B99A" stroke-linecap="round" stroke-width="4"/>
+    <path d="M26 48h43m-11-9 11 9-11 9" fill="none" stroke="#F59E0B" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  </g>
+</svg>
